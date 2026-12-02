@@ -17,7 +17,7 @@ binding = "FILES"
 bucket_name = "wallarts-files"
 
 [vars]
-PAYPAL_ENV = "sandbox" # switch to "live" when going live
+PAYPAL_ENV = "live" # real payments
 
 [observability]
 enabled = true
