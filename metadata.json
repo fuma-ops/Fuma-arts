@@ -1,0 +1,6 @@
+{
+  "name": "Fuma Arts – Wall Arts & Digital Storefront",
+  "description": "Independent wall art storefront, Retro Eclectic poster collection, showroom mockups, shopping cart, secure checkout, and instant digital downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

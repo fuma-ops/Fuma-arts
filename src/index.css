@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --brand-primary: #ED1C80;
+    --brand-accent: #FF5199;
+    --brand-bg: #FFF7FB;
+    --brand-border: #FFD5EA;
+    --brand-warm: #FFB347;
+    --brand-dark: #201A24;
+    --brand-deep-plum: #9C0451;
+  }
+
+  body {
+    font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #FFF7FB;
+    color: #201A24;
+    overflow-x: hidden;
+  }
+}
+
+.font-script {
+  font-family: 'Pacifico', cursive;
+}
+
+.font-serif-display {
+  font-family: 'Playfair Display', serif;
+}
+
+.font-poppins {
+  font-family: 'Poppins', sans-serif;
+}
+
+@keyframes floatSparkle3D {
+  0% {
+    transform: translateY(105vh) translateX(0px) rotateX(0deg) rotateY(0deg) rotateZ(0deg) scale(0.7);
+    opacity: 0;
+  }
+  15% {
+    opacity: var(--sparkle-op, 0.6);
+  }
+  50% {
+    transform: translateY(50vh) translateX(18px) rotateX(180deg) rotateY(120deg) rotateZ(90deg) scale(1);
+    opacity: var(--sparkle-op, 0.7);
+  }
+  85% {
+    opacity: var(--sparkle-op, 0.6);
+  }
+  100% {
+    transform: translateY(-12vh) translateX(-15px) rotateX(360deg) rotateY(240deg) rotateZ(180deg) scale(0.85);
+    opacity: 0;
+  }
+}
+
+@keyframes twinkle3D {
+  0%, 100% {
+    transform: scale(0.75) rotate(0deg);
+    opacity: 0.2;
+  }
+  50% {
+    transform: scale(1.2) rotate(45deg);
+    opacity: 0.8;
+  }
+}
+
+.sparkle-3d {
+  animation: floatSparkle3D linear infinite;
+  will-change: transform, opacity;
+  transform-style: preserve-3d;
+}
+
+.twinkle-3d {
+  animation: twinkle3D ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+
+
