@@ -33,6 +33,28 @@ export const FILE_FORMATS = [
   { ratio: 'ISO', sizes: 'A5, A4, A3, A2' },
 ];
 
+/** Room scenes (owner's AI-generated empty rooms + the real artwork composited in). */
+const SCENES: Record<string, string[]> = {
+  'sunset-garden': ['living-retro-b', 'bedroom-retro-c'],
+  'groovy-botanicals': ['living-retro-a', 'bedroom-retro-e'],
+  'organic-curves': ['living-retro-b', 'living-retro-e'],
+  'sunlit-botanicals': ['living-retro-a', 'bedroom-retro-a'],
+  'desert-muse': ['bedroom-retro-c', 'living-retro-b'],
+  'retro-portrait': ['console-retro', 'living-retro-a', 'bedroom-retro-d'],
+  'modern-foliage': ['living-retro-c', 'living-retro-e'],
+  'citrus-picnic': ['bedroom-retro-b', 'living-retro-c'],
+  'bold-plant-shapes': ['bedroom-retro-d', 'living-retro-c'],
+  'sculptural-vase': ['bedroom-retro-b', 'living-retro-d'],
+  'coral-bloom': ['bedroom-retro-a', 'living-retro-d'],
+  'sun-garden': ['living-retro-d', 'living-retro-e', 'bedroom-retro-e'],
+  'pink-daisy-confetti': ['bedroom-kids-c', 'kidsroom-kids'],
+  'floral-cat': ['bedroom-kids-b', 'nursery-kids'],
+  'rainbow-garden': ['nursery-kids', 'bedroom-kids-a'],
+  'smiling-sun': ['bedroom-kids-a', 'kidsroom-kids', 'nursery-kids'],
+  'floral-zebra': ['bedroom-kids-c', 'kidsroom-kids'],
+  'giraffe-among-flowers': ['shelf-kids', 'bedroom-kids-b', 'kidsroom-kids'],
+};
+
 const retro = (n: string, slug: string, title: string, short: string): Product => ({
   sku: `FUMA-RETRO-${n}`,
   slug,
@@ -45,7 +67,7 @@ const retro = (n: string, slug: string, title: string, short: string): Product =
     `${short} Part of the Retro Eclectic collection: warm sunset palette, organic curves and botanical shapes ` +
     `with a soft gouache paper texture. Instant digital download — print at home, at a local print shop or with an online printing service.`,
   image: `/img/products/${slug}.webp`,
-  gallery: [`/img/mockups/${slug}-wall.webp`],
+  gallery: (SCENES[slug] || []).map(n => `/img/scenes/${n}.webp`),
   keywords: ['retro wall art', 'printable wall art', 'boho poster', 'botanical print', 'digital download'],
 });
 
@@ -61,7 +83,7 @@ const kids = (n: string, slug: string, title: string, short: string): Product =>
     `${short} Bright, cheerful colors with a hand-painted gouache look — made for kids' rooms, nurseries and playrooms. ` +
     `Instant digital download — print at home, at a local print shop or with an online printing service.`,
   image: `/img/products/${slug}.webp`,
-  gallery: [`/img/mockups/${slug}-wall.webp`],
+  gallery: (SCENES[slug] || []).map(n => `/img/scenes/${n}.webp`),
   keywords: ['kids wall art', 'nursery decor', 'printable nursery art', 'playroom poster', 'digital download'],
 });
 
@@ -100,7 +122,7 @@ export const BUNDLES: Product[] = [
       'Desert Muse, Retro Portrait, Modern Foliage, Citrus Picnic, Bold Plant Shapes, Sculptural Vase, Coral Bloom and Sun Garden. ' +
       'Each print comes in all the sizes listed below.',
     image: '/img/bundles/retro-eclectic-set.webp',
-    gallery: [],
+    gallery: ['living-retro-a', 'living-retro-b', 'living-retro-c', 'living-retro-d', 'bedroom-retro-a'].map(n => `/img/scenes/${n}.webp`),
     includes: PRINTS.filter(p => p.collection === 'Retro Eclectic').map(p => p.sku),
     keywords: ['gallery wall set', 'retro poster set', 'printable wall art bundle'],
   },
@@ -116,7 +138,7 @@ export const BUNDLES: Product[] = [
       'Every print of the Kids & Nursery collection in one bundle: Pink Daisy Confetti, Floral Cat, Rainbow Garden, Smiling Sun, ' +
       'Floral Zebra and Giraffe Among Flowers. Each print comes in all the sizes listed below.',
     image: '/img/bundles/kids-nursery-set.webp',
-    gallery: [],
+    gallery: ['kidsroom-kids', 'nursery-kids', 'bedroom-kids-a', 'bedroom-kids-b', 'bedroom-kids-c'].map(n => `/img/scenes/${n}.webp`),
     includes: PRINTS.filter(p => p.collection === 'Kids & Nursery').map(p => p.sku),
     keywords: ['nursery print set', 'kids gallery wall', 'printable nursery bundle'],
   },

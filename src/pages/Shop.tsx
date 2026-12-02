@@ -39,11 +39,11 @@ export function Home({ onAdded }: { onAdded: () => void }) {
           </div>
         </div>
         <img
-          src="/img/mockups/hero.webp"
+          src="/img/scenes/living-retro-a.webp"
           alt="Retro Eclectic prints displayed as a gallery wall in a living room"
-          className="rounded-3xl shadow-lg w-full aspect-[4/3] object-cover"
-          width={1200}
-          height={900}
+          className="rounded-3xl shadow-lg w-full aspect-[3/2] object-cover"
+          width={1400}
+          height={933}
           fetchPriority="high"
         />
       </section>
@@ -56,6 +56,23 @@ export function Home({ onAdded }: { onAdded: () => void }) {
             <p className="text-xs text-stone-600 mt-1">{text}</p>
           </div>
         ))}
+      </section>
+
+      <section className="max-w-6xl mx-auto px-4 mt-14">
+        <h2 className="font-serif-display text-2xl md:text-3xl font-bold mb-5">See them on your walls</h2>
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+          {[
+            ['bedroom-retro-a', '/p/sunlit-botanicals', 'Bedroom'],
+            ['nursery-kids', '/shop?c=kids', 'Nursery'],
+            ['living-retro-c', '/p/modern-foliage', 'Living room'],
+            ['kidsroom-kids', '/p/kids-nursery-set-6', 'Kids room'],
+          ].map(([img, href, label]) => (
+            <a key={img} {...linkProps(href)} className="group relative block rounded-2xl overflow-hidden aspect-[3/4] bg-stone-100">
+              <img src={`/img/scenes/${img}.webp`} alt={`${label} decorated with Fuma wall art`} loading="lazy" className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500" />
+              <span className="absolute bottom-3 left-3 bg-white/90 text-xs font-semibold px-3 py-1 rounded-full">{label}</span>
+            </a>
+          ))}
+        </div>
       </section>
 
       {(['Retro Eclectic', 'Kids & Nursery'] as const).map(c => (
@@ -159,10 +176,19 @@ export function ProductPage({ slug, onAdded }: { slug: string; onAdded: () => vo
       </nav>
       <div className="grid md:grid-cols-2 gap-10">
         <div className="space-y-4">
-          <img src={p.image} alt={`${p.title} printable wall art`} className="w-full rounded-2xl shadow-md bg-stone-100" width={1000} height={1500} />
-          {p.gallery.map(g => (
+          {p.gallery[0] && (
+            <img src={p.gallery[0]} alt={`${p.title} framed on a wall in a decorated room`} className="w-full rounded-2xl shadow-md bg-stone-100" />
+          )}
+          <img
+            src={p.image}
+            alt={`${p.title} printable wall art — the artwork you download`}
+            loading={p.gallery[0] ? 'lazy' : 'eager'}
+            className="w-full rounded-2xl shadow-md bg-stone-100"
+          />
+          {p.gallery.slice(1).map(g => (
             <img key={g} src={g} alt={`${p.title} shown in a room`} loading="lazy" className="w-full rounded-2xl" />
           ))}
+          <p className="text-xs text-stone-500">Room photos are styled previews. Frames and decor are not included — you receive the digital artwork files.</p>
         </div>
         <div>
           <p className="text-xs uppercase tracking-wider text-stone-500">{p.kind === 'bundle' ? 'Bundle' : p.collection}</p>
@@ -225,8 +251,24 @@ export function ProductPage({ slug, onAdded }: { slug: string; onAdded: () => vo
         </div>
       </div>
 
+      <div className="md:hidden fixed bottom-0 inset-x-0 z-30 bg-white/95 backdrop-blur border-t border-[#FFD5EA] px-4 py-3 flex items-center gap-3">
+        <div className="flex-1 min-w-0">
+          <p className="text-sm font-semibold truncate">{p.title}</p>
+          <p className="text-xs text-stone-500">Instant download · all sizes</p>
+        </div>
+        <button
+          onClick={() => {
+            cart.add(p.sku);
+            onAdded();
+          }}
+          className="px-5 py-2.5 rounded-full bg-[#ED1C80] text-white text-sm font-semibold"
+        >
+          {inCart ? 'View cart' : `Add — ${money(p.price)}`}
+        </button>
+      </div>
+
       {p.kind === 'print' && (
-        <section className="mt-14">
+        <section className="mt-14 mb-16 md:mb-0">
           <h2 className="font-serif-display text-2xl font-bold mb-4">More from {p.collection}</h2>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {related.map(r => (
