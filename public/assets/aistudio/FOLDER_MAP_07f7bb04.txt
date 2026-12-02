@@ -1,8 +1,0 @@
-FumaArts_Developer_Handoff/
-├── 01_Brand_Assets/          Logo, favicon, palette, brand guide
-├── 02_Product_Collections/  12 posters Retro Eclectic + Kids/Nursery references
-├── 03_Showroom_Mockups/     Room/lifestyle mockups for website showcases
-├── 04_Website_Design_References/ Homepage/shop visual references
-├── 05_Product_Data_SEO/     Draft product CSV and website copy
-├── 06_Developer_Instructions/ Claude Code implementation brief
-└── README_FR.txt            Start here

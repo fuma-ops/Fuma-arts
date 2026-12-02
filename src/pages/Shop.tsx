@@ -1,0 +1,250 @@
+import React from 'react';
+import { Download, Printer, Ruler, ShieldCheck, Check } from 'lucide-react';
+import { ALL_PRODUCTS, BUNDLES, FILE_FORMATS, PRINTS, Product, SITE_URL, bySku, bySlug } from '../data/catalog';
+import { ProductCard } from '../components/ProductCard';
+import { linkProps } from '../lib/router';
+import { cart, money, useCart } from '../lib/cart';
+import { useSeo } from '../lib/seo';
+
+const PERKS = [
+  { icon: Download, title: 'Instant download', text: 'Your files are ready right after payment.' },
+  { icon: Ruler, title: '5 print ratios', text: '2:3, 3:4, 4:5, 11×14 and A-sizes in every purchase.' },
+  { icon: Printer, title: 'Print anywhere', text: 'At home, at a print shop or with an online printer.' },
+  { icon: ShieldCheck, title: 'Secure checkout', text: 'Pay with PayPal or card through PayPal.' },
+];
+
+export function Home({ onAdded }: { onAdded: () => void }) {
+  useSeo(
+    'Wall Arts by Fuma — Colorful Printable Wall Art',
+    'Retro, botanical and kids printable wall art. Instant digital download in 5 print ratios. Prints from $1, complete sets $3.',
+    '/',
+  );
+  return (
+    <>
+      <section className="max-w-6xl mx-auto px-4 pt-10 pb-12 grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <h1 className="font-serif-display text-4xl md:text-5xl font-bold leading-tight">
+            Colorful wall art you can <span className="text-[#ED1C80]">print today</span>
+          </h1>
+          <p className="mt-4 text-stone-700 text-lg">
+            Retro, botanical and kids prints with a hand-painted gouache look. Download instantly, print in the size that fits your wall.
+          </p>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <a {...linkProps('/shop')} className="px-6 py-3 rounded-full bg-[#ED1C80] text-white font-semibold hover:bg-[#d41570]">
+              Shop prints — $1 each
+            </a>
+            <a {...linkProps('/shop?c=bundles')} className="px-6 py-3 rounded-full border border-[#ED1C80] text-[#ED1C80] font-semibold hover:bg-pink-50">
+              Complete sets — $3
+            </a>
+          </div>
+        </div>
+        <img
+          src="/img/mockups/hero.webp"
+          alt="Retro Eclectic prints displayed as a gallery wall in a living room"
+          className="rounded-3xl shadow-lg w-full aspect-[4/3] object-cover"
+          width={1200}
+          height={900}
+          fetchPriority="high"
+        />
+      </section>
+
+      <section className="max-w-6xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-4">
+        {PERKS.map(({ icon: Icon, title, text }) => (
+          <div key={title} className="bg-white rounded-2xl border border-[#FFD5EA] p-4">
+            <Icon className="w-5 h-5 text-[#ED1C80]" />
+            <h2 className="mt-2 font-semibold text-sm">{title}</h2>
+            <p className="text-xs text-stone-600 mt-1">{text}</p>
+          </div>
+        ))}
+      </section>
+
+      {(['Retro Eclectic', 'Kids & Nursery'] as const).map(c => (
+        <section key={c} className="max-w-6xl mx-auto px-4 mt-14">
+          <div className="flex items-end justify-between mb-5">
+            <h2 className="font-serif-display text-2xl md:text-3xl font-bold">{c}</h2>
+            <a {...linkProps(`/shop?c=${c === 'Retro Eclectic' ? 'retro' : 'kids'}`)} className="text-sm text-[#ED1C80] font-semibold">
+              See all →
+            </a>
+          </div>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+            {PRINTS.filter(p => p.collection === c).slice(0, 4).map(p => (
+              <ProductCard key={p.sku} p={p} onAdded={onAdded} />
+            ))}
+          </div>
+        </section>
+      ))}
+
+      <section className="max-w-6xl mx-auto px-4 mt-14">
+        <h2 className="font-serif-display text-2xl md:text-3xl font-bold mb-5">Complete sets</h2>
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+          {BUNDLES.map(p => (
+            <ProductCard key={p.sku} p={p} onAdded={onAdded} />
+          ))}
+        </div>
+      </section>
+    </>
+  );
+}
+
+const FILTERS: Record<string, { label: string; match: (p: Product) => boolean }> = {
+  all: { label: 'All', match: () => true },
+  retro: { label: 'Retro Eclectic', match: p => p.kind === 'print' && p.collection === 'Retro Eclectic' },
+  kids: { label: 'Kids & Nursery', match: p => p.kind === 'print' && p.collection === 'Kids & Nursery' },
+  bundles: { label: 'Bundles', match: p => p.kind === 'bundle' },
+};
+
+export function Shop({ search, onAdded }: { search: string; onAdded: () => void }) {
+  const key = new URLSearchParams(search).get('c') || 'all';
+  const f = FILTERS[key] || FILTERS.all;
+  useSeo(
+    key === 'all' ? 'Shop Printable Wall Art' : `${f.label} Printable Wall Art`,
+    `Browse ${f.label === 'All' ? 'all' : f.label} printable wall art by Fuma. Instant digital download, 5 print ratios included.`,
+    key === 'all' ? '/shop' : `/shop?c=${key}`,
+  );
+  const list = ALL_PRODUCTS.filter(f.match);
+  return (
+    <section className="max-w-6xl mx-auto px-4 pt-8">
+      <h1 className="font-serif-display text-3xl md:text-4xl font-bold">{key === 'all' ? 'All prints' : f.label}</h1>
+      <div className="mt-4 flex flex-wrap gap-2" role="tablist">
+        {Object.entries(FILTERS).map(([k, v]) => (
+          <a
+            key={k}
+            {...linkProps(k === 'all' ? '/shop' : `/shop?c=${k}`)}
+            className={`px-4 py-1.5 rounded-full text-sm border ${k === key ? 'bg-[#ED1C80] text-white border-[#ED1C80]' : 'border-[#FFD5EA] bg-white'}`}
+          >
+            {v.label}
+          </a>
+        ))}
+      </div>
+      <p className="mt-3 text-sm text-stone-600">{list.length} products</p>
+      <div className="mt-5 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+        {list.map(p => (
+          <ProductCard key={p.sku} p={p} onAdded={onAdded} />
+        ))}
+      </div>
+    </section>
+  );
+}
+
+export function ProductPage({ slug, onAdded }: { slug: string; onAdded: () => void }) {
+  const p = bySlug(slug);
+  const { skus } = useCart();
+  useSeo(p ? `${p.title} — Printable Wall Art` : 'Not found', p ? `${p.short} Instant digital download, 5 print ratios.` : '', `/p/${slug}`);
+  if (!p) return <NotFound />;
+  const inCart = skus.includes(p.sku);
+  const included = p.includes?.map(bySku).filter(Boolean) as Product[] | undefined;
+  const related = PRINTS.filter(x => x.collection === p.collection && x.sku !== p.sku).slice(0, 4);
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Product',
+    name: p.title,
+    description: p.description,
+    image: SITE_URL + p.image,
+    sku: p.sku,
+    brand: { '@type': 'Brand', name: 'Wall Arts by Fuma' },
+    offers: {
+      '@type': 'Offer',
+      price: p.price.toFixed(2),
+      priceCurrency: 'USD',
+      availability: 'https://schema.org/InStock',
+      url: `${SITE_URL}/p/${p.slug}`,
+    },
+  };
+
+  return (
+    <article className="max-w-6xl mx-auto px-4 pt-8">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+      <nav className="text-xs text-stone-500 mb-4" aria-label="Breadcrumb">
+        <a {...linkProps('/shop')} className="hover:underline">Shop</a> / <span>{p.title}</span>
+      </nav>
+      <div className="grid md:grid-cols-2 gap-10">
+        <div className="space-y-4">
+          <img src={p.image} alt={`${p.title} printable wall art`} className="w-full rounded-2xl shadow-md bg-stone-100" width={1000} height={1500} />
+          {p.gallery.map(g => (
+            <img key={g} src={g} alt={`${p.title} shown in a room`} loading="lazy" className="w-full rounded-2xl" />
+          ))}
+        </div>
+        <div>
+          <p className="text-xs uppercase tracking-wider text-stone-500">{p.kind === 'bundle' ? 'Bundle' : p.collection}</p>
+          <h1 className="font-serif-display text-3xl md:text-4xl font-bold mt-1">{p.title}</h1>
+          <p className="mt-3 text-2xl font-bold">{money(p.price)} <span className="text-sm font-normal text-stone-500">USD</span></p>
+          <p className="mt-4 text-stone-700">{p.description}</p>
+          <button
+            onClick={() => {
+              cart.add(p.sku);
+              onAdded();
+            }}
+            className="mt-6 w-full md:w-auto px-8 py-3.5 rounded-full bg-[#ED1C80] text-white font-semibold hover:bg-[#d41570]"
+          >
+            {inCart ? 'In cart — view cart' : 'Add to cart'}
+          </button>
+
+          <div className="mt-8 bg-white rounded-2xl border border-[#FFD5EA] p-5">
+            <h2 className="font-semibold">What you get</h2>
+            <ul className="mt-3 space-y-2 text-sm text-stone-700">
+              {[
+                p.kind === 'bundle' ? `${p.includes!.length} high-resolution prints` : '1 high-resolution print',
+                '5 JPG files per print, one for each ratio below',
+                'Instant download link after payment (valid 30 days)',
+                'Digital product — no physical item is shipped, no frame included',
+              ].map(t => (
+                <li key={t} className="flex gap-2"><Check className="w-4 h-4 text-[#ED1C80] shrink-0 mt-0.5" />{t}</li>
+              ))}
+            </ul>
+            <h3 className="font-semibold mt-5 text-sm">Print sizes</h3>
+            <table className="mt-2 w-full text-sm">
+              <tbody>
+                {FILE_FORMATS.map(f => (
+                  <tr key={f.ratio} className="border-t border-stone-100">
+                    <td className="py-1.5 pr-3 font-medium">{f.ratio}</td>
+                    <td className="py-1.5 text-stone-600">{f.sizes}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+            <p className="mt-3 text-xs text-stone-500">
+              Colors may vary slightly between screens, printers and papers. See the <a {...linkProps('/faq')} className="underline">printing guide</a>.
+            </p>
+          </div>
+
+          {included && (
+            <div className="mt-6">
+              <h2 className="font-semibold">Included prints</h2>
+              <ul className="mt-2 grid grid-cols-3 gap-2">
+                {included.map(i => (
+                  <li key={i.sku}>
+                    <a {...linkProps(`/p/${i.slug}`)}>
+                      <img src={i.image} alt={i.title} loading="lazy" className="rounded-lg aspect-[2/3] object-cover w-full" />
+                      <span className="text-xs">{i.title}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+        </div>
+      </div>
+
+      {p.kind === 'print' && (
+        <section className="mt-14">
+          <h2 className="font-serif-display text-2xl font-bold mb-4">More from {p.collection}</h2>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+            {related.map(r => (
+              <ProductCard key={r.sku} p={r} onAdded={onAdded} />
+            ))}
+          </div>
+        </section>
+      )}
+    </article>
+  );
+}
+
+export function NotFound() {
+  useSeo('Page not found', 'This page does not exist.', '/404');
+  return (
+    <section className="max-w-xl mx-auto px-4 py-20 text-center">
+      <h1 className="font-serif-display text-3xl font-bold">Page not found</h1>
+      <a {...linkProps('/shop')} className="inline-block mt-6 text-[#ED1C80] font-semibold">Go to the shop →</a>
+    </section>
+  );
+}

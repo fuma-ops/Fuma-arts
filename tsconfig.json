@@ -1,10 +1,10 @@
 {
   "compilerOptions": {
     "target": "ES2022",
-    "experimentalDecorators": true,
-    "useDefineForClassFields": false,
     "module": "ESNext",
-    "types": ["vite/client"],
+    "types": [
+      "vite/client"
+    ],
     "lib": [
       "ES2022",
       "DOM",
@@ -22,7 +22,26 @@
       ]
     },
     "allowImportingTsExtensions": true,
-    "noEmit": true
+    "noEmit": true,
+    "strict": true
   },
-  "exclude": ["dist"]
+  "exclude": [
+    "dist",
+    "functions",
+    "src/components/BundlesView.tsx",
+    "src/components/ProductCatalog.tsx",
+    "src/components/Footer.tsx",
+    "src/components/Navbar.tsx",
+    "src/components/DownloadsPortal.tsx",
+    "src/components/PosterVisual.tsx",
+    "src/components/DynamicSparkleBackground.tsx",
+    "src/components/ShowroomView.tsx",
+    "src/components/InfoPages.tsx",
+    "src/components/ProductDetailModal.tsx",
+    "src/components/CheckoutModal.tsx",
+    "src/data/products.ts"
+  ],
+  "include": [
+    "src"
+  ]
 }
