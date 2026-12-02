@@ -27,7 +27,6 @@
   },
   "exclude": [
     "dist",
-    "functions",
     "src/components/BundlesView.tsx",
     "src/components/ProductCatalog.tsx",
     "src/components/Footer.tsx",
@@ -39,7 +38,9 @@
     "src/components/InfoPages.tsx",
     "src/components/ProductDetailModal.tsx",
     "src/components/CheckoutModal.tsx",
-    "src/data/products.ts"
+    "src/data/products.ts",
+    "api",
+    "lib"
   ],
   "include": [
     "src"
