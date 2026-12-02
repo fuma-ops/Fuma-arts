@@ -17,6 +17,12 @@ function page(path, title, description, image, jsonLd) {
     .replace(/(<meta property="og:description" content=")[^"]*/, `$1${esc(description)}`)
     .replace(/(<meta property="og:url" content=")[^"]*/, `$1${url}`);
   if (image) html = html.replace(/(<meta property="og:image" content=")[^"]*/, `$1${SITE_URL}${image}`);
+  // Pinterest / Open Graph rich product pins
+  if (jsonLd && jsonLd['@type'] === 'Product') {
+    html = html
+      .replace('<meta property="og:type" content="website" />', '<meta property="og:type" content="product" />')
+      .replace('</head>', `<meta property="product:price:amount" content="${jsonLd.offers.price}" /><meta property="product:price:currency" content="USD" /><meta property="og:availability" content="instock" /></head>`);
+  }
   if (jsonLd) html = html.replace('</head>', `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script></head>`);
   // /p/slug -> dist/p/slug.html (Cloudflare Pages serves it at /p/slug without redirect)
   const file = new URL(`.${path}.html`, dist);
