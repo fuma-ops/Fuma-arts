@@ -57,6 +57,31 @@ page('/terms', `Terms of Sale | ${SITE_NAME}`, 'Terms of sale for digital wall a
 page('/refunds', `Refund Policy | ${SITE_NAME}`, 'Refund policy for digital wall art downloads.');
 page('/privacy', `Privacy Policy | ${SITE_NAME}`, 'How Wall Arts by Fuma handles your personal data.');
 
+// Product feed for Pinterest Catalogs (and Google Merchant Center): /product-feed.csv
+const csv = v => `"${String(v).replace(/"/g, '""')}"`;
+const feedCols = ['id', 'item_group_id', 'title', 'description', 'link', 'image_link', 'additional_image_link', 'price', 'availability', 'condition', 'brand', 'google_product_category', 'product_type'];
+const jpg = (u) => { const m = u.match(/^\/img\/(\w+)\/(.+)\.webp$/); return m ? `/img/feed/${m[1]}-${m[2]}.jpg` : u; };
+const feedRows = ALL_PRODUCTS.map(p => {
+  const main = p.kind === 'print' ? `/img/zoom/${p.slug}.webp` : p.image;
+  const extra = p.kind === 'print' ? [...p.gallery, `/img/detail/${p.slug}.webp`, `/img/sizes/${p.slug}.webp`] : p.gallery;
+  return [
+    p.sku,
+    p.collection,
+    `${p.title} — ${p.kind === 'bundle' ? 'Printable Wall Art Set' : 'Printable Wall Art'} | Digital Download`,
+    `${p.description} Digital download — no physical item shipped. 5 print ratios included (2:3, 3:4, 4:5, 11x14, A sizes).`,
+    `${SITE_URL}/p/${p.slug}`,
+    SITE_URL + jpg(main),
+    extra.slice(0, 10).map(g => SITE_URL + jpg(g)).join(','),
+    `${p.price.toFixed(2)} USD`,
+    'in stock',
+    'new',
+    SITE_NAME,
+    'Home & Garden > Decor > Artwork > Posters, Prints, & Visual Artwork',
+    `Printable Wall Art > ${p.collection}${p.kind === 'bundle' ? ' > Sets' : ''}`,
+  ].map(csv).join(',');
+});
+writeFileSync(new URL('product-feed.csv', dist), [feedCols.join(','), ...feedRows].join('\n') + '\n');
+
 const today = new Date().toISOString().slice(0, 10);
 writeFileSync(
   new URL('sitemap.xml', dist),
