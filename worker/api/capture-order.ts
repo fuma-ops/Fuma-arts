@@ -1,7 +1,7 @@
-import { Env, json, paypal, signGrant } from '../_lib/server';
+import { Env, json, paypal, signGrant } from '../lib/server';
 import { bySku } from '../../src/data/catalog';
 
-export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
+export const handle = async (request: Request, env: Env) => {
   const { orderID } = (await request.json().catch(() => ({}))) as { orderID?: string };
   if (!orderID || !/^[A-Z0-9]{5,40}$/.test(orderID)) return json({ error: 'Invalid order' }, 400);
 

@@ -1,8 +1,8 @@
-import { Env, verifyGrant } from '../_lib/server';
+import { Env, verifyGrant } from '../lib/server';
 import { bySku } from '../../src/data/catalog';
 
 // GET /api/download?t=TOKEN&sku=SKU -> streams prints/<SKU>.zip from the private R2 bucket
-export const onRequestGet: PagesFunction<Env> = async ({ request, env }) => {
+export const handle = async (request: Request, env: Env) => {
   const url = new URL(request.url);
   const sku = url.searchParams.get('sku') || '';
   const g = await verifyGrant(env, url.searchParams.get('t'));

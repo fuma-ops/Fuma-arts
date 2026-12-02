@@ -1,8 +1,17 @@
 name = "wallarts-by-fuma"
-pages_build_output_dir = "dist"
+main = "worker/index.ts"
 compatibility_date = "2026-11-01"
 
-# Private bucket holding the paid files: prints/<SKU>.zip  (never public)
+# Built storefront. /api/* runs the Worker first; everything else is a static file,
+# with SPA fallback to index.html. /p/slug serves dist/p/slug.html.
+[assets]
+directory = "dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+html_handling = "auto-trailing-slash"
+run_worker_first = ["/api/*"]
+
+# Private bucket holding the paid files: prints/<SKU>.zip (never public)
 [[r2_buckets]]
 binding = "FILES"
 bucket_name = "wallarts-files"
@@ -10,6 +19,8 @@ bucket_name = "wallarts-files"
 [vars]
 PAYPAL_ENV = "sandbox" # switch to "live" when going live
 
-# Secrets (set in Cloudflare dashboard > Pages > Settings > Variables, type "Secret"; never commit):
-#   PAYPAL_CLIENT_ID, PAYPAL_CLIENT_SECRET, DOWNLOAD_SECRET
+[observability]
+enabled = true
+
+# Secrets (set as Worker secrets, never committed): PAYPAL_CLIENT_ID, PAYPAL_CLIENT_SECRET, DOWNLOAD_SECRET
 # Build variable (public, safe): VITE_PAYPAL_CLIENT_ID = same value as PAYPAL_CLIENT_ID

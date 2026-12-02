@@ -1,6 +1,6 @@
-import { Env, buildOrder, json, paypal } from '../_lib/server';
+import { Env, buildOrder, json, paypal } from '../lib/server';
 
-export const onRequestPost: PagesFunction<Env> = async ({ request, env }) => {
+export const handle = async (request: Request, env: Env) => {
   const { skus } = (await request.json().catch(() => ({}))) as { skus?: unknown };
   const order = buildOrder(skus);
   if (!order) return json({ error: 'Invalid cart' }, 400);

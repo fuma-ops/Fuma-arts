@@ -27,7 +27,7 @@
   },
   "exclude": [
     "dist",
-    "functions",
+    "worker",
     "src/components/BundlesView.tsx",
     "src/components/ProductCatalog.tsx",
     "src/components/Footer.tsx",
