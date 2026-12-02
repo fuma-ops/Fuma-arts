@@ -1,7 +1,8 @@
-import { useEffect, useState } from 'react';
+import { useSyncExternalStore } from 'react';
 import { bySku, Product } from '../data/catalog';
 
 const KEY = 'fuma-cart-v1';
+const EMPTY: string[] = [];
 const subs = new Set<() => void>();
 
 function load(): string[] {
@@ -12,7 +13,7 @@ function load(): string[] {
     return [];
   }
 }
-let skus: string[] = load();
+let skus: string[] = typeof window === 'undefined' ? EMPTY : load();
 
 function save() {
   try {
@@ -40,17 +41,18 @@ export const cart = {
   },
 };
 
+const subscribe = (f: () => void) => {
+  subs.add(f);
+  return () => {
+    subs.delete(f);
+  };
+};
+
 export function useCart() {
-  const [, force] = useState(0);
-  useEffect(() => {
-    const f = () => force(n => n + 1);
-    subs.add(f);
-    return () => {
-      subs.delete(f);
-    };
-  }, []);
-  const items = skus.map(bySku).filter(Boolean) as Product[];
-  return { skus, items, total: items.reduce((s, p) => s + p.price, 0) };
+  // Server / hydration snapshot is always empty so pre-rendered HTML matches the first client render.
+  const list = useSyncExternalStore(subscribe, () => skus, () => EMPTY);
+  const items = list.map(bySku).filter(Boolean) as Product[];
+  return { skus: list, items, total: items.reduce((s, p) => s + p.price, 0) };
 }
 
 export const money = (n: number) => `$${n.toFixed(2)}`;

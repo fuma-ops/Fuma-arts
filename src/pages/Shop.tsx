@@ -3,6 +3,8 @@ import { Download, Printer, Ruler, ShieldCheck, Check } from 'lucide-react';
 import { ALL_PRODUCTS, BUNDLES, FILE_FORMATS, PRINTS, Product, SITE_URL, bySku, bySlug } from '../data/catalog';
 import { ProductCard } from '../components/ProductCard';
 import { Gallery, Slide } from '../components/Gallery';
+import { Breadcrumbs, JsonLd } from '../components/Seo';
+import { CATEGORIES, categoriesOf, categoryPath, primaryCategory, productHeadline, relatedTo, ROOMS, STYLES } from '../data/taxonomy';
 import { linkProps } from '../lib/router';
 import { cart, money, useCart } from '../lib/cart';
 import { useSeo } from '../lib/seo';
@@ -60,21 +62,43 @@ export function Home({ onAdded }: { onAdded: () => void }) {
       </section>
 
       <section className="max-w-6xl mx-auto px-4 mt-14">
-        <h2 className="font-serif-display text-2xl md:text-3xl font-bold mb-5">See them on your walls</h2>
+        <h2 className="font-serif-display text-2xl md:text-3xl font-bold mb-5">Shop by room</h2>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-          {[
-            ['bedroom-retro-a', '/p/sunlit-botanicals', 'Bedroom'],
-            ['nursery-kids', '/shop?c=kids', 'Nursery'],
-            ['living-retro-c', '/p/modern-foliage', 'Living room'],
-            ['kidsroom-kids', '/p/kids-nursery-set-6', 'Kids room'],
-          ].map(([img, href, label]) => (
-            <a key={img} {...linkProps(href)} className="group relative block rounded-2xl overflow-hidden aspect-[3/4] bg-stone-100">
-              <img src={`/img/scenes/${img}.webp`} alt={`${label} decorated with Fuma wall art`} loading="lazy" className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500" />
-              <span className="absolute bottom-3 left-3 bg-white/90 text-xs font-semibold px-3 py-1 rounded-full">{label}</span>
+          {ROOMS.filter(r => r.image).map(r => (
+            <a key={r.slug} {...linkProps(categoryPath(r))} className="group relative block rounded-2xl overflow-hidden aspect-[3/4] bg-stone-100">
+              <img src={r.image} alt={r.h1} loading="lazy" className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500" />
+              <span className="absolute bottom-3 left-3 bg-white/90 text-xs font-semibold px-3 py-1 rounded-full">{r.name}</span>
+            </a>
+          ))}
+        </div>
+        <div className="mt-4 flex flex-wrap gap-2">
+          {ROOMS.filter(r => !r.image).map(r => (
+            <a key={r.slug} {...linkProps(categoryPath(r))} className="px-4 py-2 rounded-full border border-[#FFD5EA] bg-white text-sm hover:border-[#ED1C80]">
+              {r.name} wall art
             </a>
           ))}
         </div>
       </section>
+
+      <section className="max-w-6xl mx-auto px-4 mt-14">
+        <h2 className="font-serif-display text-2xl md:text-3xl font-bold mb-5">Shop by style</h2>
+        <div className="flex flex-wrap gap-2">
+          {STYLES.map(s => (
+            <a key={s.slug} {...linkProps(categoryPath(s))} className="px-5 py-2.5 rounded-full bg-white border border-[#FFD5EA] font-medium hover:border-[#ED1C80] hover:text-[#ED1C80]">
+              {s.h1}
+            </a>
+          ))}
+        </div>
+      </section>
+      <JsonLd
+        data={{
+          '@context': 'https://schema.org',
+          '@graph': [
+            { '@type': 'Organization', '@id': `${SITE_URL}/#org`, name: 'Wall Arts by Fuma', url: SITE_URL, logo: `${SITE_URL}/favicon.svg`, email: 'fumaops@gmail.com' },
+            { '@type': 'WebSite', '@id': `${SITE_URL}/#site`, name: 'Wall Arts by Fuma', url: SITE_URL, publisher: { '@id': `${SITE_URL}/#org` } },
+          ],
+        }}
+      />
 
       {(['Retro Eclectic', 'Kids & Nursery'] as const).map(c => (
         <section key={c} className="max-w-6xl mx-auto px-4 mt-14">
@@ -162,17 +186,20 @@ function slidesFor(p: Product): Slide[] {
 export function ProductPage({ slug, onAdded }: { slug: string; onAdded: () => void }) {
   const p = bySlug(slug);
   const { skus } = useCart();
-  useSeo(p ? `${p.title} — Printable Wall Art` : 'Not found', p ? `${p.short} Instant digital download, 5 print ratios.` : '', `/p/${slug}`);
+  useSeo(p ? productHeadline(p) : 'Not found', p ? `${p.short} Instant digital download, 5 print ratios. $${p.price.toFixed(2)}.` : '', `/p/${slug}`);
   if (!p) return <NotFound />;
   const inCart = skus.includes(p.sku);
   const included = p.includes?.map(bySku).filter(Boolean) as Product[] | undefined;
-  const related = PRINTS.filter(x => x.collection === p.collection && x.sku !== p.sku).slice(0, 4);
+  const related = relatedTo(p);
+  const cats = categoriesOf(p);
+  const main = primaryCategory(p);
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Product',
     name: p.title,
     description: p.description,
-    image: SITE_URL + p.image,
+    image: [SITE_URL + p.image, ...p.gallery.map(g => SITE_URL + g)],
+    category: 'Home & Garden > Decor > Artwork > Posters, Prints, & Visual Artwork',
     sku: p.sku,
     brand: { '@type': 'Brand', name: 'Wall Arts by Fuma' },
     offers: {
@@ -186,10 +213,8 @@ export function ProductPage({ slug, onAdded }: { slug: string; onAdded: () => vo
 
   return (
     <article className="max-w-6xl mx-auto px-4 pt-8">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <nav className="text-xs text-stone-500 mb-4" aria-label="Breadcrumb">
-        <a {...linkProps('/shop')} className="hover:underline">Shop</a> / <span>{p.title}</span>
-      </nav>
+      <JsonLd data={jsonLd} />
+      <Breadcrumbs items={[...(main ? [{ name: main.h1, href: categoryPath(main) }] : [{ name: 'Shop', href: '/shop' }]), { name: p.title, href: `/p/${p.slug}` }]} />
       <div className="grid md:grid-cols-2 gap-10">
         <div className="md:sticky md:top-20 self-start">
           <Gallery slides={slidesFor(p)} />
@@ -198,8 +223,16 @@ export function ProductPage({ slug, onAdded }: { slug: string; onAdded: () => vo
         <div>
           <p className="text-xs uppercase tracking-wider text-stone-500">{p.kind === 'bundle' ? 'Bundle' : p.collection}</p>
           <h1 className="font-serif-display text-3xl md:text-4xl font-bold mt-1">{p.title}</h1>
+          <p className="text-sm text-stone-600 mt-1">{productHeadline(p).split('— ')[1]} · printable digital download</p>
           <p className="mt-3 text-2xl font-bold">{money(p.price)} <span className="text-sm font-normal text-stone-500">USD</span></p>
           <p className="mt-4 text-stone-700">{p.description}</p>
+          <div className="mt-4 flex flex-wrap gap-2 text-xs">
+            {cats.map(c => (
+              <a key={c.slug} {...linkProps(categoryPath(c))} className="px-3 py-1 rounded-full bg-white border border-[#FFD5EA] hover:border-[#ED1C80]">
+                {c.type === 'room' ? `For ${c.name.toLowerCase()}` : c.name}
+              </a>
+            ))}
+          </div>
           <button
             onClick={() => {
               cart.add(p.sku);
@@ -275,7 +308,7 @@ export function ProductPage({ slug, onAdded }: { slug: string; onAdded: () => vo
 
       {p.kind === 'print' && (
         <section className="mt-14 mb-16 md:mb-0">
-          <h2 className="font-serif-display text-2xl font-bold mb-4">More from {p.collection}</h2>
+          <h2 className="font-serif-display text-2xl font-bold mb-4">You may also like</h2>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
             {related.map(r => (
               <ProductCard key={r.sku} p={r} onAdded={onAdded} />

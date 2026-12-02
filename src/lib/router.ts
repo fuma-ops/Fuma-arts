@@ -1,5 +1,19 @@
 import { useEffect, useState } from 'react';
 
+declare global {
+  // Set by the pre-renderer (entry-server.tsx) so routing works without a browser.
+  // eslint-disable-next-line no-var
+  var __SSR_URL__: string | undefined;
+}
+
+const current = () => {
+  if (typeof window === 'undefined') {
+    const u = new URL(globalThis.__SSR_URL__ || '/', 'https://x');
+    return { path: u.pathname, search: u.search };
+  }
+  return { path: location.pathname, search: location.search };
+};
+
 export function navigate(to: string) {
   if (to === location.pathname + location.search) return;
   history.pushState(null, '', to);
@@ -8,9 +22,9 @@ export function navigate(to: string) {
 }
 
 export function useLocation() {
-  const [loc, setLoc] = useState({ path: location.pathname, search: location.search });
+  const [loc, setLoc] = useState(current);
   useEffect(() => {
-    const on = () => setLoc({ path: location.pathname, search: location.search });
+    const on = () => setLoc(current());
     window.addEventListener('popstate', on);
     return () => window.removeEventListener('popstate', on);
   }, []);
