@@ -160,30 +160,10 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                 {product.title}
               </h2>
 
-              {/* Star Rating & Review Count */}
-              <div className="flex items-center gap-2 mt-2.5">
-                <div className="flex text-amber-400">
-                  {[...Array(5)].map((_, i) => (
-                    <Star key={i} className="w-4 h-4 fill-amber-400 text-amber-400" />
-                  ))}
-                </div>
-                <span className="text-xs text-stone-600 font-semibold">
-                  ({product.reviewsCount} customer reviews)
-                </span>
-              </div>
-
               {/* Pricing */}
               <div className="mt-4 flex items-baseline gap-3">
                 <span className="text-3xl font-bold text-stone-900 font-mono">
                   ${product.price.toFixed(2)}
-                </span>
-                {product.originalPrice && (
-                  <span className="text-base text-stone-400 line-through font-mono">
-                    ${product.originalPrice.toFixed(2)}
-                  </span>
-                )}
-                <span className="text-xs font-bold text-[#ED1C80] bg-pink-50 px-2.5 py-0.5 rounded-full">
-                  Sale - Save 33%
                 </span>
               </div>
 
@@ -195,7 +175,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                 </div>
                 <div className="flex items-center gap-2 text-xs font-medium text-stone-700">
                   <Check className="w-4 h-4 text-[#ED1C80] stroke-[3]" />
-                  <span>High-Quality (300 DPI master files)</span>
+                  <span>High-resolution digital file</span>
                 </div>
                 <div className="flex items-center gap-2 text-xs font-medium text-stone-700">
                   <Check className="w-4 h-4 text-[#ED1C80] stroke-[3]" />
@@ -221,7 +201,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
                     >
                       <div className="truncate">{ratio}</div>
                       <div className="text-[10px] text-stone-500 font-normal mt-0.5">
-                        {product.dimensions[ratio] || '300 DPI Master'}
+                        {product.dimensions[ratio] || 'Digital file'}
                       </div>
                     </button>
                   ))}

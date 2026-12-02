@@ -18,7 +18,7 @@ export const AboutPage: React.FC<{ onShopNow: () => void }> = ({ onShopNow }) =>
         <div>
           <h3 className="text-xl font-serif-display font-bold text-stone-900 mb-3">Our Philosophy</h3>
           <p className="text-stone-600 text-sm leading-relaxed">
-            Art should be accessible, versatile, and deeply personal. With our printable digital download model, you receive high-resolution 300 DPI master files instantly after purchase. You can print them at home, at your local print shop, or via professional online printing services in whatever size and framing format suits your interior.
+            Art should be accessible, versatile, and deeply personal. With our printable digital download model, you receive high-resolution digital files instantly after purchase. You can print them at home, at your local print shop, or via professional online printing services in whatever size and framing format suits your interior.
           </p>
         </div>
 
@@ -35,7 +35,7 @@ export const AboutPage: React.FC<{ onShopNow: () => void }> = ({ onShopNow }) =>
           </div>
           <div className="p-6 bg-stone-50 rounded-2xl">
             <ShieldCheck className="w-6 h-6 text-[#ED1C80] mb-3" />
-            <h4 className="font-bold text-sm text-stone-900">300 DPI Masters</h4>
+            <h4 className="font-bold text-sm text-stone-900">High-Resolution Files</h4>
             <p className="text-xs text-stone-600 mt-1">Certified high-resolution files ensuring crisp, gallery-grade print results.</p>
           </div>
         </div>
@@ -59,7 +59,7 @@ export const FaqPage: React.FC = () => {
   const faqs = [
     {
       q: 'How do I receive my digital art files after purchase?',
-      a: 'As soon as your secure checkout is complete, your high-resolution 300 DPI files are available instantly on the screen and in your "My Downloads" portal. We also send a secure backup link directly to your email.'
+      a: 'As soon as your secure checkout is complete, your download link appears on screen and is sent to the email address used for payment.'
     },
     {
       q: 'What file formats and sizes are included?',

@@ -218,7 +218,7 @@ export const ProductCatalog: React.FC<ProductCatalogProps> = ({
           </div>
           <div>
             <h4 className="text-xs md:text-sm font-bold text-stone-900">High-Quality Files</h4>
-            <p className="text-[11px] text-stone-500 mt-0.5">Crisp & beautiful (300 DPI)</p>
+            <p className="text-[11px] text-stone-500 mt-0.5">Crisp digital files</p>
           </div>
         </div>
 
@@ -403,18 +403,6 @@ export const ProductCatalog: React.FC<ProductCatalogProps> = ({
                     <h4 className="text-base font-serif-display font-bold text-stone-900 mt-1 line-clamp-1">
                       {product.title}
                     </h4>
-
-                    {/* Star Rating */}
-                    <div className="flex items-center gap-1.5 mt-2">
-                      <div className="flex text-amber-400">
-                        {[...Array(5)].map((_, i) => (
-                          <Star key={i} className="w-3 h-3 fill-amber-400 text-amber-400" />
-                        ))}
-                      </div>
-                      <span className="text-[11px] text-stone-500 font-medium">
-                        ({product.reviewsCount} reviews)
-                      </span>
-                    </div>
                   </div>
 
                   <div className="mt-4 pt-3 border-t border-stone-100 flex items-center justify-between">
@@ -422,11 +410,6 @@ export const ProductCatalog: React.FC<ProductCatalogProps> = ({
                       <span className="text-lg font-bold text-stone-900 font-mono">
                         ${product.price.toFixed(2)}
                       </span>
-                      {product.originalPrice && (
-                        <span className="text-xs text-stone-400 line-through ml-2 font-mono">
-                          ${product.originalPrice.toFixed(2)}
-                        </span>
-                      )}
                     </div>
                     <span className="text-xs text-[#ED1C80] font-semibold group-hover:underline">
                       Add to Cart →

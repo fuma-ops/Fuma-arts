@@ -130,7 +130,7 @@ export const Footer: React.FC<{
         <p className="flex items-center gap-1.5">
           <span>Curated Printable Wall Art</span>
           <span>•</span>
-          <span className="text-[#ED1C80] font-semibold">Instant 300 DPI Download Delivery</span>
+          <span className="text-[#ED1C80] font-semibold">Instant Digital Download</span>
         </p>
       </div>
     </footer>

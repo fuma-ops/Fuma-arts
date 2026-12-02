@@ -73,7 +73,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
 
             <div className="mt-8 p-6 bg-[#FFF7FB] rounded-2xl border border-[#FFD5EA] text-left">
               <h4 className="text-xs uppercase tracking-wider text-stone-800 font-bold mb-2">Instant Digital Download Ready</h4>
-              <p className="text-xs text-stone-600 mb-4">Your 300 DPI master files are ready to download immediately.</p>
+              <p className="text-xs text-stone-600 mb-4">Your files are ready to download.</p>
               
               <button
                 onClick={onClose}

@@ -16,8 +16,7 @@ export const BundlesView: React.FC<BundlesViewProps> = ({ onSelectProduct, onAdd
       id: 'bundle-4rooms-master',
       title: 'Complete 4-Room Curated Gallery Wall Master Bundle',
       subtitle: 'Living Room, Dining, Bedroom & Hallway',
-      price: 34.90,
-      originalPrice: 59.90,
+      price: 3.00,
       savings: 'Save 42%',
       description: 'The master collection showcasing curated gallery walls across all 4 interior spaces. Features warm boho palettes, modern abstracts, sunburst botanicals, and retro swirls.',
       imageSrc: '/assets/aistudio/gallery-wall-bundles_781bb3bb.jpg',
@@ -27,8 +26,7 @@ export const BundlesView: React.FC<BundlesViewProps> = ({ onSelectProduct, onAdd
       id: 'bundle-warm-boho-5',
       title: 'Warm Modern Boho Living Room Set',
       subtitle: 'Complete 5-Print Gallery Wall',
-      price: 29.90,
-      originalPrice: 49.50,
+      price: 3.00,
       savings: 'Save 40%',
       description: 'The exact curated 5-piece gallery wall featured in our signature living room showcase: Modern Woman with Flower, Yellow Retro Waves, Floral Meadow Vase, Rainbow Arch, and Botanical Stems.',
       imageSrc: '/assets/aistudio/modern-wall-arts_69297297.jpg',
@@ -38,8 +36,7 @@ export const BundlesView: React.FC<BundlesViewProps> = ({ onSelectProduct, onAdd
       id: 'bundle-nursery-pastel-3',
       title: 'Sweet Dreams Pastel Nursery Gallery Wall',
       subtitle: 'Delightful Nursery Gallery Wall',
-      price: 24.90,
-      originalPrice: 39.90,
+      price: 3.00,
       savings: 'Save 38%',
       description: 'Enchanting nursery gallery wall collection featuring cheerful floral llama, sweet rainbow arch, baby bunny, pink fairytale castle, and sleeping crescent moon.',
       imageSrc: '/assets/aistudio/nursery-wall-arts_58939f70.jpg',
@@ -49,8 +46,7 @@ export const BundlesView: React.FC<BundlesViewProps> = ({ onSelectProduct, onAdd
       id: 'bundle-kids-happy-animals',
       title: 'Joyful Kids Room Animals & Sunshine Set',
       subtitle: 'Playful Kids Room Gallery',
-      price: 24.90,
-      originalPrice: 39.90,
+      price: 3.00,
       savings: 'Save 38%',
       description: 'Joyful collection featuring cute bunny with flower, floral giraffe, smiling rainbow, smiling sun, zebra, and cool cat with sunglasses.',
       imageSrc: '/assets/aistudio/kids-wall-arts_ceca4144.jpg',
@@ -65,10 +61,9 @@ export const BundlesView: React.FC<BundlesViewProps> = ({ onSelectProduct, onAdd
       subtitle: bundle.subtitle,
       collection: 'Gallery Bundles',
       price: bundle.price,
-      originalPrice: bundle.originalPrice,
       description: bundle.description,
       details: [
-        `${bundle.itemCount} included (300 DPI high-res masters)`,
+        `${bundle.itemCount} included (high-resolution files)`,
         'Includes all standard aspect ratios for each print',
         'Gallery wall hanging and spacing layout guide included',
         'Instant digital delivery via secure portal and email'
@@ -77,9 +72,7 @@ export const BundlesView: React.FC<BundlesViewProps> = ({ onSelectProduct, onAdd
       dimensions: { 'Set (All 4 Ratios Included)': 'Full pack' },
       imageSvgType: 'modern-woman',
       imageSrc: bundle.imageSrc,
-      tags: ['Bundle', bundle.savings],
-      rating: 5.0,
-      reviewsCount: 320
+      tags: ['Bundle', bundle.savings]
     };
 
     onAddToCart(bundleProduct, 'Set (All 4 Ratios Included)');
@@ -168,7 +161,7 @@ export const BundlesView: React.FC<BundlesViewProps> = ({ onSelectProduct, onAdd
                 <div className="mt-4 flex flex-wrap items-center gap-3 text-xs text-stone-600">
                   <span className="flex items-center gap-1 text-emerald-700 font-semibold">
                     <ShieldCheck className="w-4 h-4" />
-                    300 DPI Master Files
+                    High-Resolution Files
                   </span>
                   <span>•</span>
                   <span>All Sizing Ratios Included</span>
@@ -181,9 +174,6 @@ export const BundlesView: React.FC<BundlesViewProps> = ({ onSelectProduct, onAdd
                 <div>
                   <span className="text-2xl font-bold text-stone-900 font-mono">
                     ${bundle.price.toFixed(2)}
-                  </span>
-                  <span className="text-sm text-stone-400 line-through ml-2 font-mono">
-                    ${bundle.originalPrice.toFixed(2)}
                   </span>
                   <span className="text-xs text-stone-500 block">Instant Digital Delivery (USD)</span>
                 </div>
