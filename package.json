@@ -8,12 +8,12 @@
     "build": "vite build && node scripts/postbuild.mjs",
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
-    "lint": "tsc --noEmit -p . && tsc --noEmit -p api"
+    "lint": "tsc --noEmit -p . && tsc --noEmit -p functions",
+    "dev:full": "npm run build && wrangler pages dev dist"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",
     "@vitejs/plugin-react": "^6.1.1",
-    "aws4fetch": "^1.0.20",
     "lucide-react": "^0.546.0",
     "motion": "^12.23.24",
     "react": "^19.0.1",
@@ -21,11 +21,13 @@
     "vite": "^8.3.0"
   },
   "devDependencies": {
-    "@types/node": "^22.20.7",
+    "@cloudflare/workers-types": "^5.20261201.1",
+    "@types/node": "^22.14.0",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "autoprefixer": "^10.4.21",
     "tailwindcss": "^4.3.3",
-    "typescript": "^7.0.2"
+    "typescript": "^7.0.2",
+    "wrangler": "^4.170.0"
   }
 }

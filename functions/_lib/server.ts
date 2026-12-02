@@ -1,8 +1,12 @@
-// Server-side helpers for the Vercel Functions in /api (Node runtime, Web Request/Response API).
-import { AwsClient } from 'aws4fetch';
-import { bySku, downloadableSkus, CURRENCY } from '../src/data/catalog';
+import { bySku, downloadableSkus, CURRENCY } from '../../src/data/catalog';
 
-const env = (k: string) => process.env[k] || '';
+export interface Env {
+  PAYPAL_CLIENT_ID: string;
+  PAYPAL_CLIENT_SECRET: string;
+  PAYPAL_ENV?: string; // 'live' | 'sandbox' (default sandbox)
+  DOWNLOAD_SECRET: string;
+  FILES: R2Bucket; // private bucket holding prints/<SKU>.zip
+}
 
 export const json = (data: unknown, status = 200) =>
   new Response(JSON.stringify(data), {
@@ -10,21 +14,21 @@ export const json = (data: unknown, status = 200) =>
     headers: { 'content-type': 'application/json', 'cache-control': 'no-store' },
   });
 
-const apiBase = () =>
-  env('PAYPAL_ENV') === 'live' ? 'https://api-m.paypal.com' : 'https://api-m.sandbox.paypal.com';
+const apiBase = (env: Env) =>
+  env.PAYPAL_ENV === 'live' ? 'https://api-m.paypal.com' : 'https://api-m.sandbox.paypal.com';
 
-export async function paypal(path: string, init: RequestInit = {}) {
-  const tok = await fetch(`${apiBase()}/v1/oauth2/token`, {
+export async function paypal(env: Env, path: string, init: RequestInit = {}) {
+  const tok = await fetch(`${apiBase(env)}/v1/oauth2/token`, {
     method: 'POST',
     headers: {
-      authorization: 'Basic ' + btoa(`${env('PAYPAL_CLIENT_ID')}:${env('PAYPAL_CLIENT_SECRET')}`),
+      authorization: 'Basic ' + btoa(`${env.PAYPAL_CLIENT_ID}:${env.PAYPAL_CLIENT_SECRET}`),
       'content-type': 'application/x-www-form-urlencoded',
     },
     body: 'grant_type=client_credentials',
   });
   if (!tok.ok) throw new Error(`paypal auth ${tok.status}`);
   const { access_token } = (await tok.json()) as { access_token: string };
-  const res = await fetch(`${apiBase()}${path}`, {
+  const res = await fetch(`${apiBase(env)}${path}`, {
     ...init,
     headers: { authorization: `Bearer ${access_token}`, 'content-type': 'application/json', ...(init.headers || {}) },
   });
@@ -65,46 +69,29 @@ const b64url = (buf: ArrayBuffer | Uint8Array) =>
   btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 const unb64url = (s: string) => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
 
-async function hmacKey() {
-  const secret = env('DOWNLOAD_SECRET');
-  if (secret.length < 32) throw new Error('DOWNLOAD_SECRET missing or too short');
+async function hmacKey(secret: string) {
   return crypto.subtle.importKey('raw', enc.encode(secret), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign', 'verify']);
 }
 
 export interface Grant { o: string; s: string[]; e: number }
 
-export async function signGrant(orderId: string, purchasedSkus: string[], days = 30) {
+export async function signGrant(env: Env, orderId: string, purchasedSkus: string[], days = 30) {
   const g: Grant = { o: orderId, s: downloadableSkus(purchasedSkus), e: Date.now() + days * 864e5 };
   const payload = b64url(enc.encode(JSON.stringify(g)));
-  const sig = await crypto.subtle.sign('HMAC', await hmacKey(), enc.encode(payload));
+  const sig = await crypto.subtle.sign('HMAC', await hmacKey(env.DOWNLOAD_SECRET), enc.encode(payload));
   return `${payload}.${b64url(sig)}`;
 }
 
-export async function verifyGrant(token: string | null): Promise<Grant | null> {
-  if (!token) return null;
+export async function verifyGrant(env: Env, token: string | null): Promise<Grant | null> {
+  if (!token || !env.DOWNLOAD_SECRET) return null;
   const [payload, sig] = token.split('.');
   if (!payload || !sig) return null;
   try {
-    const ok = await crypto.subtle.verify('HMAC', await hmacKey(), unb64url(sig), enc.encode(payload));
+    const ok = await crypto.subtle.verify('HMAC', await hmacKey(env.DOWNLOAD_SECRET), unb64url(sig), enc.encode(payload));
     if (!ok) return null;
     const g = JSON.parse(new TextDecoder().decode(unb64url(payload))) as Grant;
     return g.e > Date.now() ? g : null;
   } catch {
     return null;
   }
-}
-
-/** Short-lived (5 min) presigned GET URL to a file in the private Cloudflare R2 bucket. */
-export async function presignedFileUrl(key: string, filename: string) {
-  const r2 = new AwsClient({
-    accessKeyId: env('R2_ACCESS_KEY_ID'),
-    secretAccessKey: env('R2_SECRET_ACCESS_KEY'),
-    service: 's3',
-    region: 'auto',
-  });
-  const url = new URL(`https://${env('R2_ACCOUNT_ID')}.r2.cloudflarestorage.com/${env('R2_BUCKET') || 'wallarts-files'}/${key}`);
-  url.searchParams.set('X-Amz-Expires', '300');
-  url.searchParams.set('response-content-disposition', `attachment; filename="${filename}"`);
-  const signed = await r2.sign(new Request(url, { method: 'GET' }), { aws: { signQuery: true } });
-  return signed.url;
 }
