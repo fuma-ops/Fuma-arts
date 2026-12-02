@@ -2,6 +2,7 @@ import React from 'react';
 import { Download, Printer, Ruler, ShieldCheck, Check } from 'lucide-react';
 import { ALL_PRODUCTS, BUNDLES, FILE_FORMATS, PRINTS, Product, SITE_URL, bySku, bySlug } from '../data/catalog';
 import { ProductCard } from '../components/ProductCard';
+import { Gallery, Slide } from '../components/Gallery';
 import { linkProps } from '../lib/router';
 import { cart, money, useCart } from '../lib/cart';
 import { useSeo } from '../lib/seo';
@@ -143,6 +144,21 @@ export function Shop({ search, onAdded }: { search: string; onAdded: () => void 
   );
 }
 
+/** Gallery order: room scene → artwork (zoomable) → 100% detail → size guide → more rooms. */
+function slidesFor(p: Product): Slide[] {
+  const rooms = p.gallery.map(g => ({ src: g, alt: `${p.title} framed in a decorated room`, label: 'In a room' }));
+  if (p.kind === 'bundle') {
+    return [{ src: p.image, alt: `${p.title} — all prints included`, label: 'All prints included' }, ...rooms];
+  }
+  return [
+    ...rooms.slice(0, 1),
+    { src: p.image, full: `/img/zoom/${p.slug}.webp`, alt: `${p.title} — the artwork you download`, label: 'The artwork' },
+    { src: `/img/detail/${p.slug}.webp`, alt: `${p.title} 100% zoom showing real file detail`, label: '100% zoom' },
+    { src: `/img/sizes/${p.slug}.webp`, alt: `${p.title} print size guide drawn to scale`, label: 'Print sizes' },
+    ...rooms.slice(1),
+  ];
+}
+
 export function ProductPage({ slug, onAdded }: { slug: string; onAdded: () => void }) {
   const p = bySlug(slug);
   const { skus } = useCart();
@@ -175,20 +191,9 @@ export function ProductPage({ slug, onAdded }: { slug: string; onAdded: () => vo
         <a {...linkProps('/shop')} className="hover:underline">Shop</a> / <span>{p.title}</span>
       </nav>
       <div className="grid md:grid-cols-2 gap-10">
-        <div className="space-y-4">
-          {p.gallery[0] && (
-            <img src={p.gallery[0]} alt={`${p.title} framed on a wall in a decorated room`} className="w-full rounded-2xl shadow-md bg-stone-100" />
-          )}
-          <img
-            src={p.image}
-            alt={`${p.title} printable wall art — the artwork you download`}
-            loading={p.gallery[0] ? 'lazy' : 'eager'}
-            className="w-full rounded-2xl shadow-md bg-stone-100"
-          />
-          {p.gallery.slice(1).map(g => (
-            <img key={g} src={g} alt={`${p.title} shown in a room`} loading="lazy" className="w-full rounded-2xl" />
-          ))}
-          <p className="text-xs text-stone-500">Room photos are styled previews. Frames and decor are not included — you receive the digital artwork files.</p>
+        <div className="md:sticky md:top-20 self-start">
+          <Gallery slides={slidesFor(p)} />
+          <p className="mt-2 text-xs text-stone-500">Room photos are styled previews. Frames and decor are not included — you receive the digital artwork files.</p>
         </div>
         <div>
           <p className="text-xs uppercase tracking-wider text-stone-500">{p.kind === 'bundle' ? 'Bundle' : p.collection}</p>
@@ -211,6 +216,7 @@ export function ProductPage({ slug, onAdded }: { slug: string; onAdded: () => vo
               {[
                 p.kind === 'bundle' ? `${p.includes!.length} high-resolution prints` : '1 high-resolution print',
                 '5 JPG files per print, one for each ratio below',
+                'Sharpest at 300 DPI up to 12×18 in (30×45 cm); up to 20×30 in (50×75 cm) for normal viewing distance',
                 'Instant download link after payment (valid 30 days)',
                 'Digital product — no physical item is shipped, no frame included',
               ].map(t => (
