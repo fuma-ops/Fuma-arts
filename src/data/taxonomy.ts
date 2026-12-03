@@ -18,14 +18,14 @@ export const TAGS: Record<string, { styles: Style[]; rooms: Room[] }> = {
   'sculptural-vase': { styles: ['retro', 'botanical', 'abstract'], rooms: ['living-room', 'dining-room', 'entryway'] },
   'coral-bloom': { styles: ['retro', 'floral', 'botanical'], rooms: ['bedroom', 'bathroom', 'living-room'] },
   'sun-garden': { styles: ['retro', 'floral', 'botanical', 'boho'], rooms: ['bedroom', 'living-room', 'bathroom'] },
-  'pink-daisy-confetti': { styles: ['kids', 'floral'], rooms: ['nursery', 'kids-room'] },
-  'floral-cat': { styles: ['kids', 'animal', 'floral'], rooms: ['kids-room', 'nursery'] },
-  'rainbow-garden': { styles: ['kids', 'floral'], rooms: ['nursery', 'kids-room'] },
-  'smiling-sun': { styles: ['kids'], rooms: ['nursery', 'kids-room'] },
-  'floral-zebra': { styles: ['kids', 'animal', 'floral'], rooms: ['kids-room', 'nursery'] },
-  'giraffe-among-flowers': { styles: ['kids', 'animal', 'floral'], rooms: ['nursery', 'kids-room'] },
+  'pink-daisy-confetti': { styles: ['retro', 'floral'], rooms: ['bedroom', 'living-room'] },
+  'floral-cat': { styles: ['retro', 'animal', 'floral', 'cat'], rooms: ['bedroom', 'living-room'] },
+  'rainbow-garden': { styles: ['retro', 'floral'], rooms: ['bedroom', 'living-room'] },
+  'smiling-sun': { styles: ['retro', 'boho'], rooms: ['bedroom', 'living-room'] },
+  'floral-zebra': { styles: ['retro', 'animal', 'floral'], rooms: ['bedroom', 'living-room'] },
+  'giraffe-among-flowers': { styles: ['retro', 'animal', 'floral'], rooms: ['bedroom', 'living-room'] },
   'retro-eclectic-set-12': { styles: ['retro', 'boho', 'botanical', 'abstract'], rooms: ['living-room', 'bedroom'] },
-  'kids-nursery-set-6': { styles: ['kids', 'animal', 'floral'], rooms: ['nursery', 'kids-room'] },
+  'kids-nursery-set-6': { styles: ['retro', 'animal', 'floral'], rooms: ['bedroom', 'living-room'] },
   'cool-panda': { styles: ['kids', 'animal'], rooms: ['kids-room', 'nursery'] },
   'cool-giraffe': { styles: ['kids', 'animal'], rooms: ['kids-room', 'nursery'] },
   'scooter-ducks': { styles: ['kids', 'animal'], rooms: ['kids-room', 'bathroom', 'nursery'] },
@@ -104,11 +104,11 @@ export const CATEGORIES: Category[] = [
     'Stylized portraits of women framed by flowers, suns and bold patterns — statement pieces with a vintage poster feel.',
     'A portrait print works beautifully alone above a console or bedside table, or as the centerpiece of a gallery wall.',
   ], [PRINT_FAQ, SIZE_FAQ]),
-  S('animal', 'Animal', 'Animal Wall Art Prints', '/img/scenes/kidsroom-kids.webp', [
+  S('animal', 'Animal', 'Animal Wall Art Prints', '/img/scenes/gallery-pets.webp', [
     'Cool pandas and giraffes in sunglasses, scooter-riding ducks, painted dogs and cozy cats — playful animal art with personality.',
-    'Hang them at child height in a playroom, or mix with rainbow and sun prints for a cheerful nursery gallery wall.',
+    'Mix several animals on one wall for a joyful gallery — in a kids’ room, a nursery or a living room.',
   ], [PRINT_FAQ, SIZE_FAQ]),
-  S('kids', 'Kids', 'Kids Wall Art Prints', '/img/scenes/nursery-kids.webp', [
+  S('kids', 'Kids', 'Kids Wall Art Prints', '/img/scenes/kidsroom-cool.webp', [
     'Bright, happy prints for kids’ rooms and nurseries: rainbows, smiling suns, daisies and friendly animals with a hand-painted look.',
     'Printable art is perfect for growing kids: change prints as their taste evolves, or print several sizes for a playful gallery wall.',
   ], [PRINT_FAQ, SIZE_FAQ]),
@@ -128,11 +128,11 @@ export const CATEGORIES: Category[] = [
     'Two prints side by side above the headboard bring warmth and calm to a bedroom. Soft botanicals and portraits work especially well.',
     'Choose a pair that shares one color with your bedding or cushions to tie the room together.',
   ], [PRINT_FAQ, SIZE_FAQ]),
-  R('kids-room', 'Kids room', 'Kids Room Wall Art', '/img/scenes/kidsroom-kids.webp', [
+  R('kids-room', 'Kids room', 'Kids Room Wall Art', '/img/scenes/kidsroom-cool.webp', [
     'Playful animals, rainbows and suns turn a kids’ room into a happy place. A 2×2 grid of prints is a simple, joyful layout.',
     'Printable posters are budget friendly — refresh the wall whenever your child discovers a new favorite.',
   ], [PRINT_FAQ, SIZE_FAQ]),
-  R('nursery', 'Nursery', 'Nursery Wall Art', '/img/scenes/nursery-kids.webp', [
+  R('nursery', 'Nursery', 'Nursery Wall Art', '/img/scenes/nursery-cool.webp', [
     'Gentle, cheerful prints for a baby’s first room: rainbows, daisies, a smiling sun and sweet animals.',
     'Hang a row of three prints above the crib or changing table, securely fixed and out of reach.',
   ], [PRINT_FAQ, SIZE_FAQ]),

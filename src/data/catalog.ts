@@ -2,8 +2,8 @@
 // Imported by the storefront AND by the Cloudflare Pages Functions (server-side price check),
 // so keep this file free of React / browser code.
 
-export type Collection = 'Retro Eclectic' | 'Kids & Nursery' | 'Cool Animals' | 'Dog Portraits' | 'Cat Portraits';
-export const COLLECTIONS: Collection[] = ['Retro Eclectic', 'Kids & Nursery', 'Cool Animals', 'Dog Portraits', 'Cat Portraits'];
+export type Collection = 'Retro Eclectic' | 'Retro Kids' | 'Cool Animals' | 'Dog Portraits' | 'Cat Portraits';
+export const COLLECTIONS: Collection[] = ['Retro Eclectic', 'Retro Kids', 'Cool Animals', 'Dog Portraits', 'Cat Portraits'];
 
 export interface Product {
   sku: string;
@@ -50,8 +50,8 @@ const SCENES: Record<string, string[]> = {
   'sun-garden': ['living-retro-d', 'living-retro-e', 'bedroom-retro-e'],
   'pink-daisy-confetti': ['bedroom-kids-c', 'kidsroom-kids'],
   'floral-cat': ['bedroom-kids-b', 'nursery-kids'],
-  'rainbow-garden': ['nursery-kids', 'bedroom-kids-a'],
-  'smiling-sun': ['bedroom-kids-a', 'kidsroom-kids', 'nursery-kids'],
+  'rainbow-garden': ['bedroom-kids-a', 'nursery-kids'],
+  'smiling-sun': ['bedroom-kids-a', 'nursery-kids'],
   'floral-zebra': ['bedroom-kids-c', 'kidsroom-kids'],
   'giraffe-among-flowers': ['shelf-kids', 'bedroom-kids-b', 'kidsroom-kids'],
   // lot 2
@@ -97,16 +97,16 @@ const kids = (n: string, slug: string, title: string, short: string): Product =>
   sku: `FUMA-KIDS-${n}`,
   slug,
   title,
-  collection: 'Kids & Nursery',
+  collection: 'Retro Kids',
   kind: 'print',
   price: 1,
   short,
   description:
-    `${short} Bright, cheerful colors with a hand-painted gouache look — made for kids' rooms, nurseries and playrooms. ` +
+    `${short} Bright retro colors with a hand-painted gouache look — a cheerful accent for bedrooms and living rooms. ` +
     `Instant digital download — print at home, at a local print shop or with an online printing service.`,
   image: `/img/products/${slug}.webp`,
   gallery: (SCENES[slug] || []).map(n => `/img/scenes/${n}.webp`),
-  keywords: ['kids wall art', 'nursery decor', 'printable nursery art', 'playroom poster', 'digital download'],
+  keywords: ['retro wall art', 'retro animal print', 'printable wall art', 'digital download'],
 });
 
 const EXTRA_COPY: Record<string, string> = {
@@ -169,6 +169,15 @@ export const PRINTS: Product[] = [
   extra('CAT', '04', 'cat-in-daisy-glasses', 'Cat in Daisy Glasses', 'Cat Portraits', 'A grey cat in yellow daisy glasses, a heart scarf and a flowery green sweater.'),
 ];
 
+// every print also gets its own single-frame mockup (used on product cards)
+for (const p of PRINTS) {
+  const f = `/img/scenes/framed-${p.slug}.webp`;
+  if (!p.gallery.includes(f)) p.gallery.push(f);
+}
+/** Best image for a product card: a single-frame mockup where the print is clearly identifiable. */
+export const cardScene = (p: Product) =>
+  p.gallery.find(g => /\/(pompom|framed|shelf|carry)-/.test(g)) || p.gallery[0];
+
 export const BUNDLES: Product[] = [
   {
     sku: 'FUMA-SET-RETRO-12',
@@ -190,17 +199,17 @@ export const BUNDLES: Product[] = [
   {
     sku: 'FUMA-SET-KIDS-6',
     slug: 'kids-nursery-set-6',
-    title: 'Kids & Nursery — Complete Set of 6',
-    collection: 'Kids & Nursery',
+    title: 'Retro Kids — Complete Set of 6',
+    collection: 'Retro Kids',
     kind: 'bundle',
     price: 3,
-    short: 'All 6 Kids & Nursery prints in one download — a ready-made playroom gallery wall.',
+    short: 'All 6 Retro Kids prints in one download — a cheerful retro gallery wall.',
     description:
-      'Every print of the Kids & Nursery collection in one bundle: Pink Daisy Confetti, Floral Cat, Rainbow Garden, Smiling Sun, ' +
+      'Every print of the Retro Kids collection in one bundle: Pink Daisy Confetti, Floral Cat, Rainbow Garden, Smiling Sun, ' +
       'Floral Zebra and Giraffe Among Flowers. Each print comes in all the sizes listed below.',
     image: '/img/bundles/kids-nursery-set.webp',
     gallery: ['kidsroom-kids', 'nursery-kids', 'bedroom-kids-a', 'bedroom-kids-b', 'bedroom-kids-c'].map(n => `/img/scenes/${n}.webp`),
-    includes: PRINTS.filter(p => p.collection === 'Kids & Nursery').map(p => p.sku),
+    includes: PRINTS.filter(p => p.collection === 'Retro Kids').map(p => p.sku),
     keywords: ['nursery print set', 'kids gallery wall', 'printable nursery bundle'],
   },
   setOf('COOL', 'cool-animals-set', 'Cool Animals', 'Cool Animals — Complete Set', 'All the Cool Animals prints in one download — a bold, fun gallery wall for a kids’ room or playroom.'),

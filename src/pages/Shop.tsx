@@ -130,7 +130,7 @@ export function Home({ onAdded }: { onAdded: () => void }) {
 
 export const COLLECTION_KEY: Record<string, string> = {
   'Retro Eclectic': 'retro',
-  'Kids & Nursery': 'kids',
+  'Retro Kids': 'retro-kids',
   'Cool Animals': 'cool-animals',
   'Dog Portraits': 'dogs',
   'Cat Portraits': 'cats',
