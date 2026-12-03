@@ -1,10 +1,10 @@
 import React from 'react';
 import { Download, Printer, Ruler, ShieldCheck, Check } from 'lucide-react';
-import { ALL_PRODUCTS, BUNDLES, COLLECTIONS, FILE_FORMATS, PRINTS, Product, SITE_URL, bySku, bySlug } from '../data/catalog';
+import { ALL_PRODUCTS, BUNDLES, COLLECTIONS, FILE_FORMATS, PRINTS, Product, SITE_URL, bySku, bySlug, setsWith } from '../data/catalog';
 import { ProductCard } from '../components/ProductCard';
 import { Gallery, Slide } from '../components/Gallery';
 import { Breadcrumbs, JsonLd } from '../components/Seo';
-import { CATEGORIES, categoriesOf, categoryPath, primaryCategory, productHeadline, relatedTo, ROOMS, STYLES } from '../data/taxonomy';
+import { CATEGORIES, categoriesOf, categoryPath, primaryCategory, productHeadline, relatedTo, styleLine, ROOMS, STYLES } from '../data/taxonomy';
 import { linkProps } from '../lib/router';
 import { cart, money, useCart } from '../lib/cart';
 import { useSeo } from '../lib/seo';
@@ -30,20 +30,21 @@ export function Home({ onAdded }: { onAdded: () => void }) {
             Colorful wall art you can <span className="text-[#ED1C80]">print today</span>
           </h1>
           <p className="mt-4 text-stone-700 text-lg">
-            Retro, botanical and kids prints with a hand-painted gouache look. Download instantly, print in the size that fits your wall.
+            Vintage Christmas, retro, kitchen, pet portraits and kids prints with a hand-painted look. Download instantly, print in the size that
+            fits your wall — ready for the holidays.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <a {...linkProps('/shop')} className="px-6 py-3 rounded-full bg-[#ED1C80] text-white font-semibold hover:bg-[#d41570]">
               Shop prints — $1 each
             </a>
             <a {...linkProps('/shop?c=bundles')} className="px-6 py-3 rounded-full border border-[#ED1C80] text-[#ED1C80] font-semibold hover:bg-pink-50">
-              Complete sets — $3
+              Matching sets — $3
             </a>
           </div>
         </div>
         <img
-          src="/img/scenes/living-retro-a.webp"
-          alt="Retro Eclectic prints displayed as a gallery wall in a living room"
+          src="/img/scenes/christmas-trio-a.webp"
+          alt="Vintage Santa, Christmas tree and Mrs. Claus prints framed in a living room"
           className="rounded-3xl shadow-lg w-full aspect-[3/2] object-cover"
           width={1400}
           height={933}
@@ -117,7 +118,8 @@ export function Home({ onAdded }: { onAdded: () => void }) {
       ))}
 
       <section className="max-w-6xl mx-auto px-4 mt-14">
-        <h2 className="font-serif-display text-2xl md:text-3xl font-bold mb-5">Complete sets</h2>
+        <h2 className="font-serif-display text-2xl md:text-3xl font-bold">Matching sets — 3 to 5 prints for $3</h2>
+        <p className="text-sm text-stone-600 mt-1 mb-5">Prints chosen to hang together: same palette, same style. Perfect for a gallery wall.</p>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
           {BUNDLES.map(p => (
             <ProductCard key={p.sku} p={p} onAdded={onAdded} />
@@ -129,6 +131,10 @@ export function Home({ onAdded }: { onAdded: () => void }) {
 }
 
 export const COLLECTION_KEY: Record<string, string> = {
+  Christmas: 'christmas',
+  'Kitchen Art': 'kitchen',
+  'Red Polka Dot': 'red-polka-dot',
+  'Pink & Orange Pop': 'pink-orange',
   'Retro Eclectic': 'retro',
   'Retro Kids': 'retro-kids',
   'Cool Animals': 'cool-animals',
@@ -141,7 +147,7 @@ const FILTERS: Record<string, { label: string; match: (p: Product) => boolean }>
   ...Object.fromEntries(
     COLLECTIONS.map(c => [COLLECTION_KEY[c], { label: c, match: (p: Product) => p.kind === 'print' && p.collection === c }]),
   ),
-  bundles: { label: 'Bundles', match: p => p.kind === 'bundle' },
+  bundles: { label: 'Matching sets', match: p => p.kind === 'bundle' },
 };
 
 export function Shop({ search, onAdded }: { search: string; onAdded: () => void }) {
@@ -223,8 +229,8 @@ export function ProductPage({ slug, onAdded }: { slug: string; onAdded: () => vo
   return (
     <article className="max-w-6xl mx-auto px-4 pt-8">
       <JsonLd data={jsonLd} />
-      <Breadcrumbs items={[...(main ? [{ name: main.h1, href: categoryPath(main) }] : [{ name: 'Shop', href: '/shop' }]), { name: p.title, href: `/p/${p.slug}` }]} />
-      <div className="grid md:grid-cols-2 gap-10">
+      <Breadcrumbs items={[...(main ? [{ name: main.h1, href: categoryPath(main) }] : [{ name: 'Shop', href: '/shop' }]), { name: p.name, href: `/p/${p.slug}` }]} />
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-10 [&>*]:min-w-0">
         <div className="md:sticky md:top-20 self-start">
           <Gallery slides={slidesFor(p)} />
           <p className="mt-2 text-xs text-stone-500">Room photos are styled previews. Frames and decor are not included — you receive the digital artwork files.</p>
@@ -232,7 +238,7 @@ export function ProductPage({ slug, onAdded }: { slug: string; onAdded: () => vo
         <div>
           <p className="text-xs uppercase tracking-wider text-stone-500">{p.kind === 'bundle' ? 'Bundle' : p.collection}</p>
           <h1 className="font-serif-display text-3xl md:text-4xl font-bold mt-1">{p.title}</h1>
-          <p className="text-sm text-stone-600 mt-1">{productHeadline(p).split('— ')[1]} · printable digital download</p>
+          <p className="text-sm text-stone-600 mt-1">{styleLine(p)} · printable digital download</p>
           <p className="mt-3 text-2xl font-bold">{money(p.price)} <span className="text-sm font-normal text-stone-500">USD</span></p>
           <p className="mt-4 text-stone-700">{p.description}</p>
           <div className="mt-4 flex flex-wrap gap-2 text-xs">
@@ -281,6 +287,22 @@ export function ProductPage({ slug, onAdded }: { slug: string; onAdded: () => vo
             </p>
           </div>
 
+          {!included && setsWith(p).length > 0 && (
+            <div className="mt-6 rounded-2xl border border-[#FFD5EA] bg-[#FFF7FB] p-4">
+              <h2 className="font-semibold">Complete the look — matching set for $3</h2>
+              {setsWith(p).map(set => (
+                <a key={set.sku} {...linkProps(`/p/${set.slug}`)} className="mt-3 flex gap-3 items-center group">
+                  <img src={set.image} alt={set.name} loading="lazy" className="w-16 aspect-[2/3] object-cover rounded-lg" />
+                  <span className="text-sm">
+                    <span className="font-semibold group-hover:text-[#ED1C80]">{set.name}</span>
+                    <span className="block text-stone-600">{set.includes!.length} matching prints · ${set.price.toFixed(2)}
+                      {set.includes!.length > set.price ? ` (save $${set.includes!.length - set.price})` : ''}</span>
+                  </span>
+                </a>
+              ))}
+            </div>
+          )}
+
           {included && (
             <div className="mt-6">
               <h2 className="font-semibold">Included prints</h2>
@@ -288,8 +310,8 @@ export function ProductPage({ slug, onAdded }: { slug: string; onAdded: () => vo
                 {included.map(i => (
                   <li key={i.sku}>
                     <a {...linkProps(`/p/${i.slug}`)}>
-                      <img src={i.image} alt={i.title} loading="lazy" className="rounded-lg aspect-[2/3] object-cover w-full" />
-                      <span className="text-xs">{i.title}</span>
+                      <img src={i.image} alt={i.name} loading="lazy" className="rounded-lg aspect-[2/3] object-cover w-full" />
+                      <span className="text-xs">{i.name}</span>
                     </a>
                   </li>
                 ))}
@@ -301,7 +323,7 @@ export function ProductPage({ slug, onAdded }: { slug: string; onAdded: () => vo
 
       <div className="md:hidden fixed bottom-0 inset-x-0 z-30 bg-white/95 backdrop-blur border-t border-[#FFD5EA] px-4 py-3 flex items-center gap-3">
         <div className="flex-1 min-w-0">
-          <p className="text-sm font-semibold truncate">{p.title}</p>
+          <p className="text-sm font-semibold truncate">{p.name}</p>
           <p className="text-xs text-stone-500">Instant download · all sizes</p>
         </div>
         <button

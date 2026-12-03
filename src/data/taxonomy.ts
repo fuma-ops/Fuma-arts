@@ -1,7 +1,7 @@
 // SEO taxonomy: which styles and rooms each print suits, and the category landing pages.
 import { ALL_PRODUCTS, Product } from './catalog';
 
-export type Style = 'retro' | 'boho' | 'botanical' | 'abstract' | 'floral' | 'portrait' | 'animal' | 'kids' | 'dog' | 'cat';
+export type Style = 'christmas' | 'vintage' | 'retro' | 'boho' | 'botanical' | 'abstract' | 'floral' | 'portrait' | 'animal' | 'kids' | 'dog' | 'cat' | 'coquette' | 'typography' | 'food';
 export type Room = 'living-room' | 'bedroom' | 'kids-room' | 'nursery' | 'dining-room' | 'kitchen' | 'bathroom' | 'home-office' | 'entryway';
 
 /** Tags chosen from the actual artwork content. */
@@ -24,8 +24,6 @@ export const TAGS: Record<string, { styles: Style[]; rooms: Room[] }> = {
   'smiling-sun': { styles: ['retro', 'boho'], rooms: ['bedroom', 'living-room'] },
   'floral-zebra': { styles: ['retro', 'animal', 'floral'], rooms: ['bedroom', 'living-room'] },
   'giraffe-among-flowers': { styles: ['retro', 'animal', 'floral'], rooms: ['bedroom', 'living-room'] },
-  'retro-eclectic-set-12': { styles: ['retro', 'boho', 'botanical', 'abstract'], rooms: ['living-room', 'bedroom'] },
-  'kids-nursery-set-6': { styles: ['retro', 'animal', 'floral'], rooms: ['bedroom', 'living-room'] },
   'cool-panda': { styles: ['kids', 'animal'], rooms: ['kids-room', 'nursery'] },
   'cool-giraffe': { styles: ['kids', 'animal'], rooms: ['kids-room', 'nursery'] },
   'scooter-ducks': { styles: ['kids', 'animal'], rooms: ['kids-room', 'bathroom', 'nursery'] },
@@ -43,8 +41,57 @@ export const TAGS: Record<string, { styles: Style[]; rooms: Room[] }> = {
   'cat-in-pink-beret': { styles: ['cat', 'animal', 'portrait'], rooms: ['bedroom', 'nursery', 'living-room'] },
   'cat-with-polka-bow': { styles: ['cat', 'animal', 'kids'], rooms: ['nursery', 'kids-room', 'bedroom'] },
   'cat-in-daisy-glasses': { styles: ['cat', 'animal', 'kids'], rooms: ['nursery', 'kids-room', 'bedroom'] },
-  'cool-animals-set': { styles: ['kids', 'animal'], rooms: ['kids-room', 'nursery'] },
-  'dog-portraits-set': { styles: ['dog', 'animal'], rooms: ['living-room', 'entryway'] },
+  // lot 3
+  'vintage-santa-teddy-bear': { styles: ['christmas', 'vintage', 'portrait'], rooms: ['living-room', 'entryway', 'kids-room'] },
+  'vintage-santa-lantern-gifts': { styles: ['christmas', 'vintage', 'portrait'], rooms: ['living-room', 'entryway'] },
+  'vintage-santa-with-sack': { styles: ['christmas', 'vintage', 'portrait'], rooms: ['living-room', 'entryway'] },
+  'mrs-claus-cookies': { styles: ['christmas', 'vintage', 'portrait'], rooms: ['kitchen', 'dining-room', 'living-room'] },
+  'vintage-christmas-tree': { styles: ['christmas', 'vintage'], rooms: ['living-room', 'entryway', 'bedroom'] },
+  'candlelit-christmas-tree': { styles: ['christmas', 'vintage'], rooms: ['living-room', 'entryway'] },
+  'vintage-christmas-wreath': { styles: ['christmas', 'vintage', 'botanical'], rooms: ['entryway', 'living-room', 'kitchen'] },
+  'vintage-mistletoe': { styles: ['christmas', 'vintage', 'botanical'], rooms: ['entryway', 'living-room', 'bedroom'] },
+  'vintage-christmas-bow': { styles: ['christmas', 'vintage', 'coquette'], rooms: ['entryway', 'living-room', 'bedroom'] },
+  'vintage-christmas-sleigh': { styles: ['christmas', 'vintage'], rooms: ['living-room', 'entryway'] },
+  'christmas-deer-red-bow': { styles: ['christmas', 'vintage', 'animal'], rooms: ['living-room', 'bedroom', 'kids-room'] },
+  'christmas-village-square': { styles: ['christmas'], rooms: ['living-room', 'kids-room', 'entryway'] },
+  'christmas-train-snowman': { styles: ['christmas', 'kids'], rooms: ['kids-room', 'living-room'] },
+  'christmas-geese-parade': { styles: ['christmas', 'vintage', 'animal'], rooms: ['kitchen', 'dining-room', 'living-room'] },
+  'gingerbread-milk-dunk': { styles: ['christmas', 'food'], rooms: ['kitchen', 'dining-room'] },
+  'gingerbread-skillet': { styles: ['christmas', 'food'], rooms: ['kitchen', 'dining-room'] },
+  'strawberry-jam-jar': { styles: ['food', 'retro'], rooms: ['kitchen', 'dining-room'] },
+  'toast-triangles': { styles: ['food', 'retro'], rooms: ['kitchen', 'dining-room'] },
+  'toast-on-scalloped-plate': { styles: ['food', 'retro'], rooms: ['kitchen', 'dining-room'] },
+  'glossy-croissant': { styles: ['food', 'retro'], rooms: ['kitchen', 'dining-room'] },
+  'red-polka-dot-bow': { styles: ['coquette'], rooms: ['bedroom', 'nursery', 'kitchen'] },
+  'polka-dot-heart-bow': { styles: ['coquette'], rooms: ['nursery', 'bedroom', 'kids-room'] },
+  'polka-dot-teacup-daisies': { styles: ['coquette', 'floral'], rooms: ['kitchen', 'dining-room', 'bedroom'] },
+  'storytime-teddy-bear': { styles: ['kids', 'coquette', 'animal'], rooms: ['nursery', 'kids-room'] },
+  'red-dog-bowl-bone': { styles: ['dog', 'coquette'], rooms: ['kitchen', 'entryway'] },
+  'dog-bowl-with-bow': { styles: ['dog', 'coquette'], rooms: ['kitchen', 'entryway'] },
+  'better-together': { styles: ['typography', 'retro'], rooms: ['bedroom', 'living-room'] },
+  'pop-art-love': { styles: ['typography', 'retro', 'abstract'], rooms: ['bedroom', 'living-room', 'home-office'] },
+  'orange-flowers-pink-hearts': { styles: ['retro', 'floral', 'abstract'], rooms: ['bedroom', 'living-room', 'bathroom'] },
+  'hot-pink-heart': { styles: ['abstract', 'coquette'], rooms: ['bedroom', 'bathroom', 'home-office'] },
+  'pink-hearts-nursery': { styles: ['kids', 'coquette'], rooms: ['nursery', 'kids-room', 'bedroom'] },
+  'floral-pink-glasses': { styles: ['coquette', 'floral'], rooms: ['bedroom', 'bathroom', 'home-office'] },
+  // sets
+  'vintage-christmas-trio-set': { styles: ['christmas', 'vintage'], rooms: ['living-room', 'entryway'] },
+  'vintage-santa-claus-set': { styles: ['christmas', 'vintage'], rooms: ['living-room', 'entryway'] },
+  'vintage-christmas-ephemera-set': { styles: ['christmas', 'vintage'], rooms: ['living-room', 'entryway'] },
+  'cozy-christmas-tree-set': { styles: ['christmas', 'vintage'], rooms: ['living-room', 'bedroom'] },
+  'checkerboard-kitchen-set': { styles: ['food', 'retro'], rooms: ['kitchen', 'dining-room'] },
+  'red-polka-dot-coquette-set': { styles: ['coquette'], rooms: ['nursery', 'kids-room', 'bedroom'] },
+  'dog-lover-polka-dot-set': { styles: ['dog', 'coquette'], rooms: ['kitchen', 'entryway'] },
+  'pink-orange-love-set': { styles: ['typography', 'retro'], rooms: ['bedroom', 'living-room'] },
+  'retro-arch-botanical-set': { styles: ['retro', 'botanical', 'abstract', 'boho'], rooms: ['living-room', 'home-office'] },
+  'retro-sunshine-botanical-set': { styles: ['retro', 'botanical', 'floral', 'boho'], rooms: ['living-room', 'bedroom', 'bathroom'] },
+  'retro-boho-portrait-set': { styles: ['retro', 'portrait', 'boho'], rooms: ['bedroom', 'living-room'] },
+  'retro-safari-animals-set': { styles: ['retro', 'animal'], rooms: ['bedroom', 'living-room'] },
+  'groovy-sunshine-set': { styles: ['retro', 'floral'], rooms: ['bedroom', 'living-room'] },
+  'cool-animals-sunglasses-set': { styles: ['kids', 'animal'], rooms: ['kids-room', 'nursery'] },
+  'boys-room-set': { styles: ['kids'], rooms: ['kids-room'] },
+  'dogs-in-glasses-set': { styles: ['dog', 'animal'], rooms: ['living-room', 'entryway'] },
+  'painted-dog-portraits-set': { styles: ['dog', 'animal'], rooms: ['living-room', 'entryway'] },
   'cat-portraits-set': { styles: ['cat', 'animal'], rooms: ['bedroom', 'nursery'] },
 };
 
@@ -80,6 +127,26 @@ const PRINT_FAQ = { q: 'How do printable wall art downloads work?', a: 'After pa
 const SIZE_FAQ = { q: 'How big can I print?', a: 'Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide.' };
 
 export const CATEGORIES: Category[] = [
+  S('christmas', 'Christmas', 'Christmas Wall Art Prints', '/img/scenes/christmas-trio-a.webp', [
+    'Vintage Santa Claus, Mrs. Claus, candlelit trees, wreaths, mistletoe, snowy villages and funny gingerbread — printable Christmas art you can hang today.',
+    'Instant download means no shipping delays: print at home or at a local print shop and frame it in minutes. Swap your art for the holidays, then back again in January.',
+  ], [PRINT_FAQ, SIZE_FAQ, { q: 'Can I get it in time for Christmas?', a: 'Yes — it is a digital download. You get the files right after payment and can print them the same day. Nothing is shipped.' }]),
+  S('vintage', 'Vintage', 'Vintage Christmas Wall Art', '/img/scenes/christmas-trio-c.webp', [
+    'Old-world holiday art on antique parchment: Victorian Santas, velvet bows, mistletoe, sleighs and candlelit trees with ornate red corners.',
+    'Frame them in warm wood or brass for a classic, nostalgic look on the mantel, in the entryway or along the stairs.',
+  ], [PRINT_FAQ, SIZE_FAQ]),
+  S('food', 'Kitchen & food', 'Kitchen & Food Art Prints', '/img/scenes/kitchen-breakfast-a.webp', [
+    'Glossy croissants, golden toast, strawberry jam and funny gingerbread — food art painted in thick, juicy strokes.',
+    'A row of three food prints above the counter or the breakfast table is one of the easiest kitchen makeovers.',
+  ], [PRINT_FAQ, SIZE_FAQ]),
+  S('coquette', 'Coquette', 'Coquette Wall Art Prints', '/img/scenes/living-polka.webp', [
+    'Bows, hearts, polka dots, teacups and pink flowers — sweet coquette decor with a textured, hand-piped look.',
+    'Lovely in a girl’s room, a nursery, a vanity corner or a kitchen with a vintage touch.',
+  ], [PRINT_FAQ, SIZE_FAQ]),
+  S('typography', 'Typography', 'Typography & Love Quote Prints', '/img/scenes/living-pop-a.webp', [
+    'Bold words and happy quotes in hot pink and orange: Better Together, LOVE and more.',
+    'Hang a quote print above the bed or the sofa — a simple way to make a room feel personal. Great for Valentine’s Day too.',
+  ], [PRINT_FAQ, SIZE_FAQ]),
   S('boho', 'Boho', 'Boho Wall Art Prints', '/img/scenes/living-retro-a.webp', [
     'Warm, sun-washed colors, hand-painted textures and organic shapes: our boho prints bring a relaxed, collected feel to any room.',
     'Pair terracotta and mustard tones with rattan, linen and plants. Hang two or three prints together above a sofa or bed for an easy gallery wall.',
@@ -136,12 +203,12 @@ export const CATEGORIES: Category[] = [
     'Gentle, cheerful prints for a baby’s first room: rainbows, daisies, a smiling sun and sweet animals.',
     'Hang a row of three prints above the crib or changing table, securely fixed and out of reach.',
   ], [PRINT_FAQ, SIZE_FAQ]),
-  R('dining-room', 'Dining room', 'Dining Room Wall Art', '', [
+  R('dining-room', 'Dining room', 'Dining Room Wall Art', '/img/scenes/kitchen-breakfast-b.webp', [
     'Still lifes with vases, citrus and flowers are a natural fit for the dining area and breakfast nook.',
     'One larger print centered above the table, or two medium prints side by side, keeps the space elegant.',
   ], [PRINT_FAQ, SIZE_FAQ]),
-  R('kitchen', 'Kitchen', 'Kitchen Wall Art', '', [
-    'Bright citrus and floral still lifes add color to the kitchen without clutter.',
+  R('kitchen', 'Kitchen', 'Kitchen Wall Art', '/img/scenes/kitchen-breakfast-a.webp', [
+    'Glossy croissants, toast and jam on a checkerboard, red polka-dot teacups, funny gingerbread and bright citrus still lifes add color to the kitchen without clutter.',
     'Print a smaller size (A4 or 8×10 in) for shelves and narrow walls; matte paper avoids reflections from kitchen lights.',
   ], [PRINT_FAQ, SIZE_FAQ]),
   R('bathroom', 'Bathroom', 'Bathroom Wall Art', '', [
@@ -169,13 +236,13 @@ export const productsIn = (c: Category) =>
 export const categoriesOf = (p: Product) => CATEGORIES.filter(c => productsIn(c).some(x => x.sku === p.sku));
 
 const STYLE_NAMES: Record<Style, string> = {
+  christmas: 'Christmas', vintage: 'Vintage', coquette: 'Coquette', typography: 'Typography', food: 'Kitchen',
   retro: 'Retro', boho: 'Boho', botanical: 'Botanical', abstract: 'Abstract', floral: 'Floral', portrait: 'Portrait', animal: 'Animal', kids: 'Kids', dog: 'Dog', cat: 'Cat',
 };
-/** e.g. "Floral Cat Print — Kids Animal Wall Art" (keyword-rich, human readable). */
-export function productHeadline(p: Product) {
-  const st = tagsOf(p).styles.slice(0, 2).map(s => STYLE_NAMES[s]).join(' ');
-  return `${p.title} ${p.kind === 'bundle' ? '' : 'Print '}— ${st} Wall Art`.replace(/\s+/g, ' ');
-}
+/** Page <title>: the keyword-rich product title. */
+export const productHeadline = (p: Product) => p.title;
+/** e.g. "Christmas · Vintage wall art" for the line under the H1. */
+export const styleLine = (p: Product) => tagsOf(p).styles.slice(0, 3).map(s => STYLE_NAMES[s]).join(' · ') + ' wall art';
 /** Main category for breadcrumbs: first room for kids, first style otherwise. */
 export function primaryCategory(p: Product) {
   const t = tagsOf(p);

@@ -63,7 +63,7 @@ export function ProductCard({ p, onAdded }: { p: Product; onAdded?: () => void }
       </div>
       <div className="p-4 flex flex-col gap-1 flex-1">
         <span className="text-[11px] uppercase tracking-wider text-stone-500">{p.kind === 'bundle' ? 'Bundle' : p.collection}</span>
-        <h3 className="font-serif-display font-bold text-stone-900 leading-snug">
+        <h3 className="font-serif-display font-bold text-stone-900 leading-snug text-[15px] line-clamp-3">
           <a {...linkProps(`/p/${p.slug}`)}>{p.title}</a>
         </h3>
         <div className="mt-auto pt-3 flex items-center justify-between">

@@ -8,7 +8,7 @@ import { SUPPORT_EMAIL } from '../data/catalog';
 
 const NAV = [
   { href: '/shop', label: 'Shop all' },
-  { href: '/shop?c=bundles', label: 'Bundles' },
+  { href: '/shop?c=bundles', label: 'Matching sets' },
   { href: '/faq', label: 'FAQ' },
 ];
 
@@ -101,7 +101,7 @@ export function Footer() {
         <div className="flex flex-col gap-2">
           <span className="font-semibold">Shop</span>
           <a {...linkProps('/shop')} className="text-stone-600 hover:text-[#ED1C80]">All prints</a>
-          <a {...linkProps('/shop?c=bundles')} className="text-stone-600 hover:text-[#ED1C80]">Bundles</a>
+          <a {...linkProps('/shop?c=bundles')} className="text-stone-600 hover:text-[#ED1C80]">Matching sets</a>
           <a {...linkProps('/faq')} className="text-stone-600 hover:text-[#ED1C80]">FAQ &amp; printing guide</a>
         </div>
         <div className="flex flex-col gap-2">

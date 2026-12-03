@@ -8,6 +8,6 @@ export const handle = async (request: Request, env: Env) => {
   return json({
     order: g.o,
     expires: g.e,
-    items: g.s.map(s => ({ sku: s, title: bySku(s)?.title, image: bySku(s)?.image })),
+    items: g.s.map(s => ({ sku: s, title: bySku(s)?.name, image: bySku(s)?.image })),
   });
 };

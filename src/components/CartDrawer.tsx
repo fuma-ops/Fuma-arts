@@ -114,11 +114,11 @@ export function CartDrawer({ open, onClose }: { open: boolean; onClose: () => vo
             <div key={p.sku} className="flex gap-3 items-center">
               <img src={p.image} alt="" className="w-14 h-20 object-cover rounded" />
               <div className="flex-1 min-w-0">
-                <p className="text-sm font-semibold truncate">{p.title}</p>
+                <p className="text-sm font-semibold truncate">{p.name}</p>
                 <p className="text-xs text-stone-500">{p.kind === 'bundle' ? `${p.includes!.length} prints · all sizes` : 'Digital download · all sizes'}</p>
               </div>
               <span className="text-sm font-bold">{money(p.price)}</span>
-              <button onClick={() => cart.remove(p.sku)} className="p-2 text-stone-400 hover:text-red-600" aria-label={`Remove ${p.title}`}>
+              <button onClick={() => cart.remove(p.sku)} className="p-2 text-stone-400 hover:text-red-600" aria-label={`Remove ${p.name}`}>
                 <Trash2 className="w-4 h-4" />
               </button>
             </div>
