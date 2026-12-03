@@ -10,7 +10,7 @@ export function ProductCard({ p, onAdded }: { p: Product; onAdded?: () => void }
   const scene = cardScene(p);
   const views = scene
     ? [
-        { src: scene, alt: `${p.title} framed on a wall`, label: /framed-/.test(scene) ? 'Framed' : /carry-/.test(scene) ? 'Full set' : 'On the wall' },
+        { src: scene, alt: `${p.title} framed on a wall`, label: /framed-|carry-/.test(scene) ? 'Framed' : 'On the wall' },
         { src: p.image, alt: `${p.title} — ${p.collection} printable wall art`, label: p.kind === 'bundle' ? 'All prints' : 'The artwork' },
       ]
     : [{ src: p.image, alt: `${p.title} — ${p.collection} printable wall art`, label: '' }];
