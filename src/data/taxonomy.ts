@@ -1,7 +1,7 @@
 // SEO taxonomy: which styles and rooms each print suits, and the category landing pages.
 import { ALL_PRODUCTS, Product } from './catalog';
 
-export type Style = 'retro' | 'boho' | 'botanical' | 'abstract' | 'floral' | 'portrait' | 'animal' | 'kids';
+export type Style = 'retro' | 'boho' | 'botanical' | 'abstract' | 'floral' | 'portrait' | 'animal' | 'kids' | 'dog' | 'cat';
 export type Room = 'living-room' | 'bedroom' | 'kids-room' | 'nursery' | 'dining-room' | 'kitchen' | 'bathroom' | 'home-office' | 'entryway';
 
 /** Tags chosen from the actual artwork content. */
@@ -18,14 +18,34 @@ export const TAGS: Record<string, { styles: Style[]; rooms: Room[] }> = {
   'sculptural-vase': { styles: ['retro', 'botanical', 'abstract'], rooms: ['living-room', 'dining-room', 'entryway'] },
   'coral-bloom': { styles: ['retro', 'floral', 'botanical'], rooms: ['bedroom', 'bathroom', 'living-room'] },
   'sun-garden': { styles: ['retro', 'floral', 'botanical', 'boho'], rooms: ['bedroom', 'living-room', 'bathroom'] },
-  'pink-daisy-confetti': { styles: ['kids', 'floral', 'retro'], rooms: ['nursery', 'kids-room'] },
+  'pink-daisy-confetti': { styles: ['kids', 'floral'], rooms: ['nursery', 'kids-room'] },
   'floral-cat': { styles: ['kids', 'animal', 'floral'], rooms: ['kids-room', 'nursery'] },
-  'rainbow-garden': { styles: ['kids', 'floral', 'retro'], rooms: ['nursery', 'kids-room'] },
-  'smiling-sun': { styles: ['kids', 'retro', 'boho'], rooms: ['nursery', 'kids-room'] },
+  'rainbow-garden': { styles: ['kids', 'floral'], rooms: ['nursery', 'kids-room'] },
+  'smiling-sun': { styles: ['kids'], rooms: ['nursery', 'kids-room'] },
   'floral-zebra': { styles: ['kids', 'animal', 'floral'], rooms: ['kids-room', 'nursery'] },
   'giraffe-among-flowers': { styles: ['kids', 'animal', 'floral'], rooms: ['nursery', 'kids-room'] },
   'retro-eclectic-set-12': { styles: ['retro', 'boho', 'botanical', 'abstract'], rooms: ['living-room', 'bedroom'] },
   'kids-nursery-set-6': { styles: ['kids', 'animal', 'floral'], rooms: ['nursery', 'kids-room'] },
+  'cool-panda': { styles: ['kids', 'animal'], rooms: ['kids-room', 'nursery'] },
+  'cool-giraffe': { styles: ['kids', 'animal'], rooms: ['kids-room', 'nursery'] },
+  'scooter-ducks': { styles: ['kids', 'animal'], rooms: ['kids-room', 'bathroom', 'nursery'] },
+  'vintage-convertibles': { styles: ['kids'], rooms: ['kids-room'] },
+  'brothers-best-friends': { styles: ['kids'], rooms: ['kids-room'] },
+  'scooter-cats': { styles: ['animal', 'cat', 'kids'], rooms: ['kids-room', 'living-room', 'entryway'] },
+  'scooter-dachshunds': { styles: ['animal', 'dog', 'kids'], rooms: ['kids-room', 'living-room', 'entryway'] },
+  'lavender-frenchie': { styles: ['dog', 'animal', 'portrait'], rooms: ['living-room', 'bedroom', 'entryway'] },
+  'corgi-in-beret': { styles: ['dog', 'animal', 'portrait'], rooms: ['living-room', 'kids-room', 'entryway'] },
+  'teal-dachshund': { styles: ['dog', 'animal', 'portrait'], rooms: ['living-room', 'home-office', 'entryway'] },
+  'curly-poodle': { styles: ['dog', 'animal', 'portrait'], rooms: ['living-room', 'bedroom', 'bathroom'] },
+  'dachshund-with-bow': { styles: ['dog', 'animal', 'portrait'], rooms: ['bedroom', 'living-room', 'entryway'] },
+  'flower-dalmatian': { styles: ['dog', 'animal', 'floral'], rooms: ['kids-room', 'living-room', 'nursery'] },
+  'cat-in-mustard-scarf': { styles: ['cat', 'animal', 'portrait'], rooms: ['bedroom', 'nursery', 'living-room'] },
+  'cat-in-pink-beret': { styles: ['cat', 'animal', 'portrait'], rooms: ['bedroom', 'nursery', 'living-room'] },
+  'cat-with-polka-bow': { styles: ['cat', 'animal', 'kids'], rooms: ['nursery', 'kids-room', 'bedroom'] },
+  'cat-in-daisy-glasses': { styles: ['cat', 'animal', 'kids'], rooms: ['nursery', 'kids-room', 'bedroom'] },
+  'cool-animals-set': { styles: ['kids', 'animal'], rooms: ['kids-room', 'nursery'] },
+  'dog-portraits-set': { styles: ['dog', 'animal'], rooms: ['living-room', 'entryway'] },
+  'cat-portraits-set': { styles: ['cat', 'animal'], rooms: ['bedroom', 'nursery'] },
 };
 
 export const tagsOf = (p: Product) => TAGS[p.slug] || { styles: [], rooms: [] };
@@ -84,14 +104,22 @@ export const CATEGORIES: Category[] = [
     'Stylized portraits of women framed by flowers, suns and bold patterns — statement pieces with a vintage poster feel.',
     'A portrait print works beautifully alone above a console or bedside table, or as the centerpiece of a gallery wall.',
   ], [PRINT_FAQ, SIZE_FAQ]),
-  S('animal', 'Animal', 'Animal Wall Art for Kids', '/img/scenes/kidsroom-kids.webp', [
-    'A floral cat, a striped zebra and a sweet giraffe surrounded by big retro flowers — playful animal art for little ones.',
+  S('animal', 'Animal', 'Animal Wall Art Prints', '/img/scenes/kidsroom-kids.webp', [
+    'Cool pandas and giraffes in sunglasses, scooter-riding ducks, painted dogs and cozy cats — playful animal art with personality.',
     'Hang them at child height in a playroom, or mix with rainbow and sun prints for a cheerful nursery gallery wall.',
   ], [PRINT_FAQ, SIZE_FAQ]),
   S('kids', 'Kids', 'Kids Wall Art Prints', '/img/scenes/nursery-kids.webp', [
     'Bright, happy prints for kids’ rooms and nurseries: rainbows, smiling suns, daisies and friendly animals with a hand-painted look.',
     'Printable art is perfect for growing kids: change prints as their taste evolves, or print several sizes for a playful gallery wall.',
   ], [PRINT_FAQ, SIZE_FAQ]),
+  S('dog', 'Dog', 'Dog Wall Art Prints', '/img/scenes/living-dogs-a.webp', [
+    'Whimsical painted dog portraits full of personality: sunglasses, berets, bows and scarves on frenchies, corgis, dachshunds, poodles and dalmatians.',
+    'A happy pick for dog lovers — hang one by the entryway, or build a gallery wall of portraits in the living room.',
+  ], [PRINT_FAQ, SIZE_FAQ, { q: 'Is it a good gift for a dog lover?', a: 'Yes — it downloads instantly, so it is a perfect last-minute gift: print it at home or at a print shop and frame it.' }]),
+  S('cat', 'Cat', 'Cat Wall Art Prints', '/img/scenes/bedroom-cats-a.webp', [
+    'Cozy cat portraits in scarves, berets, bows and daisy glasses, painted in soft pinks, teals and warm oranges.',
+    'Sweet in a bedroom, nursery or reading corner — and an easy gift for any cat lover.',
+  ], [PRINT_FAQ, SIZE_FAQ, { q: 'Is it a good gift for a cat lover?', a: 'Yes — it downloads instantly, so it is a perfect last-minute gift: print it at home or at a print shop and frame it.' }]),
   R('living-room', 'Living room', 'Living Room Wall Art', '/img/scenes/living-retro-b.webp', [
     'Above the sofa is the easiest place to make a statement. A row of three matching prints creates a balanced, gallery-style look.',
     'Tip: leave 15–25 cm (6–10 in) between the top of the sofa and the bottom of the frames, and keep the same spacing between frames.',
@@ -141,7 +169,7 @@ export const productsIn = (c: Category) =>
 export const categoriesOf = (p: Product) => CATEGORIES.filter(c => productsIn(c).some(x => x.sku === p.sku));
 
 const STYLE_NAMES: Record<Style, string> = {
-  retro: 'Retro', boho: 'Boho', botanical: 'Botanical', abstract: 'Abstract', floral: 'Floral', portrait: 'Portrait', animal: 'Animal', kids: 'Kids',
+  retro: 'Retro', boho: 'Boho', botanical: 'Botanical', abstract: 'Abstract', floral: 'Floral', portrait: 'Portrait', animal: 'Animal', kids: 'Kids', dog: 'Dog', cat: 'Cat',
 };
 /** e.g. "Floral Cat Print — Kids Animal Wall Art" (keyword-rich, human readable). */
 export function productHeadline(p: Product) {

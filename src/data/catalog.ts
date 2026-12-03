@@ -2,7 +2,8 @@
 // Imported by the storefront AND by the Cloudflare Pages Functions (server-side price check),
 // so keep this file free of React / browser code.
 
-export type Collection = 'Retro Eclectic' | 'Kids & Nursery';
+export type Collection = 'Retro Eclectic' | 'Kids & Nursery' | 'Cool Animals' | 'Dog Portraits' | 'Cat Portraits';
+export const COLLECTIONS: Collection[] = ['Retro Eclectic', 'Kids & Nursery', 'Cool Animals', 'Dog Portraits', 'Cat Portraits'];
 
 export interface Product {
   sku: string;
@@ -53,6 +54,27 @@ const SCENES: Record<string, string[]> = {
   'smiling-sun': ['bedroom-kids-a', 'kidsroom-kids', 'nursery-kids'],
   'floral-zebra': ['bedroom-kids-c', 'kidsroom-kids'],
   'giraffe-among-flowers': ['shelf-kids', 'bedroom-kids-b', 'kidsroom-kids'],
+  // lot 2
+  'cool-panda': ['pompom-cool-panda', 'kidsroom-cool', 'bedroom-cool-a', 'gallery-kids'],
+  'cool-giraffe': ['pompom-cool-giraffe', 'kidsroom-cool', 'bedroom-cool-a', 'gallery-kids'],
+  'scooter-ducks': ['pompom-scooter-ducks', 'kidsroom-cool', 'gallery-kids'],
+  'vintage-convertibles': ['pompom-vintage-convertibles', 'kidsroom-cool', 'gallery-kids'],
+  'brothers-best-friends': ['pompom-brothers-best-friends', 'nursery-cool', 'gallery-kids'],
+  'scooter-cats': ['pompom-scooter-cats', 'nursery-cool', 'bedroom-cool-b', 'gallery-kids'],
+  'scooter-dachshunds': ['pompom-scooter-dachshunds', 'nursery-cool', 'bedroom-cool-b', 'gallery-kids'],
+  'lavender-frenchie': ['living-dogs-a', 'framed-lavender-frenchie', 'gallery-pets'],
+  'corgi-in-beret': ['living-dogs-b', 'framed-corgi-in-beret', 'pompom-corgi-in-beret', 'gallery-pets'],
+  'teal-dachshund': ['living-dogs-b', 'framed-teal-dachshund', 'gallery-pets'],
+  'curly-poodle': ['living-dogs-a', 'framed-curly-poodle', 'gallery-pets'],
+  'dachshund-with-bow': ['living-dogs-a', 'framed-dachshund-with-bow', 'gallery-pets'],
+  'flower-dalmatian': ['living-dogs-b', 'framed-flower-dalmatian', 'pompom-flower-dalmatian', 'gallery-pets'],
+  'cat-in-mustard-scarf': ['bedroom-cats-a', 'framed-cat-in-mustard-scarf', 'gallery-pets'],
+  'cat-in-pink-beret': ['bedroom-cats-a', 'framed-cat-in-pink-beret', 'gallery-pets'],
+  'cat-with-polka-bow': ['bedroom-cats-b', 'framed-cat-with-polka-bow', 'pompom-cat-with-polka-bow', 'gallery-kids'],
+  'cat-in-daisy-glasses': ['bedroom-cats-b', 'framed-cat-in-daisy-glasses', 'pompom-cat-in-daisy-glasses', 'gallery-pets'],
+  'cool-animals-set': ['carry-cool-animals-set', 'gallery-kids', 'kidsroom-cool', 'nursery-cool'],
+  'dog-portraits-set': ['carry-dog-portraits-set', 'gallery-pets', 'living-dogs-a', 'living-dogs-b'],
+  'cat-portraits-set': ['carry-cat-portraits-set', 'gallery-pets', 'bedroom-cats-a', 'bedroom-cats-b'],
 };
 
 const retro = (n: string, slug: string, title: string, short: string): Product => ({
@@ -87,6 +109,25 @@ const kids = (n: string, slug: string, title: string, short: string): Product =>
   keywords: ['kids wall art', 'nursery decor', 'printable nursery art', 'playroom poster', 'digital download'],
 });
 
+const EXTRA_COPY: Record<string, string> = {
+  'Cool Animals': 'Bold, flat colors and clean shapes with a fun attitude — perfect for kids’ rooms, playrooms and nurseries.',
+  'Dog Portraits': 'A whimsical painted dog portrait with lots of personality — a happy gift for dog lovers and a fun piece for living rooms, entryways and kids’ rooms.',
+  'Cat Portraits': 'A cozy, hand-painted cat portrait with soft colors — lovely for cat lovers, bedrooms, nurseries and reading corners.',
+};
+const extra = (prefix: string, n: string, slug: string, title: string, collection: Collection, short: string): Product => ({
+  sku: `FUMA-${prefix}-${n}`,
+  slug,
+  title,
+  collection,
+  kind: 'print',
+  price: 1,
+  short,
+  description: `${short} ${EXTRA_COPY[collection]} Instant digital download — print at home, at a local print shop or with an online printing service.`,
+  image: `/img/products/${slug}.webp`,
+  gallery: (SCENES[slug] || []).map(s => `/img/scenes/${s}.webp`),
+  keywords: [],
+});
+
 export const PRINTS: Product[] = [
   retro('01', 'sunset-garden', 'Sunset Garden', 'A bold retro-inspired abstract print with warm sunset tones and organic shapes.'),
   retro('02', 'groovy-botanicals', 'Groovy Botanicals', 'A playful botanical print with a groovy retro composition.'),
@@ -106,6 +147,26 @@ export const PRINTS: Product[] = [
   kids('08', 'smiling-sun', 'Smiling Sun', 'A happy smiling sun with groovy pink and orange rays.'),
   kids('09', 'floral-zebra', 'Floral Zebra', 'A striped zebra peeking through oversized retro flowers.'),
   kids('10', 'giraffe-among-flowers', 'Giraffe Among Flowers', 'A sweet giraffe among big orange and pink blooms.'),
+  // ---- Cool Animals (flat, bold, playful) ----
+  extra('COOL', '01', 'cool-panda', 'Cool Panda', 'Cool Animals', 'A smiling panda in black sunglasses and a red star bandana on a sky-blue background.'),
+  extra('COOL', '02', 'cool-giraffe', 'Cool Giraffe', 'Cool Animals', 'A laid-back giraffe in sunglasses with a red star bandana on a bright blue sky.'),
+  extra('COOL', '03', 'scooter-ducks', 'Scooter Ducks', 'Cool Animals', 'Two happy ducks in baseball caps riding a blue kick scooter together.'),
+  extra('COOL', '04', 'vintage-convertibles', 'Vintage Convertibles', 'Cool Animals', 'Three vintage convertible cars stacked in red, blue and green on a cream background.'),
+  extra('COOL', '05', 'brothers-best-friends', 'Brothers Make the Best Friends', 'Cool Animals', 'Colorful hand-lettered quote “Brothers make the best friends” with stars and blue stripes.'),
+  extra('COOL', '06', 'scooter-cats', 'Scooter Cats', 'Cool Animals', 'Two cool cats in sunglasses and scarves riding a cream vintage scooter on blue wavy stripes.'),
+  extra('COOL', '07', 'scooter-dachshunds', 'Scooter Dachshunds', 'Cool Animals', 'Two dachshunds in sunglasses and red scarves cruising on a vintage scooter over blue wavy stripes.'),
+  // ---- Dog Portraits (painterly, textured) ----
+  extra('DOG', '01', 'lavender-frenchie', 'Lavender Frenchie', 'Dog Portraits', 'A lavender French bulldog in round pink sunglasses, pearls and a polka-dot top.'),
+  extra('DOG', '02', 'corgi-in-beret', 'Corgi in a Beret', 'Dog Portraits', 'A smiling corgi in a teal beret and striped scarf, with a thick painted texture.'),
+  extra('DOG', '03', 'teal-dachshund', 'Teal Dachshund', 'Dog Portraits', 'A teal dachshund in yellow round sunglasses and a pink polka-dot sweater, in profile.'),
+  extra('DOG', '04', 'curly-poodle', 'Curly Poodle', 'Dog Portraits', 'A curly red poodle with yellow flower-print glasses and a playful pink tongue.'),
+  extra('DOG', '05', 'dachshund-with-bow', 'Dachshund with a Bow', 'Dog Portraits', 'An elegant dachshund in floral sunglasses, a ruffled polka-dot sweater and a red bow.'),
+  extra('DOG', '06', 'flower-dalmatian', 'Flower Dalmatian', 'Dog Portraits', 'A sweet dalmatian with a daisy bandana and painted tulips, in a thick textured style.'),
+  // ---- Cat Portraits (soft, cozy) ----
+  extra('CAT', '01', 'cat-in-mustard-scarf', 'Cat in a Mustard Scarf', 'Cat Portraits', 'A fluffy grey cat with teal ears, dreaming in a cozy mustard scarf.'),
+  extra('CAT', '02', 'cat-in-pink-beret', 'Cat in a Pink Beret', 'Cat Portraits', 'A ginger tabby in a pink beret and a striped teal scarf, eyes softly closed.'),
+  extra('CAT', '03', 'cat-with-polka-bow', 'Cat with a Polka Bow', 'Cat Portraits', 'A cream kitten with a pink polka-dot bow, a dotted scarf and a heart sweater.'),
+  extra('CAT', '04', 'cat-in-daisy-glasses', 'Cat in Daisy Glasses', 'Cat Portraits', 'A grey cat in yellow daisy glasses, a heart scarf and a flowery green sweater.'),
 ];
 
 export const BUNDLES: Product[] = [
@@ -142,7 +203,28 @@ export const BUNDLES: Product[] = [
     includes: PRINTS.filter(p => p.collection === 'Kids & Nursery').map(p => p.sku),
     keywords: ['nursery print set', 'kids gallery wall', 'printable nursery bundle'],
   },
+  setOf('COOL', 'cool-animals-set', 'Cool Animals', 'Cool Animals — Complete Set', 'All the Cool Animals prints in one download — a bold, fun gallery wall for a kids’ room or playroom.'),
+  setOf('DOG', 'dog-portraits-set', 'Dog Portraits', 'Dog Portraits — Complete Set', 'All the painted dog portraits in one download — a happy gallery wall for dog lovers.'),
+  setOf('CAT', 'cat-portraits-set', 'Cat Portraits', 'Cat Portraits — Complete Set', 'All the cozy cat portraits in one download — a sweet gallery wall for cat lovers.'),
 ];
+
+function setOf(prefix: string, slug: string, collection: Collection, title: string, short: string): Product {
+  const items = PRINTS.filter(p => p.collection === collection);
+  return {
+    sku: `FUMA-SET-${prefix}-${items.length}`,
+    slug,
+    title: `${title} of ${items.length}`,
+    collection,
+    kind: 'bundle',
+    price: 3,
+    short,
+    description: `${short} Includes: ${items.map(p => p.title).join(', ')}. Each print comes in all the sizes listed below.`,
+    image: `/img/bundles/${slug}.webp`,
+    gallery: (SCENES[slug] || []).map(s => `/img/scenes/${s}.webp`),
+    includes: items.map(p => p.sku),
+    keywords: [],
+  };
+}
 
 export const ALL_PRODUCTS: Product[] = [...PRINTS, ...BUNDLES];
 

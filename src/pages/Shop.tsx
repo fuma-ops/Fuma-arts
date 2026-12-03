@@ -1,6 +1,6 @@
 import React from 'react';
 import { Download, Printer, Ruler, ShieldCheck, Check } from 'lucide-react';
-import { ALL_PRODUCTS, BUNDLES, FILE_FORMATS, PRINTS, Product, SITE_URL, bySku, bySlug } from '../data/catalog';
+import { ALL_PRODUCTS, BUNDLES, COLLECTIONS, FILE_FORMATS, PRINTS, Product, SITE_URL, bySku, bySlug } from '../data/catalog';
 import { ProductCard } from '../components/ProductCard';
 import { Gallery, Slide } from '../components/Gallery';
 import { Breadcrumbs, JsonLd } from '../components/Seo';
@@ -100,11 +100,11 @@ export function Home({ onAdded }: { onAdded: () => void }) {
         }}
       />
 
-      {(['Retro Eclectic', 'Kids & Nursery'] as const).map(c => (
+      {COLLECTIONS.map(c => (
         <section key={c} className="max-w-6xl mx-auto px-4 mt-14">
           <div className="flex items-end justify-between mb-5">
             <h2 className="font-serif-display text-2xl md:text-3xl font-bold">{c}</h2>
-            <a {...linkProps(`/shop?c=${c === 'Retro Eclectic' ? 'retro' : 'kids'}`)} className="text-sm text-[#ED1C80] font-semibold">
+            <a {...linkProps(`/shop?c=${COLLECTION_KEY[c]}`)} className="text-sm text-[#ED1C80] font-semibold">
               See all →
             </a>
           </div>
@@ -128,10 +128,19 @@ export function Home({ onAdded }: { onAdded: () => void }) {
   );
 }
 
+export const COLLECTION_KEY: Record<string, string> = {
+  'Retro Eclectic': 'retro',
+  'Kids & Nursery': 'kids',
+  'Cool Animals': 'cool-animals',
+  'Dog Portraits': 'dogs',
+  'Cat Portraits': 'cats',
+};
+
 const FILTERS: Record<string, { label: string; match: (p: Product) => boolean }> = {
   all: { label: 'All', match: () => true },
-  retro: { label: 'Retro Eclectic', match: p => p.kind === 'print' && p.collection === 'Retro Eclectic' },
-  kids: { label: 'Kids & Nursery', match: p => p.kind === 'print' && p.collection === 'Kids & Nursery' },
+  ...Object.fromEntries(
+    COLLECTIONS.map(c => [COLLECTION_KEY[c], { label: c, match: (p: Product) => p.kind === 'print' && p.collection === c }]),
+  ),
   bundles: { label: 'Bundles', match: p => p.kind === 'bundle' },
 };
 
