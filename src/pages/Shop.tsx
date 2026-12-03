@@ -43,8 +43,8 @@ export function Home({ onAdded }: { onAdded: () => void }) {
           </div>
         </div>
         <img
-          src="/img/scenes/christmas-trio-a.webp"
-          alt="Vintage Santa, Christmas tree and Mrs. Claus prints framed in a living room"
+          src="/img/scenes/mantel-christmas-a.webp"
+          alt="Vintage Santa, Christmas tree and Mrs. Claus prints framed above a Christmas fireplace"
           className="rounded-3xl shadow-lg w-full aspect-[3/2] object-cover"
           width={1400}
           height={933}

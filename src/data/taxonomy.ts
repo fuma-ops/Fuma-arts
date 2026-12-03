@@ -127,11 +127,11 @@ const PRINT_FAQ = { q: 'How do printable wall art downloads work?', a: 'After pa
 const SIZE_FAQ = { q: 'How big can I print?', a: 'Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide.' };
 
 export const CATEGORIES: Category[] = [
-  S('christmas', 'Christmas', 'Christmas Wall Art Prints', '/img/scenes/christmas-trio-a.webp', [
+  S('christmas', 'Christmas', 'Christmas Wall Art Prints', '/img/scenes/mantel-christmas-a.webp', [
     'Vintage Santa Claus, Mrs. Claus, candlelit trees, wreaths, mistletoe, snowy villages and funny gingerbread — printable Christmas art you can hang today.',
     'Instant download means no shipping delays: print at home or at a local print shop and frame it in minutes. Swap your art for the holidays, then back again in January.',
   ], [PRINT_FAQ, SIZE_FAQ, { q: 'Can I get it in time for Christmas?', a: 'Yes — it is a digital download. You get the files right after payment and can print them the same day. Nothing is shipped.' }]),
-  S('vintage', 'Vintage', 'Vintage Christmas Wall Art', '/img/scenes/christmas-trio-c.webp', [
+  S('vintage', 'Vintage', 'Vintage Christmas Wall Art', '/img/scenes/mantel-christmas-b.webp', [
     'Old-world holiday art on antique parchment: Victorian Santas, velvet bows, mistletoe, sleighs and candlelit trees with ornate red corners.',
     'Frame them in warm wood or brass for a classic, nostalgic look on the mantel, in the entryway or along the stairs.',
   ], [PRINT_FAQ, SIZE_FAQ]),
@@ -143,7 +143,7 @@ export const CATEGORIES: Category[] = [
     'Bows, hearts, polka dots, teacups and pink flowers — sweet coquette decor with a textured, hand-piped look.',
     'Lovely in a girl’s room, a nursery, a vanity corner or a kitchen with a vintage touch.',
   ], [PRINT_FAQ, SIZE_FAQ]),
-  S('typography', 'Typography', 'Typography & Love Quote Prints', '/img/scenes/living-pop-a.webp', [
+  S('typography', 'Typography', 'Typography & Love Quote Prints', '/img/scenes/bedroom-pink-pop-a.webp', [
     'Bold words and happy quotes in hot pink and orange: Better Together, LOVE and more.',
     'Hang a quote print above the bed or the sofa — a simple way to make a room feel personal. Great for Valentine’s Day too.',
   ], [PRINT_FAQ, SIZE_FAQ]),
