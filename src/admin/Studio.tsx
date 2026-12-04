@@ -3,7 +3,7 @@ import { ArrowLeft, Check, ImagePlus, Loader2, Trash2, Wand2 } from 'lucide-reac
 import { MockupTemplate, Product, Store, extraImage } from '../data/catalog';
 import { api } from './api';
 import { Card, Field, btnGhost, btnPrimary, inputCls, slugify } from './ui';
-import { canvas, compose, detectOpenings, feedJpg, loadImage, resize, toBlob } from './pipeline';
+import { DEFAULT_FRAME, FrameOpt, artPalette, canvas, compose, detectOpenings, feedJpg, loadImage, needsBackground, resize, toBlob } from './pipeline';
 
 type Update = (fn: (s: Store) => Store) => void;
 
@@ -159,7 +159,10 @@ function drawOverlay(img: HTMLImageElement, openings: MockupTemplate['openings']
 
 function Compose({ tpl, store, update, onBack }: { tpl: MockupTemplate; store: Store; update: Update; onBack: () => void }) {
   const [slots, setSlots] = useState<(string | null)[]>(() => tpl.openings.map(() => null));
-  const [fits, setFits] = useState<('fit' | 'fill')[]>(() => tpl.openings.map(() => 'fit'));
+  const [fits, setFits] = useState<FrameOpt[]>(() => tpl.openings.map(() => ({ ...DEFAULT_FRAME })));
+  const setOpt = (patch: Partial<FrameOpt>) => setFits(a => a.map((x, k) => (k === active ? { ...x, ...patch } : x)));
+  const [palette, setPalette] = useState<string[]>([]);
+  const [artSize, setArtSize] = useState<{ width: number; height: number } | null>(null);
   const [active, setActive] = useState(0);
   const [q, setQ] = useState('');
   const [col, setCol] = useState('');
@@ -201,7 +204,26 @@ function Compose({ tpl, store, update, onBack }: { tpl: MockupTemplate; store: S
     return () => {
       stop = true;
     };
-  }, [slots.join('|'), fits.join('|')]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [slots.join('|'), JSON.stringify(fits)]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  // colours that go with the artwork of the active frame
+  useEffect(() => {
+    const p = bySku(slots[active]);
+    if (!p) {
+      setPalette([]);
+      setArtSize(null);
+      return;
+    }
+    let stop = false;
+    loadImage(p.image).then(im => {
+      if (stop) return;
+      setArtSize({ width: im.width, height: im.height });
+      setPalette(artPalette(im));
+    });
+    return () => {
+      stop = true;
+    };
+  }, [slots[active], active]); // eslint-disable-line react-hooks/exhaustive-deps
 
   async function saveScene() {
     setMsg('Création de la scène en pleine qualité…');
@@ -269,17 +291,13 @@ function Compose({ tpl, store, update, onBack }: { tpl: MockupTemplate; store: S
           <p className="font-semibold">
             Cadre {active + 1} : choisis l’œuvre {slots[active] && <button onClick={() => setSlots(s => s.map((x, k) => (k === active ? null : x)))} className="text-xs text-red-600 ml-2">vider</button>}
           </p>
-          <p className="flex gap-1 text-xs">
-            {(['fit', 'fill'] as const).map(f => (
-              <button
-                key={f}
-                onClick={() => setFits(a => a.map((x, k) => (k === active ? f : x)))}
-                className={`px-2.5 py-1 rounded-full border ${fits[active] === f ? 'bg-[#ED1C80] border-[#ED1C80] text-white' : 'bg-white border-stone-300'}`}
-              >
-                {f === 'fit' ? 'Œuvre entière (ajuster)' : 'Remplir le cadre (recadrer)'}
-              </button>
-            ))}
-          </p>
+          <FrameOptions
+            o={fits[active]}
+            set={setOpt}
+            palette={palette}
+            needed={artSize ? needsBackground(artSize, tpl.openings[active].quad, fits[active]) : true}
+            onAll={() => setFits(a2 => a2.map(() => ({ ...fits[active] })))}
+          />
           <div className="flex gap-2">
             <input className={inputCls} placeholder="Rechercher…" value={q} onChange={e => setQ(e.target.value)} />
             <select className={`${inputCls} w-auto`} value={col} onChange={e => setCol(e.target.value)}>
@@ -366,6 +384,56 @@ function Compose({ tpl, store, update, onBack }: { tpl: MockupTemplate; store: S
         </button>
         {msg && <p className="text-sm">{msg}</p>}
       </Card>
+    </div>
+  );
+}
+
+function FrameOptions({ o, set, palette, needed, onAll }: { o: FrameOpt; set: (p: Partial<FrameOpt>) => void; palette: string[]; needed: boolean; onAll: () => void }) {
+  const chip = (on: boolean) => `px-2.5 py-1 rounded-full border text-xs ${on ? 'bg-[#ED1C80] border-[#ED1C80] text-white' : 'bg-white border-stone-300'}`;
+  return (
+    <div className="space-y-2 border border-stone-200 rounded-lg p-2">
+      <div className="flex flex-wrap gap-1">
+        <button onClick={() => set({ mode: 'fit' })} className={chip(o.mode === 'fit')}>
+          Œuvre entière
+        </button>
+        <button onClick={() => set({ mode: 'fill' })} className={chip(o.mode === 'fill')}>
+          Remplir le cadre (recadrer)
+        </button>
+        {o.mode === 'fit' && (
+          <button onClick={() => set({ margin: !o.margin })} className={chip(o.margin)}>
+            {o.margin ? 'Avec marge' : 'Sans marge'}
+          </button>
+        )}
+      </div>
+      {o.mode === 'fit' &&
+        (!needed ? (
+          <p className="text-xs text-green-700">L’œuvre a déjà le format du cadre : aucun fond ajouté.</p>
+        ) : (
+          <div className="space-y-1">
+            <p className="text-xs text-stone-600">Couleur du fond ajouté — tons détectés dans l’œuvre :</p>
+            <div className="flex flex-wrap gap-1.5 items-center">
+              <button onClick={() => set({ color: 'auto' })} className={chip(o.color === 'auto')} title="Prolonge les bords de l’œuvre">
+                Auto (bords)
+              </button>
+              {palette.map(c => (
+                <button
+                  key={c}
+                  onClick={() => set({ color: c })}
+                  title={c}
+                  className={`w-7 h-7 rounded-full border-2 ${o.color === c ? 'border-[#ED1C80] ring-2 ring-pink-200' : 'border-stone-300'}`}
+                  style={{ background: c }}
+                />
+              ))}
+              <label className="w-7 h-7 rounded-full border-2 border-dashed border-stone-400 grid place-items-center text-xs cursor-pointer" title="Autre couleur">
+                +
+                <input type="color" className="sr-only" value={o.color === 'auto' ? '#ffffff' : o.color} onChange={e => set({ color: e.target.value })} />
+              </label>
+            </div>
+          </div>
+        ))}
+      <button onClick={onAll} className="text-xs text-[#ED1C80] font-semibold">
+        Appliquer ces réglages à tous les cadres
+      </button>
     </div>
   );
 }

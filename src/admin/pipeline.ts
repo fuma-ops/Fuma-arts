@@ -639,11 +639,27 @@ export function detectOpenings(img: Img, coloredFrames = false) {
 }
 
 /** Put one artwork per opening (null = leave empty). Rotates the art when the opening's orientation differs. */
-/** fits[k]: 'fit' = whole artwork visible (padded with its own background), 'fill' = cover the opening (crops edges). */
+/** Per-frame options: 'fit' = whole artwork visible, 'fill' = cover the opening (crops edges).
+ *  margin = breathing border around the art (fit only); color = 'auto' (artwork's own edge tones) or a #hex colour for the background. */
+export interface FrameOpt {
+  mode: 'fit' | 'fill';
+  margin: boolean;
+  color: string;
+}
+export const DEFAULT_FRAME: FrameOpt = { mode: 'fit', margin: true, color: 'auto' };
+/** Does this art need any background added in this opening? */
+export const needsBackground = (art: { width: number; height: number }, quad: number[][], o: FrameOpt) => {
+  const d = (a: number[], b: number[]) => Math.hypot(a[0] - b[0], a[1] - b[1]);
+  const qw = (d(quad[0], quad[1]) + d(quad[3], quad[2])) / 2;
+  const qh = (d(quad[0], quad[3]) + d(quad[1], quad[2])) / 2;
+  const rot = qw > qh * 1.1 !== art.width > art.height * 1.1;
+  const ar = rot ? art.height / art.width : art.width / art.height;
+  return o.mode === 'fit' && (o.margin || Math.abs(ar - qw / qh) / (qw / qh) > 0.01);
+};
 export async function compose(
   tpl: { url: string; w: number; h: number; openings: { quad: number[][]; gain: number[] }[] },
   arts: (Img | null)[],
-  fits: ('fit' | 'fill')[] = [],
+  fits: FrameOpt[] = [],
 ) {
   const base = await loadImage(tpl.url);
   const out = canvas(tpl.w, tpl.h);
@@ -714,7 +730,17 @@ export async function compose(
       a = r;
     }
     const tr = qw / qh;
-    if ((fits[k] || 'fit') === 'fit') a = withMargin(Math.abs(a.width / a.height - tr) / tr > 0.01 ? normalize(a, 'pad', tr) : a, 0.035);
+    const o = fits[k] || DEFAULT_FRAME;
+    if (o.mode === 'fit') {
+      const off = Math.abs(a.width / a.height - tr) / tr > 0.01;
+      if (o.color === 'auto') {
+        if (off) a = normalize(a, 'pad', tr);
+        if (o.margin) a = withMargin(a, 0.035);
+      } else {
+        if (o.margin) a = withMargin(a, 0.035, o.color);
+        if (off || o.margin) a = padSolid(a, tr, o.color);
+      }
+    }
     let cx = 0;
     let cy = 0;
     let cw = a.width;
@@ -787,7 +813,7 @@ export async function compose(
 }
 
 /** Add a uniform border (fraction of the short side) filled with the image's own edge colour. */
-function withMargin(img: Img, frac: number) {
+function withMargin(img: Img, frac: number, color?: string) {
   const m = Math.round(Math.min(img.width, img.height) * frac);
   const src = canvas(img.width, img.height);
   const sx = ctx2d(src);
@@ -803,8 +829,72 @@ function withMargin(img: Img, frac: number) {
   const col = ch.map(v => v.sort((a, b) => a - b)[v.length >> 1]);
   const c = canvas(img.width + 2 * m, img.height + 2 * m);
   const x = ctx2d(c);
-  x.fillStyle = `rgb(${col.join(',')})`;
+  x.fillStyle = color || `rgb(${col.join(',')})`;
   x.fillRect(0, 0, c.width, c.height);
   x.drawImage(src, m, m);
   return c;
+}
+
+/** Centre the art on a solid colour to reach the ratio r (width/height). */
+function padSolid(img: Img, r: number, color: string) {
+  const W = img.width;
+  const H = img.height;
+  const cw = W / H > r ? W : Math.round(H * r);
+  const ch = W / H > r ? Math.round(W / r) : H;
+  const c = canvas(cw, ch);
+  const x = ctx2d(c);
+  x.fillStyle = color;
+  x.fillRect(0, 0, cw, ch);
+  x.drawImage(img, (cw - W) / 2, (ch - H) / 2);
+  return c;
+}
+
+const hex = (rgb: number[]) => '#' + rgb.map(v => Math.round(v).toString(16).padStart(2, '0')).join('');
+
+/** Colours that go with an artwork: its edge tone, its dominant tones (k-means) and a soft tint of each. */
+export function artPalette(img: Img) {
+  const k = Math.min(1, 80 / Math.max(img.width, img.height));
+  const c = canvas(Math.max(1, img.width * k), Math.max(1, img.height * k));
+  const x = ctx2d(c);
+  x.drawImage(img, 0, 0, c.width, c.height);
+  const d = x.getImageData(0, 0, c.width, c.height).data;
+  const px: number[][] = [];
+  const edge: number[][] = [];
+  for (let y = 0; y < c.height; y++)
+    for (let xx = 0; xx < c.width; xx++) {
+      const i = (y * c.width + xx) * 4;
+      const v = [d[i], d[i + 1], d[i + 2]];
+      px.push(v);
+      if (y < 2 || xx < 2 || y >= c.height - 2 || xx >= c.width - 2) edge.push(v);
+    }
+  const med = (a: number[][]) => [0, 1, 2].map(ch => a.map(v => v[ch]).sort((p, q) => p - q)[a.length >> 1]);
+  // k-means, 6 clusters, deterministic seeds spread over the pixels
+  let cent = Array.from({ length: 6 }, (_, i) => px[Math.floor(((i + 0.5) / 6) * px.length)].slice());
+  let assign = new Array(px.length).fill(0);
+  for (let it = 0; it < 8; it++) {
+    assign = px.map(v => {
+      let best = 0;
+      let bd = Infinity;
+      cent.forEach((cc, j) => {
+        const dd = (v[0] - cc[0]) ** 2 + (v[1] - cc[1]) ** 2 + (v[2] - cc[2]) ** 2;
+        if (dd < bd) (bd = dd), (best = j);
+      });
+      return best;
+    });
+    cent = cent.map((cc, j) => {
+      const m = px.filter((_, i) => assign[i] === j);
+      return m.length ? [0, 1, 2].map(ch => m.reduce((s2, v) => s2 + v[ch], 0) / m.length) : cc;
+    });
+  }
+  const counts = cent.map((_, j) => assign.filter(a => a === j).length);
+  const dominant = cent.map((cc, j) => ({ cc, n: counts[j] })).filter(o => o.n > px.length * 0.03).sort((a, b) => b.n - a.n).map(o => o.cc);
+  const soft = (cc: number[]) => cc.map(v => v + (255 - v) * 0.75); // pale tint, like a mat in that colour
+  const list = [med(edge), ...dominant, ...dominant.slice(0, 3).map(soft), [255, 255, 255], [250, 245, 238]];
+  const out: string[] = [];
+  for (const cc of list) {
+    const h = hex(cc);
+    if (!out.some(o => { const a = parseInt(o.slice(1), 16), b = parseInt(h.slice(1), 16); return Math.abs((a >> 16) - (b >> 16)) + Math.abs(((a >> 8) & 255) - ((b >> 8) & 255)) + Math.abs((a & 255) - (b & 255)) < 30; }))
+      out.push(h);
+  }
+  return out.slice(0, 10);
 }

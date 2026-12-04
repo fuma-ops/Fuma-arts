@@ -1,6 +1,6 @@
 {
- "version": 4,
- "updatedAt": "2026-12-04T10:30:25.852Z",
+ "version": 10,
+ "updatedAt": "2026-12-04T11:29:19.175Z",
  "collections": [
   "Christmas",
   "Retro Eclectic",
@@ -327,7 +327,7 @@
     "Whimsical painted dog portraits full of personality: sunglasses, berets, bows and scarves on frenchies, corgis, dachshunds, poodles and dalmatians.",
     "A happy pick for dog lovers — hang one by the entryway, or build a gallery wall of portraits in the living room."
    ],
-   "image": "/img/scenes/living-dogs-a.webp",
+   "image": "/media/scenes/gallery-9-mx8w595c.webp",
    "faq": [
     {
      "q": "How do printable wall art downloads work?",
@@ -429,7 +429,7 @@
     "Playful animals, rainbows and suns turn a kids’ room into a happy place. A 2×2 grid of prints is a simple, joyful layout.",
     "Printable posters are budget friendly — refresh the wall whenever your child discovers a new favorite."
    ],
-   "image": "/img/scenes/kidsroom-cool.webp",
+   "image": "/media/scenes/pastel-pink-girls-bedroom-triptych-mockup-mx8vsokr-mx8vx0pj.webp",
    "faq": [
     {
      "q": "How do printable wall art downloads work?",
@@ -625,6 +625,7 @@
    "description": "A smiling Santa in a gold-embroidered red coat, holding presents with a teddy bear, a burlap sack and a warm lantern. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
    "image": "/img/products/vintage-santa-lantern-gifts.webp",
    "gallery": [
+    "/media/scenes/gallery-9-mx8vcgh5.webp",
     "/img/scenes/mantel-christmas-c.webp",
     "/img/scenes/christmas-trio-b.webp",
     "/img/scenes/framed-vintage-santa-lantern-gifts.webp",
@@ -656,10 +657,9 @@
    "description": "Santa Claus with rosy cheeks and little glasses, carrying a sack of gifts and a starry brass lantern. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
    "image": "/img/products/vintage-santa-with-sack.webp",
    "gallery": [
-    "/img/scenes/mantel-christmas-c.webp",
+    "/media/scenes/gallery-9-mx8vcgh5.webp",
     "/img/scenes/christmas-trio-b.webp",
     "/img/scenes/framed-vintage-santa-with-sack.webp",
-    "/img/scenes/gallery-christmas.webp",
     "/img/scenes/carry-vintage-santa-with-sack.webp"
    ],
    "keywords": [
@@ -688,6 +688,7 @@
    "description": "A smiling Mrs. Claus in a red velvet cape and lace apron, holding a tray of gingerbread and sugar cookies. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
    "image": "/img/products/mrs-claus-cookies.webp",
    "gallery": [
+    "/media/scenes/gallery-9-mx8vcgh5.webp",
     "/img/scenes/mantel-christmas-a.webp",
     "/img/scenes/christmas-trio-a.webp",
     "/img/scenes/framed-mrs-claus-cookies.webp",
@@ -721,6 +722,7 @@
    "description": "A decorated Christmas tree with red velvet bows, gold ornaments, poinsettias, wrapped presents and a candle lantern. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
    "image": "/img/products/vintage-christmas-tree.webp",
    "gallery": [
+    "/media/scenes/gallery-9-mx8vcgh5.webp",
     "/img/scenes/mantel-christmas-a.webp",
     "/img/scenes/christmas-trio-a.webp",
     "/img/scenes/framed-vintage-christmas-tree.webp",
@@ -752,6 +754,7 @@
    "description": "A snowy fir tree lit with real candles, gold baubles, red berries and a big velvet bow, on aged parchment. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
    "image": "/img/products/candlelit-christmas-tree.webp",
    "gallery": [
+    "/media/scenes/gallery-9-mx8vcgh5.webp",
     "/img/scenes/mantel-christmas-c.webp",
     "/img/scenes/christmas-trio-d.webp",
     "/img/scenes/framed-candlelit-christmas-tree.webp",
@@ -782,6 +785,8 @@
    "description": "A snowy evergreen wreath with pinecones, holly berries and a red velvet ribbon, framed by an antique border. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
    "image": "/img/products/vintage-christmas-wreath.webp",
    "gallery": [
+    "/media/scenes/green-kitchen-mx8vero9.webp",
+    "/media/scenes/gallery-9-mx8vcgh5.webp",
     "/img/scenes/mantel-christmas-b.webp",
     "/img/scenes/christmas-trio-c.webp",
     "/img/scenes/framed-vintage-christmas-wreath.webp",
@@ -847,6 +852,7 @@
    "description": "A large red velvet Christmas bow on fir branches with pinecones and red berries, on aged paper. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
    "image": "/img/products/vintage-christmas-bow.webp",
    "gallery": [
+    "/media/scenes/gallery-9-mx8vcgh5.webp",
     "/img/scenes/mantel-christmas-b.webp",
     "/img/scenes/christmas-trio-c.webp",
     "/img/scenes/framed-vintage-christmas-bow.webp",
@@ -878,6 +884,8 @@
    "description": "A red and gold sleigh filled with presents, a knit blanket, a lantern and evergreen branches in the snow. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
    "image": "/img/products/vintage-christmas-sleigh.webp",
    "gallery": [
+    "/media/scenes/green-kitchen-mx8vero9.webp",
+    "/media/scenes/gallery-9-mx8vcgh5.webp",
     "/img/scenes/christmas-trio-d.webp",
     "/img/scenes/framed-vintage-christmas-sleigh.webp",
     "/img/scenes/christmas-deer-pair.webp",
@@ -907,6 +915,8 @@
    "description": "A gentle deer with berry-decked antlers and a red velvet bow, beside snowy pines, presents and a candle lantern. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
    "image": "/img/products/christmas-deer-red-bow.webp",
    "gallery": [
+    "/media/scenes/green-kitchen-mx8vero9.webp",
+    "/media/scenes/gallery-9-mx8vcgh5.webp",
     "/img/scenes/mantel-christmas-d.webp",
     "/img/scenes/christmas-deer-pair.webp",
     "/img/scenes/framed-christmas-deer-red-bow.webp",
@@ -979,8 +989,7 @@
     "winter wonderland"
    ],
    "styles": [
-    "christmas",
-    "kids"
+    "christmas"
    ],
    "rooms": [
     "kids-room",
@@ -1029,6 +1038,7 @@
    "description": "Santa’s hand dips a very surprised gingerbread man into a glass of milk — a funny painted Christmas kitchen print. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
    "image": "/img/products/gingerbread-milk-dunk.webp",
    "gallery": [
+    "/media/scenes/room-up-shelf-mx8wfkgs.webp",
     "/media/scenes/rustic-pair-mx8ttytj.webp",
     "/img/scenes/gingerbread-pair.webp",
     "/img/scenes/framed-gingerbread-milk-dunk.webp",
@@ -1059,6 +1069,7 @@
    "description": "A happy gingerbread man lounging in a cast-iron skillet, held by Santa’s hand — a cozy, funny Christmas kitchen print. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
    "image": "/img/products/gingerbread-skillet.webp",
    "gallery": [
+    "/media/scenes/room-up-shelf-mx8wfr8s.webp",
     "/media/scenes/rustic-pair-mx8ttytj.webp",
     "/img/scenes/gingerbread-pair.webp",
     "/img/scenes/framed-gingerbread-skillet.webp",
@@ -1520,7 +1531,8 @@
     "retro",
     "animal",
     "floral",
-    "cat"
+    "cat",
+    "kids"
    ],
    "rooms": [
     "bedroom",
@@ -1578,7 +1590,8 @@
    ],
    "styles": [
     "retro",
-    "boho"
+    "boho",
+    "kids"
    ],
    "rooms": [
     "bedroom",
@@ -1639,7 +1652,8 @@
    "styles": [
     "retro",
     "animal",
-    "floral"
+    "floral",
+    "kids"
    ],
    "rooms": [
     "bedroom",
@@ -1859,6 +1873,7 @@
    "description": "A lavender French bulldog in round pink sunglasses, pearls and a polka-dot top. A whimsical painted dog portrait with lots of personality — a happy gift for dog lovers and a fun piece for living rooms, entryways and kids’ rooms. Instant digital download — print at home, at a local print shop or with an online printing service.",
    "image": "/img/products/lavender-frenchie.webp",
    "gallery": [
+    "/media/scenes/gallery-9-mx8w595c.webp",
     "/img/scenes/living-dogs-a.webp",
     "/img/scenes/framed-lavender-frenchie.webp",
     "/img/scenes/gallery-pets.webp",
@@ -1868,7 +1883,8 @@
    "styles": [
     "dog",
     "animal",
-    "portrait"
+    "portrait",
+    "kids"
    ],
    "rooms": [
     "living-room",
@@ -1898,7 +1914,8 @@
    "styles": [
     "dog",
     "animal",
-    "portrait"
+    "portrait",
+    "kids"
    ],
    "rooms": [
     "living-room",
@@ -1918,6 +1935,9 @@
    "description": "A teal dachshund in yellow round sunglasses and a pink polka-dot sweater, in profile. A whimsical painted dog portrait with lots of personality — a happy gift for dog lovers and a fun piece for living rooms, entryways and kids’ rooms. Instant digital download — print at home, at a local print shop or with an online printing service.",
    "image": "/img/products/teal-dachshund.webp",
    "gallery": [
+    "/media/scenes/gallery-9-mx8w595c.webp",
+    "/media/scenes/pastel-pink-girls-bedroom-triptych-mockup-mx8vsokr-mx8vx0pj.webp",
+    "/media/scenes/pastel-pink-girls-bedroom-triptych-mockup-mx8vsokr-mx8vwuda.webp",
     "/img/scenes/living-dogs-b.webp",
     "/img/scenes/framed-teal-dachshund.webp",
     "/img/scenes/gallery-pets.webp",
@@ -1927,7 +1947,8 @@
    "styles": [
     "dog",
     "animal",
-    "portrait"
+    "portrait",
+    "kids"
    ],
    "rooms": [
     "living-room",
@@ -1947,6 +1968,7 @@
    "description": "A curly red poodle with yellow flower-print glasses and a playful pink tongue. A whimsical painted dog portrait with lots of personality — a happy gift for dog lovers and a fun piece for living rooms, entryways and kids’ rooms. Instant digital download — print at home, at a local print shop or with an online printing service.",
    "image": "/img/products/curly-poodle.webp",
    "gallery": [
+    "/media/scenes/gallery-9-mx8w595c.webp",
     "/img/scenes/living-dogs-a.webp",
     "/img/scenes/framed-curly-poodle.webp",
     "/img/scenes/gallery-pets.webp",
@@ -1956,7 +1978,8 @@
    "styles": [
     "dog",
     "animal",
-    "portrait"
+    "portrait",
+    "kids"
    ],
    "rooms": [
     "living-room",
@@ -1976,6 +1999,7 @@
    "description": "An elegant dachshund in floral sunglasses, a ruffled polka-dot sweater and a red bow. A whimsical painted dog portrait with lots of personality — a happy gift for dog lovers and a fun piece for living rooms, entryways and kids’ rooms. Instant digital download — print at home, at a local print shop or with an online printing service.",
    "image": "/img/products/dachshund-with-bow.webp",
    "gallery": [
+    "/media/scenes/gallery-9-mx8w595c.webp",
     "/img/scenes/living-dogs-a.webp",
     "/img/scenes/framed-dachshund-with-bow.webp",
     "/img/scenes/gallery-pets.webp",
@@ -1985,7 +2009,8 @@
    "styles": [
     "dog",
     "animal",
-    "portrait"
+    "portrait",
+    "kids"
    ],
    "rooms": [
     "bedroom",
@@ -2005,6 +2030,7 @@
    "description": "A sweet dalmatian with a daisy bandana and painted tulips, in a thick textured style. A whimsical painted dog portrait with lots of personality — a happy gift for dog lovers and a fun piece for living rooms, entryways and kids’ rooms. Instant digital download — print at home, at a local print shop or with an online printing service.",
    "image": "/img/products/flower-dalmatian.webp",
    "gallery": [
+    "/media/scenes/gallery-9-mx8w595c.webp",
     "/img/scenes/living-dogs-b.webp",
     "/img/scenes/framed-flower-dalmatian.webp",
     "/img/scenes/pompom-flower-dalmatian.webp",
@@ -2015,7 +2041,8 @@
    "styles": [
     "dog",
     "animal",
-    "floral"
+    "floral",
+    "kids"
    ],
    "rooms": [
     "kids-room",
@@ -2035,6 +2062,7 @@
    "description": "A fluffy grey cat with teal ears, dreaming in a cozy mustard scarf. A cozy, hand-painted cat portrait with soft colors — lovely for cat lovers, bedrooms, nurseries and reading corners. Instant digital download — print at home, at a local print shop or with an online printing service.",
    "image": "/img/products/cat-in-mustard-scarf.webp",
    "gallery": [
+    "/media/scenes/pompom-mx8w7d1q.webp",
     "/img/scenes/bedroom-cats-a.webp",
     "/img/scenes/framed-cat-in-mustard-scarf.webp",
     "/img/scenes/gallery-pets.webp",
@@ -2044,7 +2072,8 @@
    "styles": [
     "cat",
     "animal",
-    "portrait"
+    "portrait",
+    "kids"
    ],
    "rooms": [
     "bedroom",
@@ -2073,7 +2102,8 @@
    "styles": [
     "cat",
     "animal",
-    "portrait"
+    "portrait",
+    "kids"
    ],
    "rooms": [
     "bedroom",
@@ -2093,6 +2123,8 @@
    "description": "A cream kitten with a pink polka-dot bow, a dotted scarf and a heart sweater. A cozy, hand-painted cat portrait with soft colors — lovely for cat lovers, bedrooms, nurseries and reading corners. Instant digital download — print at home, at a local print shop or with an online printing service.",
    "image": "/img/products/cat-with-polka-bow.webp",
    "gallery": [
+    "/media/scenes/pastel-pink-girls-bedroom-triptych-mockup-mx8vsokr-mx8vx0pj.webp",
+    "/media/scenes/pastel-pink-girls-bedroom-triptych-mockup-mx8vsokr-mx8vwuda.webp",
     "/img/scenes/bedroom-cats-b.webp",
     "/img/scenes/framed-cat-with-polka-bow.webp",
     "/img/scenes/pompom-cat-with-polka-bow.webp",
@@ -2123,6 +2155,9 @@
    "description": "A grey cat in yellow daisy glasses, a heart scarf and a flowery green sweater. A cozy, hand-painted cat portrait with soft colors — lovely for cat lovers, bedrooms, nurseries and reading corners. Instant digital download — print at home, at a local print shop or with an online printing service.",
    "image": "/img/products/cat-in-daisy-glasses.webp",
    "gallery": [
+    "/media/scenes/pompom-mx8w767j.webp",
+    "/media/scenes/pastel-pink-girls-bedroom-triptych-mockup-mx8vsokr-mx8vx0pj.webp",
+    "/media/scenes/pastel-pink-girls-bedroom-triptych-mockup-mx8vsokr-mx8vwuda.webp",
     "/img/scenes/bedroom-cats-b.webp",
     "/img/scenes/framed-cat-in-daisy-glasses.webp",
     "/img/scenes/pompom-cat-in-daisy-glasses.webp",
@@ -2163,8 +2198,7 @@
     "checkered print"
    ],
    "styles": [
-    "food",
-    "retro"
+    "food"
    ],
    "rooms": [
     "kitchen",
@@ -2192,8 +2226,7 @@
     "food print"
    ],
    "styles": [
-    "food",
-    "retro"
+    "food"
    ],
    "rooms": [
     "kitchen",
@@ -2221,8 +2254,7 @@
     "kitchen wall art"
    ],
    "styles": [
-    "food",
-    "retro"
+    "food"
    ],
    "rooms": [
     "kitchen",
@@ -2251,8 +2283,7 @@
     "bakery wall art"
    ],
    "styles": [
-    "food",
-    "retro"
+    "food"
    ],
    "rooms": [
     "kitchen",
@@ -2380,7 +2411,6 @@
     "nursery wall art"
    ],
    "styles": [
-    "kids",
     "coquette",
     "animal"
    ],
@@ -2472,8 +2502,7 @@
     "couple wall art"
    ],
    "styles": [
-    "typography",
-    "retro"
+    "typography"
    ],
    "rooms": [
     "bedroom",
@@ -2505,7 +2534,6 @@
    ],
    "styles": [
     "typography",
-    "retro",
     "abstract"
    ],
    "rooms": [
@@ -2537,7 +2565,6 @@
     "danish pastel"
    ],
    "styles": [
-    "retro",
     "floral",
     "abstract"
    ],
@@ -2634,7 +2661,8 @@
    ],
    "styles": [
     "coquette",
-    "floral"
+    "floral",
+    "kids"
    ],
    "rooms": [
     "bedroom",
@@ -2816,8 +2844,7 @@
     "printable wall art bundle"
    ],
    "styles": [
-    "food",
-    "retro"
+    "food"
    ],
    "rooms": [
     "kitchen",
@@ -2925,8 +2952,7 @@
     "printable wall art bundle"
    ],
    "styles": [
-    "typography",
-    "retro"
+    "typography"
    ],
    "rooms": [
     "bedroom",
@@ -2963,7 +2989,6 @@
     "printable wall art bundle"
    ],
    "styles": [
-    "retro",
     "botanical",
     "abstract",
     "boho"
@@ -3002,7 +3027,6 @@
     "printable wall art bundle"
    ],
    "styles": [
-    "retro",
     "botanical",
     "floral",
     "boho"
@@ -3041,7 +3065,6 @@
     "printable wall art bundle"
    ],
    "styles": [
-    "retro",
     "portrait",
     "boho"
    ],
@@ -3077,7 +3100,6 @@
     "printable wall art bundle"
    ],
    "styles": [
-    "retro",
     "animal"
    ],
    "rooms": [
@@ -3112,7 +3134,6 @@
     "printable wall art bundle"
    ],
    "styles": [
-    "retro",
     "floral"
    ],
    "rooms": [
@@ -3219,7 +3240,8 @@
    ],
    "styles": [
     "dog",
-    "animal"
+    "animal",
+    "kids"
    ],
    "rooms": [
     "living-room",
@@ -3254,7 +3276,8 @@
    ],
    "styles": [
     "dog",
-    "animal"
+    "animal",
+    "kids"
    ],
    "rooms": [
     "living-room",
@@ -3291,7 +3314,8 @@
    ],
    "styles": [
     "cat",
-    "animal"
+    "animal",
+    "kids"
    ],
    "rooms": [
     "bedroom",
@@ -6373,6 +6397,90 @@
       0.971,
       0.951,
       0.943
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pastel-pink-girls-bedroom-triptych-mockup-mx8vsokr",
+   "name": "Pastel Pink Girls’ Bedroom Triptych Mockup",
+   "url": "/media/mockups/pastel-pink-girls-bedroom-triptych-mockup-mx8vsokr.png",
+   "w": 1536,
+   "h": 1024,
+   "openings": [
+    {
+     "quad": [
+      [
+       277,
+       111
+      ],
+      [
+       549,
+       111
+      ],
+      [
+       550,
+       511
+      ],
+      [
+       276,
+       512
+      ]
+     ],
+     "gain": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "quad": [
+      [
+       635,
+       111
+      ],
+      [
+       908,
+       111
+      ],
+      [
+       908,
+       512
+      ],
+      [
+       635,
+       512
+      ]
+     ],
+     "gain": [
+      1,
+      1,
+      1
+     ]
+    },
+    {
+     "quad": [
+      [
+       994,
+       111
+      ],
+      [
+       1273,
+       112
+      ],
+      [
+       1272,
+       512
+      ],
+      [
+       994,
+       512
+      ]
+     ],
+     "gain": [
+      0.989,
+      0.989,
+      0.989
      ]
     }
    ]
