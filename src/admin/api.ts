@@ -40,7 +40,7 @@ export const api = {
 
 /** Render every public page in the browser with the edited store and upload them (no rebuild needed). */
 export async function publishAll(store: Store, onProgress: (done: number, total: number) => void) {
-  const [{ buildSite }, shell] = await Promise.all([import('../entry-server'), fetch('/_shell.html', { cache: 'no-store' }).then(r => r.text())]);
+  const [{ buildSite }, shell] = await Promise.all([import('../entry-server'), fetch('/_shell', { cache: 'no-store' }).then(r => r.text())]);
   const files = buildSite(shell, store);
   const batch = 12;
   for (let i = 0; i < files.length; i += batch) {

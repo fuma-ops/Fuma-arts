@@ -39,7 +39,7 @@ async function publishState(env: WorkerEnv, origin: string) {
   if (Date.now() - meta.at < 15_000) return meta;
   const [m, shell, build] = await Promise.all([
     env.FILES.get('site/_meta.json').then(o => (o ? o.json<{ publishedAt: number }>() : null)),
-    env.ASSETS.fetch(new Request(`${origin}/_shell.html`)).then(r => (r.ok ? r.text() : '')),
+    env.ASSETS.fetch(new Request(`${origin}/_shell`)).then(r => (r.ok ? r.text() : '')),
     env.ASSETS.fetch(new Request(`${origin}/_build.json`)).then(r => (r.ok ? r.json<{ builtAt: number }>() : null)),
   ]);
   meta = {
