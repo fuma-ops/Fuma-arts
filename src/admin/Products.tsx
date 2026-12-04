@@ -4,6 +4,7 @@ import type { Product, Store } from '../data/catalog';
 import { api } from './api';
 import { Card, Chips, Field, btnGhost, btnPrimary, inputCls, slugify } from './ui';
 import { canvas, feedJpg, loadImage, resize, setCard, toBlob } from './pipeline';
+import { openPin, pinDescription, pinImages, pinUrl } from '../lib/pinterest';
 
 type Update = (fn: (s: Store) => Store) => void;
 
@@ -123,6 +124,15 @@ export function Products({ store, update, kind }: { store: Store; update: Update
               </p>
               <div className="mt-1 flex items-center gap-2">
                 <span className="font-bold">${p.price.toFixed(2)}</span>
+                {!p.hidden && (
+                  <button
+                    onClick={() => openPin(pinUrl(p, pinImages(p)[0], p.styles.map(k => store.styles.find(c => c.key === k)?.name || k)))}
+                    className="ml-auto text-[11px] font-semibold text-white bg-[#E60023] px-2 py-0.5 rounded-full"
+                    title="Enregistrer sur Pinterest"
+                  >
+                    Pinterest
+                  </button>
+                )}
                 {p.hidden && (
                   <span className="text-[10px] bg-stone-200 px-1.5 py-0.5 rounded inline-flex items-center gap-1">
                     <EyeOff size={10} /> masqué
@@ -303,6 +313,8 @@ function Editor({ p, store, update, onClose }: { p: Product; store: Store; updat
           </Card>
         )}
 
+        {!p.hidden && <PinShare p={p} store={store} />}
+
         <Card className="space-y-3">
           <p className="font-semibold">Images</p>
           <Field label="Image principale (l’œuvre)">
@@ -373,5 +385,30 @@ function Editor({ p, store, update, onClose }: { p: Product; store: Store; updat
         </Card>
       </div>
     </div>
+  );
+}
+
+function PinShare({ p, store }: { p: Product; store: Store }) {
+  const imgs = pinImages(p);
+  const [img, setImg] = useState(imgs[0]);
+  const names = p.styles.map(k => store.styles.find(c => c.key === k)?.name || k);
+  return (
+    <Card className="space-y-2">
+      <p className="font-semibold">Partager sur Pinterest</p>
+      <p className="text-xs text-stone-500">
+        Choisis l’image puis clique : la fenêtre Pinterest s’ouvre avec le lien, l’image et la description remplis. Tu choisis le tableau et tu valides.
+      </p>
+      <div className="flex gap-2 overflow-x-auto pb-1">
+        {imgs.map(g => (
+          <button key={g} onClick={() => setImg(g)} className={`shrink-0 rounded-lg overflow-hidden border-2 ${img === g ? 'border-[#E60023]' : 'border-transparent'}`}>
+            <img src={g} alt="" loading="lazy" className="h-24 w-auto object-cover" />
+          </button>
+        ))}
+      </div>
+      <p className="text-xs bg-stone-50 border rounded p-2 text-stone-700">{pinDescription(p, names)}</p>
+      <button onClick={() => openPin(pinUrl(p, img, names))} className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-semibold bg-[#E60023] text-white">
+        Enregistrer sur Pinterest
+      </button>
+    </Card>
   );
 }

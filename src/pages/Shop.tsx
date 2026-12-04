@@ -7,6 +7,7 @@ import { Breadcrumbs, JsonLd } from '../components/Seo';
 import { CATEGORIES, categoriesOf, categoryPath, primaryCategory, productHeadline, relatedTo, styleLine, ROOMS, STYLES } from '../data/taxonomy';
 import { linkProps } from '../lib/router';
 import { cart, money, useCart } from '../lib/cart';
+import { pinImages, pinUrl } from '../lib/pinterest';
 import { useSeo } from '../lib/seo';
 
 const PERKS = [
@@ -268,6 +269,14 @@ export function ProductPage({ slug, onAdded }: { slug: string; onAdded: () => vo
           >
             {inCart ? 'In cart — view cart' : 'Add to cart'}
           </button>
+          <a
+            href={pinUrl(p, pinImages(p)[1] || pinImages(p)[0], categoriesOf(p).filter(c => c.type === 'style').map(c => c.name))}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mt-3 ml-0 md:ml-3 inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#E60023] text-white text-sm font-semibold hover:bg-[#c8001e]"
+          >
+            Save on Pinterest
+          </a>
 
           <div className="mt-8 bg-white rounded-2xl border border-[#FFD5EA] p-5">
             <h2 className="font-semibold">What you get</h2>
