@@ -1,5 +1,5 @@
 import { Env, verifyGrant } from '../lib/server';
-import { bySku } from '../../src/data/catalog';
+import { anyBySku as bySku } from '../../src/data/catalog';
 
 // GET /api/download?t=TOKEN&sku=SKU -> streams prints/<SKU>.zip from the private R2 bucket
 export const handle = async (request: Request, env: Env) => {

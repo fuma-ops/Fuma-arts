@@ -1,5 +1,5 @@
 import { Env, json, verifyGrant } from '../lib/server';
-import { bySku } from '../../src/data/catalog';
+import { anyBySku as bySku } from '../../src/data/catalog';
 
 // GET /api/order?t=TOKEN -> list of downloadable prints for this purchase
 export const handle = async (request: Request, env: Env) => {

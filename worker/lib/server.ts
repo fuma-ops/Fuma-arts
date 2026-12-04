@@ -5,7 +5,8 @@ export interface Env {
   PAYPAL_CLIENT_SECRET: string;
   PAYPAL_ENV?: string; // 'live' | 'sandbox' (default sandbox)
   DOWNLOAD_SECRET: string;
-  FILES: R2Bucket; // private bucket holding prints/<SKU>.zip
+  FILES: R2Bucket; // prints/<SKU>.zip (private), data/ (catalog, orders), media/ (public images), site/ (published pages)
+  ADMIN_PASSWORD?: string; // Worker secret, set by the owner in the Cloudflare dashboard
 }
 
 export const json = (data: unknown, status = 200) =>
@@ -43,7 +44,7 @@ export function buildOrder(skus: unknown) {
   const products = unique.map(bySku);
   if (products.some(p => !p)) return null;
   const items = products.map(p => ({
-    name: p!.title.slice(0, 127),
+    name: p!.name.slice(0, 127),
     sku: p!.sku,
     quantity: '1',
     category: 'DIGITAL_GOODS',

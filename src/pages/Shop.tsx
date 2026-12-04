@@ -1,6 +1,6 @@
 import React from 'react';
 import { Download, Printer, Ruler, ShieldCheck, Check } from 'lucide-react';
-import { ALL_PRODUCTS, BUNDLES, COLLECTIONS, FILE_FORMATS, PRINTS, Product, SITE_URL, bySku, bySlug, setsWith } from '../data/catalog';
+import { ALL_PRODUCTS, BUNDLES, COLLECTIONS, FILE_FORMATS, PRINTS, Product, SITE_URL, bySku, bySlug, extraImage, setsWith } from '../data/catalog';
 import { ProductCard } from '../components/ProductCard';
 import { Gallery, Slide } from '../components/Gallery';
 import { Breadcrumbs, JsonLd } from '../components/Seo';
@@ -105,7 +105,7 @@ export function Home({ onAdded }: { onAdded: () => void }) {
         <section key={c} className="max-w-6xl mx-auto px-4 mt-14">
           <div className="flex items-end justify-between mb-5">
             <h2 className="font-serif-display text-2xl md:text-3xl font-bold">{c}</h2>
-            <a {...linkProps(`/shop?c=${COLLECTION_KEY[c]}`)} className="text-sm text-[#ED1C80] font-semibold">
+            <a {...linkProps(`/shop?c=${collectionKey(c)}`)} className="text-sm text-[#ED1C80] font-semibold">
               See all →
             </a>
           </div>
@@ -130,28 +130,26 @@ export function Home({ onAdded }: { onAdded: () => void }) {
   );
 }
 
-export const COLLECTION_KEY: Record<string, string> = {
-  Christmas: 'christmas',
-  'Kitchen Art': 'kitchen',
-  'Red Polka Dot': 'red-polka-dot',
-  'Pink & Orange Pop': 'pink-orange',
-  'Retro Eclectic': 'retro',
-  'Retro Kids': 'retro-kids',
-  'Cool Animals': 'cool-animals',
-  'Dog Portraits': 'dogs',
-  'Cat Portraits': 'cats',
-};
+const LEGACY_KEYS: Record<string, string> = { retro: 'retro-eclectic', dogs: 'dog-portraits', cats: 'cat-portraits', kitchen: 'kitchen-art', 'pink-orange': 'pink-orange-pop' };
+export const collectionKey = (c: string) =>
+  c
+    .toLowerCase()
+    .replace(/&/g, ' ')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
 
-const FILTERS: Record<string, { label: string; match: (p: Product) => boolean }> = {
+const filters = (): Record<string, { label: string; match: (p: Product) => boolean }> => ({
   all: { label: 'All', match: () => true },
   ...Object.fromEntries(
-    COLLECTIONS.map(c => [COLLECTION_KEY[c], { label: c, match: (p: Product) => p.kind === 'print' && p.collection === c }]),
+    COLLECTIONS.map(c => [collectionKey(c), { label: c, match: (p: Product) => p.kind === 'print' && p.collection === c }]),
   ),
   bundles: { label: 'Matching sets', match: p => p.kind === 'bundle' },
-};
+});
 
 export function Shop({ search, onAdded }: { search: string; onAdded: () => void }) {
-  const key = new URLSearchParams(search).get('c') || 'all';
+  const raw = new URLSearchParams(search).get('c') || 'all';
+  const key = LEGACY_KEYS[raw] || raw;
+  const FILTERS = filters();
   const f = FILTERS[key] || FILTERS.all;
   useSeo(
     key === 'all' ? 'Shop Printable Wall Art' : `${f.label} Printable Wall Art`,
@@ -191,9 +189,9 @@ function slidesFor(p: Product): Slide[] {
   }
   return [
     ...rooms.slice(0, 1),
-    { src: p.image, full: `/img/zoom/${p.slug}.webp`, alt: `${p.title} — the artwork you download`, label: 'The artwork' },
-    { src: `/img/detail/${p.slug}.webp`, alt: `${p.title} 100% zoom showing real file detail`, label: '100% zoom' },
-    { src: `/img/sizes/${p.slug}.webp`, alt: `${p.title} print size guide drawn to scale`, label: 'Print sizes' },
+    { src: p.image, full: extraImage(p, 'zoom'), alt: `${p.title} — the artwork you download`, label: 'The artwork' },
+    { src: extraImage(p, 'detail'), alt: `${p.title} 100% zoom showing real file detail`, label: '100% zoom' },
+    { src: extraImage(p, 'sizes'), alt: `${p.title} print size guide drawn to scale`, label: 'Print sizes' },
     ...rooms.slice(1),
   ];
 }

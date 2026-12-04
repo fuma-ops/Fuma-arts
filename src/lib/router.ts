@@ -7,7 +7,7 @@ declare global {
 }
 
 const current = () => {
-  if (typeof window === 'undefined') {
+  if (typeof window === 'undefined' || globalThis.__SSR_URL__) {
     const u = new URL(globalThis.__SSR_URL__ || '/', 'https://x');
     return { path: u.pathname, search: u.search };
   }

@@ -135,7 +135,8 @@ export function Privacy() {
       <ul>
         <li>
           <strong>Payment:</strong> handled entirely by PayPal. We never see or store your card details. PayPal shares with us your
-          name, email address and order details so we can deliver and support your order.
+          name, email address and order details so we can deliver and support your order. We keep an order record (order ID, date,
+          items, amount, your name, email and country) in our private storage on Cloudflare.
         </li>
         <li>
           <strong>Your cart:</strong> stored only in your own browser (local storage), not on our servers.

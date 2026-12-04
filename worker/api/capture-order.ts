@@ -26,5 +26,26 @@ export const handle = async (request: Request, env: Env) => {
     return json({ error: 'Payment amount mismatch — contact support' }, 409);
   }
   const token = await signGrant(env, orderID, skus);
+  // sales dashboard: one JSON per order (written once)
+  const key = `orders/${orderID}.json`;
+  if (!(await env.FILES.head(key))) {
+    const payer = r.body.payer || {};
+    await env.FILES.put(
+      key,
+      JSON.stringify({
+        id: orderID,
+        date: capture?.create_time || new Date().toISOString(),
+        amount: Number(capture?.amount?.value || expected),
+        fee: Number(capture?.seller_receivable_breakdown?.paypal_fee?.value || 0),
+        net: Number(capture?.seller_receivable_breakdown?.net_amount?.value || 0),
+        currency: capture?.amount?.currency_code || 'USD',
+        skus,
+        email: payer.email_address || null,
+        name: [payer.name?.given_name, payer.name?.surname].filter(Boolean).join(' ') || null,
+        country: payer.address?.country_code || null,
+      }),
+      { httpMetadata: { contentType: 'application/json' } },
+    );
+  }
   return json({ token, email: r.body.payer?.email_address || null });
 };

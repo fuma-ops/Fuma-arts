@@ -1,0 +1,3304 @@
+{
+ "version": 1,
+ "updatedAt": "2026-12-04T08:44:18.737Z",
+ "collections": [
+  "Christmas",
+  "Retro Eclectic",
+  "Dog Portraits",
+  "Cat Portraits",
+  "Kitchen Art",
+  "Red Polka Dot",
+  "Pink & Orange Pop",
+  "Cool Animals",
+  "Retro Kids"
+ ],
+ "styles": [
+  {
+   "key": "christmas",
+   "slug": "christmas-wall-art",
+   "name": "Christmas",
+   "h1": "Christmas Wall Art Prints",
+   "title": "Christmas Wall Art Prints — Printable Digital Download",
+   "description": "Christmas Wall Art Prints by Fuma: colorful printable posters, instant digital download in 5 print ratios. Prints from $1, complete sets $3.",
+   "intro": [
+    "Vintage Santa Claus, Mrs. Claus, candlelit trees, wreaths, mistletoe, snowy villages and funny gingerbread — printable Christmas art you can hang today.",
+    "Instant download means no shipping delays: print at home or at a local print shop and frame it in minutes. Swap your art for the holidays, then back again in January."
+   ],
+   "image": "/img/scenes/mantel-christmas-a.webp",
+   "faq": [
+    {
+     "q": "How do printable wall art downloads work?",
+     "a": "After payment you get a download link with 5 high-resolution JPG files per print (2:3, 3:4, 4:5, 11×14 and A sizes). Print at home, at a local print shop or with an online printer. No physical item is shipped."
+    },
+    {
+     "q": "How big can I print?",
+     "a": "Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide."
+    },
+    {
+     "q": "Can I get it in time for Christmas?",
+     "a": "Yes — it is a digital download. You get the files right after payment and can print them the same day. Nothing is shipped."
+    }
+   ]
+  },
+  {
+   "key": "vintage",
+   "slug": "vintage-wall-art",
+   "name": "Vintage",
+   "h1": "Vintage Christmas Wall Art",
+   "title": "Vintage Christmas Wall Art — Printable Digital Download",
+   "description": "Vintage Christmas Wall Art by Fuma: colorful printable posters, instant digital download in 5 print ratios. Prints from $1, complete sets $3.",
+   "intro": [
+    "Old-world holiday art on antique parchment: Victorian Santas, velvet bows, mistletoe, sleighs and candlelit trees with ornate red corners.",
+    "Frame them in warm wood or brass for a classic, nostalgic look on the mantel, in the entryway or along the stairs."
+   ],
+   "image": "/img/scenes/mantel-christmas-b.webp",
+   "faq": [
+    {
+     "q": "How do printable wall art downloads work?",
+     "a": "After payment you get a download link with 5 high-resolution JPG files per print (2:3, 3:4, 4:5, 11×14 and A sizes). Print at home, at a local print shop or with an online printer. No physical item is shipped."
+    },
+    {
+     "q": "How big can I print?",
+     "a": "Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide."
+    }
+   ]
+  },
+  {
+   "key": "food",
+   "slug": "food-wall-art",
+   "name": "Kitchen & food",
+   "h1": "Kitchen & Food Art Prints",
+   "title": "Kitchen & Food Art Prints — Printable Digital Download",
+   "description": "Kitchen & Food Art Prints by Fuma: colorful printable posters, instant digital download in 5 print ratios. Prints from $1, complete sets $3.",
+   "intro": [
+    "Glossy croissants, golden toast, strawberry jam and funny gingerbread — food art painted in thick, juicy strokes.",
+    "A row of three food prints above the counter or the breakfast table is one of the easiest kitchen makeovers."
+   ],
+   "image": "/img/scenes/kitchen-breakfast-a.webp",
+   "faq": [
+    {
+     "q": "How do printable wall art downloads work?",
+     "a": "After payment you get a download link with 5 high-resolution JPG files per print (2:3, 3:4, 4:5, 11×14 and A sizes). Print at home, at a local print shop or with an online printer. No physical item is shipped."
+    },
+    {
+     "q": "How big can I print?",
+     "a": "Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide."
+    }
+   ]
+  },
+  {
+   "key": "coquette",
+   "slug": "coquette-wall-art",
+   "name": "Coquette",
+   "h1": "Coquette Wall Art Prints",
+   "title": "Coquette Wall Art Prints — Printable Digital Download",
+   "description": "Coquette Wall Art Prints by Fuma: colorful printable posters, instant digital download in 5 print ratios. Prints from $1, complete sets $3.",
+   "intro": [
+    "Bows, hearts, polka dots, teacups and pink flowers — sweet coquette decor with a textured, hand-piped look.",
+    "Lovely in a girl’s room, a nursery, a vanity corner or a kitchen with a vintage touch."
+   ],
+   "image": "/img/scenes/living-polka.webp",
+   "faq": [
+    {
+     "q": "How do printable wall art downloads work?",
+     "a": "After payment you get a download link with 5 high-resolution JPG files per print (2:3, 3:4, 4:5, 11×14 and A sizes). Print at home, at a local print shop or with an online printer. No physical item is shipped."
+    },
+    {
+     "q": "How big can I print?",
+     "a": "Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide."
+    }
+   ]
+  },
+  {
+   "key": "typography",
+   "slug": "typography-wall-art",
+   "name": "Typography",
+   "h1": "Typography & Love Quote Prints",
+   "title": "Typography & Love Quote Prints — Printable Digital Download",
+   "description": "Typography & Love Quote Prints by Fuma: colorful printable posters, instant digital download in 5 print ratios. Prints from $1, complete sets $3.",
+   "intro": [
+    "Bold words and happy quotes in hot pink and orange: Better Together, LOVE and more.",
+    "Hang a quote print above the bed or the sofa — a simple way to make a room feel personal. Great for Valentine’s Day too."
+   ],
+   "image": "/img/scenes/bedroom-pink-pop-a.webp",
+   "faq": [
+    {
+     "q": "How do printable wall art downloads work?",
+     "a": "After payment you get a download link with 5 high-resolution JPG files per print (2:3, 3:4, 4:5, 11×14 and A sizes). Print at home, at a local print shop or with an online printer. No physical item is shipped."
+    },
+    {
+     "q": "How big can I print?",
+     "a": "Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide."
+    }
+   ]
+  },
+  {
+   "key": "boho",
+   "slug": "boho-wall-art",
+   "name": "Boho",
+   "h1": "Boho Wall Art Prints",
+   "title": "Boho Wall Art Prints — Printable Digital Download",
+   "description": "Boho Wall Art Prints by Fuma: colorful printable posters, instant digital download in 5 print ratios. Prints from $1, complete sets $3.",
+   "intro": [
+    "Warm, sun-washed colors, hand-painted textures and organic shapes: our boho prints bring a relaxed, collected feel to any room.",
+    "Pair terracotta and mustard tones with rattan, linen and plants. Hang two or three prints together above a sofa or bed for an easy gallery wall."
+   ],
+   "image": "/img/scenes/living-retro-a.webp",
+   "faq": [
+    {
+     "q": "How do printable wall art downloads work?",
+     "a": "After payment you get a download link with 5 high-resolution JPG files per print (2:3, 3:4, 4:5, 11×14 and A sizes). Print at home, at a local print shop or with an online printer. No physical item is shipped."
+    },
+    {
+     "q": "How big can I print?",
+     "a": "Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide."
+    }
+   ]
+  },
+  {
+   "key": "retro",
+   "slug": "retro-wall-art",
+   "name": "Retro",
+   "h1": "Retro Wall Art Prints",
+   "title": "Retro Wall Art Prints — Printable Digital Download",
+   "description": "Retro Wall Art Prints by Fuma: colorful printable posters, instant digital download in 5 print ratios. Prints from $1, complete sets $3.",
+   "intro": [
+    "Groovy curves, sunbursts, checkerboards and arches inspired by 60s and 70s design, painted with a soft gouache texture.",
+    "Retro prints shine in bright spaces with natural wood and cream walls. Mix them with botanical pieces for a modern eclectic look."
+   ],
+   "image": "/img/scenes/living-retro-c.webp",
+   "faq": [
+    {
+     "q": "How do printable wall art downloads work?",
+     "a": "After payment you get a download link with 5 high-resolution JPG files per print (2:3, 3:4, 4:5, 11×14 and A sizes). Print at home, at a local print shop or with an online printer. No physical item is shipped."
+    },
+    {
+     "q": "How big can I print?",
+     "a": "Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide."
+    }
+   ]
+  },
+  {
+   "key": "botanical",
+   "slug": "botanical-wall-art",
+   "name": "Botanical",
+   "h1": "Botanical Wall Art Prints",
+   "title": "Botanical Wall Art Prints — Printable Digital Download",
+   "description": "Botanical Wall Art Prints by Fuma: colorful printable posters, instant digital download in 5 print ratios. Prints from $1, complete sets $3.",
+   "intro": [
+    "Leaves, vases, hibiscus and sculptural plants in bold retro colors — botanical art that stays cheerful all year.",
+    "Botanical prints work in almost every room: living rooms, bedrooms, kitchens and even bathrooms, where they echo real plants."
+   ],
+   "image": "/img/scenes/bedroom-retro-a.webp",
+   "faq": [
+    {
+     "q": "How do printable wall art downloads work?",
+     "a": "After payment you get a download link with 5 high-resolution JPG files per print (2:3, 3:4, 4:5, 11×14 and A sizes). Print at home, at a local print shop or with an online printer. No physical item is shipped."
+    },
+    {
+     "q": "How big can I print?",
+     "a": "Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide."
+    }
+   ]
+  },
+  {
+   "key": "abstract",
+   "slug": "abstract-wall-art",
+   "name": "Abstract",
+   "h1": "Abstract Wall Art Prints",
+   "title": "Abstract Wall Art Prints — Printable Digital Download",
+   "description": "Abstract Wall Art Prints by Fuma: colorful printable posters, instant digital download in 5 print ratios. Prints from $1, complete sets $3.",
+   "intro": [
+    "Mid-century inspired abstract compositions: arches, waves, stripes and organic forms with a warm, painterly finish.",
+    "Abstract prints are easy to style in living rooms, offices and entryways. Choose two with a shared color to create a calm, balanced pair."
+   ],
+   "image": "/img/scenes/living-retro-e.webp",
+   "faq": [
+    {
+     "q": "How do printable wall art downloads work?",
+     "a": "After payment you get a download link with 5 high-resolution JPG files per print (2:3, 3:4, 4:5, 11×14 and A sizes). Print at home, at a local print shop or with an online printer. No physical item is shipped."
+    },
+    {
+     "q": "How big can I print?",
+     "a": "Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide."
+    }
+   ]
+  },
+  {
+   "key": "floral",
+   "slug": "floral-wall-art",
+   "name": "Floral",
+   "h1": "Floral Wall Art Prints",
+   "title": "Floral Wall Art Prints — Printable Digital Download",
+   "description": "Floral Wall Art Prints by Fuma: colorful printable posters, instant digital download in 5 print ratios. Prints from $1, complete sets $3.",
+   "intro": [
+    "Hibiscus, daisies and wild blooms in pink, coral and orange — floral prints that make a room feel fresh and happy.",
+    "Floral art suits bedrooms, nurseries and bathrooms. For a soft look, frame with a white mat and a light oak frame."
+   ],
+   "image": "/img/scenes/bedroom-retro-c.webp",
+   "faq": [
+    {
+     "q": "How do printable wall art downloads work?",
+     "a": "After payment you get a download link with 5 high-resolution JPG files per print (2:3, 3:4, 4:5, 11×14 and A sizes). Print at home, at a local print shop or with an online printer. No physical item is shipped."
+    },
+    {
+     "q": "How big can I print?",
+     "a": "Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide."
+    }
+   ]
+  },
+  {
+   "key": "portrait",
+   "slug": "portrait-wall-art",
+   "name": "Portrait",
+   "h1": "Retro Portrait Wall Art",
+   "title": "Retro Portrait Wall Art — Printable Digital Download",
+   "description": "Retro Portrait Wall Art by Fuma: colorful printable posters, instant digital download in 5 print ratios. Prints from $1, complete sets $3.",
+   "intro": [
+    "Stylized portraits of women framed by flowers, suns and bold patterns — statement pieces with a vintage poster feel.",
+    "A portrait print works beautifully alone above a console or bedside table, or as the centerpiece of a gallery wall."
+   ],
+   "image": "/img/scenes/console-retro.webp",
+   "faq": [
+    {
+     "q": "How do printable wall art downloads work?",
+     "a": "After payment you get a download link with 5 high-resolution JPG files per print (2:3, 3:4, 4:5, 11×14 and A sizes). Print at home, at a local print shop or with an online printer. No physical item is shipped."
+    },
+    {
+     "q": "How big can I print?",
+     "a": "Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide."
+    }
+   ]
+  },
+  {
+   "key": "animal",
+   "slug": "animal-wall-art",
+   "name": "Animal",
+   "h1": "Animal Wall Art Prints",
+   "title": "Animal Wall Art Prints — Printable Digital Download",
+   "description": "Animal Wall Art Prints by Fuma: colorful printable posters, instant digital download in 5 print ratios. Prints from $1, complete sets $3.",
+   "intro": [
+    "Cool pandas and giraffes in sunglasses, scooter-riding ducks, painted dogs and cozy cats — playful animal art with personality.",
+    "Mix several animals on one wall for a joyful gallery — in a kids’ room, a nursery or a living room."
+   ],
+   "image": "/img/scenes/gallery-pets.webp",
+   "faq": [
+    {
+     "q": "How do printable wall art downloads work?",
+     "a": "After payment you get a download link with 5 high-resolution JPG files per print (2:3, 3:4, 4:5, 11×14 and A sizes). Print at home, at a local print shop or with an online printer. No physical item is shipped."
+    },
+    {
+     "q": "How big can I print?",
+     "a": "Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide."
+    }
+   ]
+  },
+  {
+   "key": "kids",
+   "slug": "kids-wall-art",
+   "name": "Kids",
+   "h1": "Kids Wall Art Prints",
+   "title": "Kids Wall Art Prints — Printable Digital Download",
+   "description": "Kids Wall Art Prints by Fuma: colorful printable posters, instant digital download in 5 print ratios. Prints from $1, complete sets $3.",
+   "intro": [
+    "Bright, happy prints for kids’ rooms and nurseries: rainbows, smiling suns, daisies and friendly animals with a hand-painted look.",
+    "Printable art is perfect for growing kids: change prints as their taste evolves, or print several sizes for a playful gallery wall."
+   ],
+   "image": "/img/scenes/kidsroom-cool.webp",
+   "faq": [
+    {
+     "q": "How do printable wall art downloads work?",
+     "a": "After payment you get a download link with 5 high-resolution JPG files per print (2:3, 3:4, 4:5, 11×14 and A sizes). Print at home, at a local print shop or with an online printer. No physical item is shipped."
+    },
+    {
+     "q": "How big can I print?",
+     "a": "Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide."
+    }
+   ]
+  },
+  {
+   "key": "dog",
+   "slug": "dog-wall-art",
+   "name": "Dog",
+   "h1": "Dog Wall Art Prints",
+   "title": "Dog Wall Art Prints — Printable Digital Download",
+   "description": "Dog Wall Art Prints by Fuma: colorful printable posters, instant digital download in 5 print ratios. Prints from $1, complete sets $3.",
+   "intro": [
+    "Whimsical painted dog portraits full of personality: sunglasses, berets, bows and scarves on frenchies, corgis, dachshunds, poodles and dalmatians.",
+    "A happy pick for dog lovers — hang one by the entryway, or build a gallery wall of portraits in the living room."
+   ],
+   "image": "/img/scenes/living-dogs-a.webp",
+   "faq": [
+    {
+     "q": "How do printable wall art downloads work?",
+     "a": "After payment you get a download link with 5 high-resolution JPG files per print (2:3, 3:4, 4:5, 11×14 and A sizes). Print at home, at a local print shop or with an online printer. No physical item is shipped."
+    },
+    {
+     "q": "How big can I print?",
+     "a": "Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide."
+    },
+    {
+     "q": "Is it a good gift for a dog lover?",
+     "a": "Yes — it downloads instantly, so it is a perfect last-minute gift: print it at home or at a print shop and frame it."
+    }
+   ]
+  },
+  {
+   "key": "cat",
+   "slug": "cat-wall-art",
+   "name": "Cat",
+   "h1": "Cat Wall Art Prints",
+   "title": "Cat Wall Art Prints — Printable Digital Download",
+   "description": "Cat Wall Art Prints by Fuma: colorful printable posters, instant digital download in 5 print ratios. Prints from $1, complete sets $3.",
+   "intro": [
+    "Cozy cat portraits in scarves, berets, bows and daisy glasses, painted in soft pinks, teals and warm oranges.",
+    "Sweet in a bedroom, nursery or reading corner — and an easy gift for any cat lover."
+   ],
+   "image": "/img/scenes/bedroom-cats-a.webp",
+   "faq": [
+    {
+     "q": "How do printable wall art downloads work?",
+     "a": "After payment you get a download link with 5 high-resolution JPG files per print (2:3, 3:4, 4:5, 11×14 and A sizes). Print at home, at a local print shop or with an online printer. No physical item is shipped."
+    },
+    {
+     "q": "How big can I print?",
+     "a": "Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide."
+    },
+    {
+     "q": "Is it a good gift for a cat lover?",
+     "a": "Yes — it downloads instantly, so it is a perfect last-minute gift: print it at home or at a print shop and frame it."
+    }
+   ]
+  }
+ ],
+ "rooms": [
+  {
+   "key": "living-room",
+   "slug": "living-room-wall-art",
+   "name": "Living room",
+   "h1": "Living Room Wall Art",
+   "title": "Living Room Wall Art — Printable Posters & Prints",
+   "description": "Living Room Wall Art ideas: printable retro, botanical and kids posters, instant download in 5 print ratios. Prints from $1, sets $3.",
+   "intro": [
+    "Above the sofa is the easiest place to make a statement. A row of three matching prints creates a balanced, gallery-style look.",
+    "Tip: leave 15–25 cm (6–10 in) between the top of the sofa and the bottom of the frames, and keep the same spacing between frames."
+   ],
+   "image": "/img/scenes/living-retro-b.webp",
+   "faq": [
+    {
+     "q": "How do printable wall art downloads work?",
+     "a": "After payment you get a download link with 5 high-resolution JPG files per print (2:3, 3:4, 4:5, 11×14 and A sizes). Print at home, at a local print shop or with an online printer. No physical item is shipped."
+    },
+    {
+     "q": "How big can I print?",
+     "a": "Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide."
+    }
+   ]
+  },
+  {
+   "key": "bedroom",
+   "slug": "bedroom-wall-art",
+   "name": "Bedroom",
+   "h1": "Bedroom Wall Art",
+   "title": "Bedroom Wall Art — Printable Posters & Prints",
+   "description": "Bedroom Wall Art ideas: printable retro, botanical and kids posters, instant download in 5 print ratios. Prints from $1, sets $3.",
+   "intro": [
+    "Two prints side by side above the headboard bring warmth and calm to a bedroom. Soft botanicals and portraits work especially well.",
+    "Choose a pair that shares one color with your bedding or cushions to tie the room together."
+   ],
+   "image": "/img/scenes/bedroom-retro-a.webp",
+   "faq": [
+    {
+     "q": "How do printable wall art downloads work?",
+     "a": "After payment you get a download link with 5 high-resolution JPG files per print (2:3, 3:4, 4:5, 11×14 and A sizes). Print at home, at a local print shop or with an online printer. No physical item is shipped."
+    },
+    {
+     "q": "How big can I print?",
+     "a": "Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide."
+    }
+   ]
+  },
+  {
+   "key": "kids-room",
+   "slug": "kids-room-wall-art",
+   "name": "Kids room",
+   "h1": "Kids Room Wall Art",
+   "title": "Kids Room Wall Art — Printable Posters & Prints",
+   "description": "Kids Room Wall Art ideas: printable retro, botanical and kids posters, instant download in 5 print ratios. Prints from $1, sets $3.",
+   "intro": [
+    "Playful animals, rainbows and suns turn a kids’ room into a happy place. A 2×2 grid of prints is a simple, joyful layout.",
+    "Printable posters are budget friendly — refresh the wall whenever your child discovers a new favorite."
+   ],
+   "image": "/img/scenes/kidsroom-cool.webp",
+   "faq": [
+    {
+     "q": "How do printable wall art downloads work?",
+     "a": "After payment you get a download link with 5 high-resolution JPG files per print (2:3, 3:4, 4:5, 11×14 and A sizes). Print at home, at a local print shop or with an online printer. No physical item is shipped."
+    },
+    {
+     "q": "How big can I print?",
+     "a": "Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide."
+    }
+   ]
+  },
+  {
+   "key": "nursery",
+   "slug": "nursery-wall-art",
+   "name": "Nursery",
+   "h1": "Nursery Wall Art",
+   "title": "Nursery Wall Art — Printable Posters & Prints",
+   "description": "Nursery Wall Art ideas: printable retro, botanical and kids posters, instant download in 5 print ratios. Prints from $1, sets $3.",
+   "intro": [
+    "Gentle, cheerful prints for a baby’s first room: rainbows, daisies, a smiling sun and sweet animals.",
+    "Hang a row of three prints above the crib or changing table, securely fixed and out of reach."
+   ],
+   "image": "/img/scenes/nursery-cool.webp",
+   "faq": [
+    {
+     "q": "How do printable wall art downloads work?",
+     "a": "After payment you get a download link with 5 high-resolution JPG files per print (2:3, 3:4, 4:5, 11×14 and A sizes). Print at home, at a local print shop or with an online printer. No physical item is shipped."
+    },
+    {
+     "q": "How big can I print?",
+     "a": "Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide."
+    }
+   ]
+  },
+  {
+   "key": "dining-room",
+   "slug": "dining-room-wall-art",
+   "name": "Dining room",
+   "h1": "Dining Room Wall Art",
+   "title": "Dining Room Wall Art — Printable Posters & Prints",
+   "description": "Dining Room Wall Art ideas: printable retro, botanical and kids posters, instant download in 5 print ratios. Prints from $1, sets $3.",
+   "intro": [
+    "Still lifes with vases, citrus and flowers are a natural fit for the dining area and breakfast nook.",
+    "One larger print centered above the table, or two medium prints side by side, keeps the space elegant."
+   ],
+   "image": "/img/scenes/kitchen-breakfast-b.webp",
+   "faq": [
+    {
+     "q": "How do printable wall art downloads work?",
+     "a": "After payment you get a download link with 5 high-resolution JPG files per print (2:3, 3:4, 4:5, 11×14 and A sizes). Print at home, at a local print shop or with an online printer. No physical item is shipped."
+    },
+    {
+     "q": "How big can I print?",
+     "a": "Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide."
+    }
+   ]
+  },
+  {
+   "key": "kitchen",
+   "slug": "kitchen-wall-art",
+   "name": "Kitchen",
+   "h1": "Kitchen Wall Art",
+   "title": "Kitchen Wall Art — Printable Posters & Prints",
+   "description": "Kitchen Wall Art ideas: printable retro, botanical and kids posters, instant download in 5 print ratios. Prints from $1, sets $3.",
+   "intro": [
+    "Glossy croissants, toast and jam on a checkerboard, red polka-dot teacups, funny gingerbread and bright citrus still lifes add color to the kitchen without clutter.",
+    "Print a smaller size (A4 or 8×10 in) for shelves and narrow walls; matte paper avoids reflections from kitchen lights."
+   ],
+   "image": "/img/scenes/kitchen-breakfast-a.webp",
+   "faq": [
+    {
+     "q": "How do printable wall art downloads work?",
+     "a": "After payment you get a download link with 5 high-resolution JPG files per print (2:3, 3:4, 4:5, 11×14 and A sizes). Print at home, at a local print shop or with an online printer. No physical item is shipped."
+    },
+    {
+     "q": "How big can I print?",
+     "a": "Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide."
+    }
+   ]
+  },
+  {
+   "key": "bathroom",
+   "slug": "bathroom-wall-art",
+   "name": "Bathroom",
+   "h1": "Bathroom Wall Art",
+   "title": "Bathroom Wall Art — Printable Posters & Prints",
+   "description": "Bathroom Wall Art ideas: printable retro, botanical and kids posters, instant download in 5 print ratios. Prints from $1, sets $3.",
+   "intro": [
+    "Botanical and floral prints echo real plants and make a bathroom feel like a small spa.",
+    "Use frames with glass or acrylic to protect prints from humidity, and avoid hanging them right above the shower."
+   ],
+   "image": "",
+   "faq": [
+    {
+     "q": "How do printable wall art downloads work?",
+     "a": "After payment you get a download link with 5 high-resolution JPG files per print (2:3, 3:4, 4:5, 11×14 and A sizes). Print at home, at a local print shop or with an online printer. No physical item is shipped."
+    },
+    {
+     "q": "How big can I print?",
+     "a": "Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide."
+    }
+   ]
+  },
+  {
+   "key": "home-office",
+   "slug": "home-office-wall-art",
+   "name": "Home office",
+   "h1": "Home Office Wall Art",
+   "title": "Home Office Wall Art — Printable Posters & Prints",
+   "description": "Home Office Wall Art ideas: printable retro, botanical and kids posters, instant download in 5 print ratios. Prints from $1, sets $3.",
+   "intro": [
+    "Abstract and graphic botanical prints add energy to a workspace while staying calm enough to focus.",
+    "Hang one or two prints in your eye line or behind your desk for a better video-call background."
+   ],
+   "image": "",
+   "faq": [
+    {
+     "q": "How do printable wall art downloads work?",
+     "a": "After payment you get a download link with 5 high-resolution JPG files per print (2:3, 3:4, 4:5, 11×14 and A sizes). Print at home, at a local print shop or with an online printer. No physical item is shipped."
+    },
+    {
+     "q": "How big can I print?",
+     "a": "Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide."
+    }
+   ]
+  },
+  {
+   "key": "entryway",
+   "slug": "entryway-wall-art",
+   "name": "Entryway",
+   "h1": "Entryway Wall Art",
+   "title": "Entryway Wall Art — Printable Posters & Prints",
+   "description": "Entryway Wall Art ideas: printable retro, botanical and kids posters, instant download in 5 print ratios. Prints from $1, sets $3.",
+   "intro": [
+    "Make a great first impression: one bold print above a console or bench sets the tone for your home.",
+    "Center the frame about 20 cm (8 in) above the console, at roughly eye level (145–150 cm / 57–60 in to the center)."
+   ],
+   "image": "/img/scenes/console-retro.webp",
+   "faq": [
+    {
+     "q": "How do printable wall art downloads work?",
+     "a": "After payment you get a download link with 5 high-resolution JPG files per print (2:3, 3:4, 4:5, 11×14 and A sizes). Print at home, at a local print shop or with an online printer. No physical item is shipped."
+    },
+    {
+     "q": "How big can I print?",
+     "a": "Each file prints sharpest at 300 DPI up to 12×18 in (30×45 cm). Larger sizes up to 20×30 in (50×75 cm) look good from normal viewing distance. Every product page shows a to-scale size guide."
+    }
+   ]
+  }
+ ],
+ "products": [
+  {
+   "sku": "FUMA-XMAS-01",
+   "slug": "vintage-santa-teddy-bear",
+   "name": "Vintage Santa with Teddy Bear",
+   "title": "Vintage Santa Claus with Gifts & Teddy Bear — Victorian Christmas Wall Art Print",
+   "collection": "Christmas",
+   "kind": "print",
+   "price": 1,
+   "short": "A jolly old-world Santa Claus carrying a stack of wrapped presents, a teddy bear and a toy sack with a glowing lantern.",
+   "description": "A jolly old-world Santa Claus carrying a stack of wrapped presents, a teddy bear and a toy sack with a glowing lantern. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/vintage-santa-teddy-bear.webp",
+   "gallery": [
+    "/img/scenes/mantel-christmas-a.webp",
+    "/img/scenes/christmas-trio-a.webp",
+    "/img/scenes/framed-vintage-santa-teddy-bear.webp",
+    "/img/scenes/gallery-christmas.webp",
+    "/img/scenes/carry-vintage-santa-teddy-bear.webp"
+   ],
+   "keywords": [
+    "vintage santa print",
+    "christmas wall art"
+   ],
+   "styles": [
+    "christmas",
+    "vintage",
+    "portrait"
+   ],
+   "rooms": [
+    "living-room",
+    "entryway",
+    "kids-room"
+   ]
+  },
+  {
+   "sku": "FUMA-XMAS-02",
+   "slug": "vintage-santa-lantern-gifts",
+   "name": "Vintage Santa with Lantern",
+   "title": "Vintage Santa Claus with Lantern & Gifts — Antique Christmas Wall Art Print",
+   "collection": "Christmas",
+   "kind": "print",
+   "price": 1,
+   "short": "A smiling Santa in a gold-embroidered red coat, holding presents with a teddy bear, a burlap sack and a warm lantern.",
+   "description": "A smiling Santa in a gold-embroidered red coat, holding presents with a teddy bear, a burlap sack and a warm lantern. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/vintage-santa-lantern-gifts.webp",
+   "gallery": [
+    "/img/scenes/mantel-christmas-c.webp",
+    "/img/scenes/christmas-trio-b.webp",
+    "/img/scenes/framed-vintage-santa-lantern-gifts.webp",
+    "/img/scenes/carry-vintage-santa-lantern-gifts.webp"
+   ],
+   "keywords": [
+    "vintage santa print",
+    "christmas decor"
+   ],
+   "styles": [
+    "christmas",
+    "vintage",
+    "portrait"
+   ],
+   "rooms": [
+    "living-room",
+    "entryway"
+   ]
+  },
+  {
+   "sku": "FUMA-XMAS-03",
+   "slug": "vintage-santa-with-sack",
+   "name": "Vintage Santa with Toy Sack",
+   "title": "Vintage Santa Claus with Toy Sack & Lantern — Old-World Christmas Wall Art",
+   "collection": "Christmas",
+   "kind": "print",
+   "price": 1,
+   "short": "Santa Claus with rosy cheeks and little glasses, carrying a sack of gifts and a starry brass lantern.",
+   "description": "Santa Claus with rosy cheeks and little glasses, carrying a sack of gifts and a starry brass lantern. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/vintage-santa-with-sack.webp",
+   "gallery": [
+    "/img/scenes/mantel-christmas-c.webp",
+    "/img/scenes/christmas-trio-b.webp",
+    "/img/scenes/framed-vintage-santa-with-sack.webp",
+    "/img/scenes/gallery-christmas.webp",
+    "/img/scenes/carry-vintage-santa-with-sack.webp"
+   ],
+   "keywords": [
+    "vintage santa claus",
+    "christmas wall art"
+   ],
+   "styles": [
+    "christmas",
+    "vintage",
+    "portrait"
+   ],
+   "rooms": [
+    "living-room",
+    "entryway"
+   ]
+  },
+  {
+   "sku": "FUMA-XMAS-04",
+   "slug": "mrs-claus-cookies",
+   "name": "Mrs. Claus with Cookies",
+   "title": "Mrs. Claus with Christmas Cookies — Vintage Holiday Kitchen Wall Art Print",
+   "collection": "Christmas",
+   "kind": "print",
+   "price": 1,
+   "short": "A smiling Mrs. Claus in a red velvet cape and lace apron, holding a tray of gingerbread and sugar cookies.",
+   "description": "A smiling Mrs. Claus in a red velvet cape and lace apron, holding a tray of gingerbread and sugar cookies. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/mrs-claus-cookies.webp",
+   "gallery": [
+    "/img/scenes/mantel-christmas-a.webp",
+    "/img/scenes/christmas-trio-a.webp",
+    "/img/scenes/framed-mrs-claus-cookies.webp",
+    "/img/scenes/gallery-christmas.webp",
+    "/img/scenes/carry-mrs-claus-cookies.webp"
+   ],
+   "keywords": [
+    "mrs claus print",
+    "christmas kitchen decor"
+   ],
+   "styles": [
+    "christmas",
+    "vintage",
+    "portrait"
+   ],
+   "rooms": [
+    "kitchen",
+    "dining-room",
+    "living-room"
+   ]
+  },
+  {
+   "sku": "FUMA-XMAS-05",
+   "slug": "vintage-christmas-tree",
+   "name": "Vintage Christmas Tree",
+   "title": "Vintage Christmas Tree with Presents & Lantern — Antique Holiday Wall Art",
+   "collection": "Christmas",
+   "kind": "print",
+   "price": 1,
+   "short": "A decorated Christmas tree with red velvet bows, gold ornaments, poinsettias, wrapped presents and a candle lantern.",
+   "description": "A decorated Christmas tree with red velvet bows, gold ornaments, poinsettias, wrapped presents and a candle lantern. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/vintage-christmas-tree.webp",
+   "gallery": [
+    "/img/scenes/mantel-christmas-a.webp",
+    "/img/scenes/christmas-trio-a.webp",
+    "/img/scenes/framed-vintage-christmas-tree.webp",
+    "/img/scenes/gallery-christmas.webp",
+    "/img/scenes/carry-vintage-christmas-tree.webp"
+   ],
+   "keywords": [
+    "vintage christmas tree print"
+   ],
+   "styles": [
+    "christmas",
+    "vintage"
+   ],
+   "rooms": [
+    "living-room",
+    "entryway",
+    "bedroom"
+   ]
+  },
+  {
+   "sku": "FUMA-XMAS-06",
+   "slug": "candlelit-christmas-tree",
+   "name": "Candlelit Christmas Tree",
+   "title": "Candlelit Victorian Christmas Tree with Red Bow — Vintage Holiday Wall Art",
+   "collection": "Christmas",
+   "kind": "print",
+   "price": 1,
+   "short": "A snowy fir tree lit with real candles, gold baubles, red berries and a big velvet bow, on aged parchment.",
+   "description": "A snowy fir tree lit with real candles, gold baubles, red berries and a big velvet bow, on aged parchment. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/candlelit-christmas-tree.webp",
+   "gallery": [
+    "/img/scenes/mantel-christmas-c.webp",
+    "/img/scenes/christmas-trio-d.webp",
+    "/img/scenes/framed-candlelit-christmas-tree.webp",
+    "/img/scenes/christmas-trio-b.webp",
+    "/img/scenes/carry-candlelit-christmas-tree.webp"
+   ],
+   "keywords": [
+    "victorian christmas art"
+   ],
+   "styles": [
+    "christmas",
+    "vintage"
+   ],
+   "rooms": [
+    "living-room",
+    "entryway"
+   ]
+  },
+  {
+   "sku": "FUMA-XMAS-07",
+   "slug": "vintage-christmas-wreath",
+   "name": "Vintage Christmas Wreath",
+   "title": "Vintage Christmas Wreath with Red Velvet Bow — Antique Holiday Wall Art Print",
+   "collection": "Christmas",
+   "kind": "print",
+   "price": 1,
+   "short": "A snowy evergreen wreath with pinecones, holly berries and a red velvet ribbon, framed by an antique border.",
+   "description": "A snowy evergreen wreath with pinecones, holly berries and a red velvet ribbon, framed by an antique border. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/vintage-christmas-wreath.webp",
+   "gallery": [
+    "/img/scenes/mantel-christmas-b.webp",
+    "/img/scenes/christmas-trio-c.webp",
+    "/img/scenes/framed-vintage-christmas-wreath.webp",
+    "/img/scenes/gallery-christmas.webp",
+    "/img/scenes/carry-vintage-christmas-wreath.webp"
+   ],
+   "keywords": [
+    "christmas wreath print"
+   ],
+   "styles": [
+    "christmas",
+    "vintage",
+    "botanical"
+   ],
+   "rooms": [
+    "entryway",
+    "living-room",
+    "kitchen"
+   ]
+  },
+  {
+   "sku": "FUMA-XMAS-08",
+   "slug": "vintage-mistletoe",
+   "name": "Vintage Mistletoe",
+   "title": "Vintage Mistletoe with Red Velvet Bow — Christmas Wall Art Print",
+   "collection": "Christmas",
+   "kind": "print",
+   "price": 1,
+   "short": "A hanging bunch of frosted mistletoe tied with a red velvet bow, on antique parchment with ornate corners.",
+   "description": "A hanging bunch of frosted mistletoe tied with a red velvet bow, on antique parchment with ornate corners. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/vintage-mistletoe.webp",
+   "gallery": [
+    "/img/scenes/mantel-christmas-b.webp",
+    "/img/scenes/christmas-trio-c.webp",
+    "/img/scenes/framed-vintage-mistletoe.webp",
+    "/img/scenes/gallery-christmas.webp",
+    "/img/scenes/carry-vintage-mistletoe.webp"
+   ],
+   "keywords": [
+    "mistletoe print",
+    "christmas decor"
+   ],
+   "styles": [
+    "christmas",
+    "vintage",
+    "botanical"
+   ],
+   "rooms": [
+    "entryway",
+    "living-room",
+    "bedroom"
+   ]
+  },
+  {
+   "sku": "FUMA-XMAS-09",
+   "slug": "vintage-christmas-bow",
+   "name": "Vintage Christmas Bow",
+   "title": "Vintage Red Christmas Bow with Pinecones — Antique Holiday Wall Art Print",
+   "collection": "Christmas",
+   "kind": "print",
+   "price": 1,
+   "short": "A large red velvet Christmas bow on fir branches with pinecones and red berries, on aged paper.",
+   "description": "A large red velvet Christmas bow on fir branches with pinecones and red berries, on aged paper. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/vintage-christmas-bow.webp",
+   "gallery": [
+    "/img/scenes/mantel-christmas-b.webp",
+    "/img/scenes/christmas-trio-c.webp",
+    "/img/scenes/framed-vintage-christmas-bow.webp",
+    "/img/scenes/gallery-christmas.webp",
+    "/img/scenes/carry-vintage-christmas-bow.webp"
+   ],
+   "keywords": [
+    "christmas bow print"
+   ],
+   "styles": [
+    "christmas",
+    "vintage",
+    "coquette"
+   ],
+   "rooms": [
+    "entryway",
+    "living-room",
+    "bedroom"
+   ]
+  },
+  {
+   "sku": "FUMA-XMAS-10",
+   "slug": "vintage-christmas-sleigh",
+   "name": "Vintage Christmas Sleigh",
+   "title": "Vintage Christmas Sleigh with Gifts & Lantern — Antique Holiday Wall Art",
+   "collection": "Christmas",
+   "kind": "print",
+   "price": 1,
+   "short": "A red and gold sleigh filled with presents, a knit blanket, a lantern and evergreen branches in the snow.",
+   "description": "A red and gold sleigh filled with presents, a knit blanket, a lantern and evergreen branches in the snow. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/vintage-christmas-sleigh.webp",
+   "gallery": [
+    "/img/scenes/christmas-trio-d.webp",
+    "/img/scenes/framed-vintage-christmas-sleigh.webp",
+    "/img/scenes/christmas-deer-pair.webp",
+    "/img/scenes/carry-vintage-christmas-sleigh.webp"
+   ],
+   "keywords": [
+    "christmas sleigh print"
+   ],
+   "styles": [
+    "christmas",
+    "vintage"
+   ],
+   "rooms": [
+    "living-room",
+    "entryway"
+   ]
+  },
+  {
+   "sku": "FUMA-XMAS-11",
+   "slug": "christmas-deer-red-bow",
+   "name": "Christmas Deer with Red Bow",
+   "title": "Christmas Deer with Red Bow — Vintage Woodland Holiday Wall Art Print",
+   "collection": "Christmas",
+   "kind": "print",
+   "price": 1,
+   "short": "A gentle deer with berry-decked antlers and a red velvet bow, beside snowy pines, presents and a candle lantern.",
+   "description": "A gentle deer with berry-decked antlers and a red velvet bow, beside snowy pines, presents and a candle lantern. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/christmas-deer-red-bow.webp",
+   "gallery": [
+    "/img/scenes/mantel-christmas-d.webp",
+    "/img/scenes/christmas-deer-pair.webp",
+    "/img/scenes/framed-christmas-deer-red-bow.webp",
+    "/img/scenes/christmas-trio-d.webp",
+    "/img/scenes/carry-christmas-deer-red-bow.webp"
+   ],
+   "keywords": [
+    "christmas deer print",
+    "woodland christmas"
+   ],
+   "styles": [
+    "christmas",
+    "vintage",
+    "animal"
+   ],
+   "rooms": [
+    "living-room",
+    "bedroom",
+    "kids-room"
+   ]
+  },
+  {
+   "sku": "FUMA-XMAS-12",
+   "slug": "christmas-village-square",
+   "name": "Christmas Village Square",
+   "title": "Christmas Village Square in the Snow — Festive Holiday Wall Art Print",
+   "collection": "Christmas",
+   "kind": "print",
+   "price": 1,
+   "short": "Colorful snowy townhouses around a giant Christmas tree, with skaters, carolers and Santa’s sleigh in the sky.",
+   "description": "Colorful snowy townhouses around a giant Christmas tree, with skaters, carolers and Santa’s sleigh in the sky. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/christmas-village-square.webp",
+   "gallery": [
+    "/img/scenes/mantel-christmas-d.webp",
+    "/img/scenes/christmas-village-pair.webp",
+    "/img/scenes/framed-christmas-village-square.webp",
+    "/img/scenes/carry-christmas-village-square.webp"
+   ],
+   "keywords": [
+    "christmas village print"
+   ],
+   "styles": [
+    "christmas"
+   ],
+   "rooms": [
+    "living-room",
+    "kids-room",
+    "entryway"
+   ]
+  },
+  {
+   "sku": "FUMA-XMAS-13",
+   "slug": "christmas-train-snowman",
+   "name": "Christmas Train & Snowman",
+   "title": "Christmas Train & Snowman Winter Scene — Holiday Wall Art Print",
+   "collection": "Christmas",
+   "kind": "print",
+   "price": 1,
+   "short": "A red steam train with a wreath, a snowman, a deer and a glowing toy shop in a snowy mountain village.",
+   "description": "A red steam train with a wreath, a snowman, a deer and a glowing toy shop in a snowy mountain village. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/christmas-train-snowman.webp",
+   "gallery": [
+    "/img/scenes/mantel-christmas-d.webp",
+    "/img/scenes/christmas-village-pair.webp",
+    "/img/scenes/framed-christmas-train-snowman.webp",
+    "/img/scenes/carry-christmas-train-snowman.webp"
+   ],
+   "keywords": [
+    "christmas train print",
+    "winter wonderland"
+   ],
+   "styles": [
+    "christmas",
+    "kids"
+   ],
+   "rooms": [
+    "kids-room",
+    "living-room"
+   ]
+  },
+  {
+   "sku": "FUMA-XMAS-14",
+   "slug": "christmas-geese-parade",
+   "name": "Christmas Geese Parade",
+   "title": "Christmas Geese Parade — Vintage Farmhouse Holiday Wall Art (Landscape)",
+   "collection": "Christmas",
+   "kind": "print",
+   "price": 1,
+   "short": "Five white geese marching with a wreath, a scarf, a gift basket, a little tree, a lantern and a bell. Landscape format.",
+   "description": "Five white geese marching with a wreath, a scarf, a gift basket, a little tree, a lantern and a bell. Landscape format. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/christmas-geese-parade.webp",
+   "gallery": [
+    "/img/scenes/farmhouse-geese.webp",
+    "/img/scenes/carry-christmas-geese-parade.webp"
+   ],
+   "keywords": [
+    "farmhouse christmas print"
+   ],
+   "landscape": true,
+   "styles": [
+    "christmas",
+    "vintage",
+    "animal"
+   ],
+   "rooms": [
+    "kitchen",
+    "dining-room",
+    "living-room"
+   ]
+  },
+  {
+   "sku": "FUMA-XMAS-15",
+   "slug": "gingerbread-milk-dunk",
+   "name": "Gingerbread Milk Dunk",
+   "title": "Santa Dunking a Gingerbread Man in Milk — Funny Christmas Kitchen Wall Art",
+   "collection": "Christmas",
+   "kind": "print",
+   "price": 1,
+   "short": "Santa’s hand dips a very surprised gingerbread man into a glass of milk — a funny painted Christmas kitchen print.",
+   "description": "Santa’s hand dips a very surprised gingerbread man into a glass of milk — a funny painted Christmas kitchen print. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/gingerbread-milk-dunk.webp",
+   "gallery": [
+    "/img/scenes/gingerbread-pair.webp",
+    "/img/scenes/framed-gingerbread-milk-dunk.webp",
+    "/img/scenes/carry-gingerbread-milk-dunk.webp"
+   ],
+   "keywords": [
+    "funny christmas print",
+    "christmas kitchen decor"
+   ],
+   "styles": [
+    "christmas",
+    "food"
+   ],
+   "rooms": [
+    "kitchen",
+    "dining-room"
+   ]
+  },
+  {
+   "sku": "FUMA-XMAS-16",
+   "slug": "gingerbread-skillet",
+   "name": "Gingerbread Man in a Skillet",
+   "title": "Gingerbread Man Relaxing in a Skillet — Funny Christmas Kitchen Wall Art",
+   "collection": "Christmas",
+   "kind": "print",
+   "price": 1,
+   "short": "A happy gingerbread man lounging in a cast-iron skillet, held by Santa’s hand — a cozy, funny Christmas kitchen print.",
+   "description": "A happy gingerbread man lounging in a cast-iron skillet, held by Santa’s hand — a cozy, funny Christmas kitchen print. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/gingerbread-skillet.webp",
+   "gallery": [
+    "/img/scenes/gingerbread-pair.webp",
+    "/img/scenes/framed-gingerbread-skillet.webp",
+    "/img/scenes/carry-gingerbread-skillet.webp"
+   ],
+   "keywords": [
+    "gingerbread print",
+    "christmas kitchen decor"
+   ],
+   "styles": [
+    "christmas",
+    "food"
+   ],
+   "rooms": [
+    "kitchen",
+    "dining-room"
+   ]
+  },
+  {
+   "sku": "FUMA-RETRO-01",
+   "slug": "sunset-garden",
+   "name": "Sunset Garden",
+   "title": "Sunset Garden Retro Hibiscus Print — Boho Abstract Wall Art",
+   "collection": "Retro Eclectic",
+   "kind": "print",
+   "price": 1,
+   "short": "A bold retro-inspired abstract print with warm sunset tones, hibiscus flowers and organic shapes.",
+   "description": "A bold retro-inspired abstract print with warm sunset tones, hibiscus flowers and organic shapes. Part of the Retro Eclectic collection: warm sunset palette, organic curves and botanical shapes with a soft gouache paper texture. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/sunset-garden.webp",
+   "gallery": [
+    "/img/scenes/living-retro-b.webp",
+    "/img/scenes/bedroom-retro-c.webp",
+    "/img/scenes/framed-sunset-garden.webp"
+   ],
+   "keywords": [
+    "retro wall art",
+    "boho poster",
+    "botanical print"
+   ],
+   "styles": [
+    "retro",
+    "abstract",
+    "floral",
+    "boho"
+   ],
+   "rooms": [
+    "living-room",
+    "bedroom",
+    "entryway"
+   ]
+  },
+  {
+   "sku": "FUMA-RETRO-02",
+   "slug": "groovy-botanicals",
+   "name": "Groovy Botanicals",
+   "title": "Groovy Botanicals Print — Retro 70s Checkerboard Plant Wall Art",
+   "collection": "Retro Eclectic",
+   "kind": "print",
+   "price": 1,
+   "short": "A playful botanical print with arches, a checkerboard and a groovy retro composition.",
+   "description": "A playful botanical print with arches, a checkerboard and a groovy retro composition. Part of the Retro Eclectic collection: warm sunset palette, organic curves and botanical shapes with a soft gouache paper texture. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/groovy-botanicals.webp",
+   "gallery": [
+    "/img/scenes/living-retro-a.webp",
+    "/img/scenes/bedroom-retro-e.webp",
+    "/img/scenes/framed-groovy-botanicals.webp"
+   ],
+   "keywords": [
+    "retro wall art",
+    "boho poster",
+    "botanical print"
+   ],
+   "styles": [
+    "retro",
+    "botanical",
+    "abstract",
+    "boho"
+   ],
+   "rooms": [
+    "living-room",
+    "home-office",
+    "dining-room"
+   ]
+  },
+  {
+   "sku": "FUMA-RETRO-03",
+   "slug": "organic-curves",
+   "name": "Organic Curves",
+   "title": "Organic Curves Abstract Print — Mid-Century Retro Wall Art",
+   "collection": "Retro Eclectic",
+   "kind": "print",
+   "price": 1,
+   "short": "A modern abstract print with flowing organic curves, arches and a retro palette.",
+   "description": "A modern abstract print with flowing organic curves, arches and a retro palette. Part of the Retro Eclectic collection: warm sunset palette, organic curves and botanical shapes with a soft gouache paper texture. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/organic-curves.webp",
+   "gallery": [
+    "/img/scenes/living-retro-b.webp",
+    "/img/scenes/living-retro-e.webp",
+    "/img/scenes/framed-organic-curves.webp"
+   ],
+   "keywords": [
+    "retro wall art",
+    "boho poster",
+    "botanical print"
+   ],
+   "styles": [
+    "retro",
+    "abstract",
+    "botanical"
+   ],
+   "rooms": [
+    "living-room",
+    "home-office",
+    "entryway"
+   ]
+  },
+  {
+   "sku": "FUMA-RETRO-04",
+   "slug": "sunlit-botanicals",
+   "name": "Sunlit Botanicals",
+   "title": "Sunlit Botanicals Print — Retro Sun & Monstera Boho Wall Art",
+   "collection": "Retro Eclectic",
+   "kind": "print",
+   "price": 1,
+   "short": "A cheerful botanical wall art print with a sunburst, monstera leaves and a striped vase.",
+   "description": "A cheerful botanical wall art print with a sunburst, monstera leaves and a striped vase. Part of the Retro Eclectic collection: warm sunset palette, organic curves and botanical shapes with a soft gouache paper texture. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/sunlit-botanicals.webp",
+   "gallery": [
+    "/img/scenes/living-retro-a.webp",
+    "/img/scenes/bedroom-retro-a.webp",
+    "/img/scenes/framed-sunlit-botanicals.webp"
+   ],
+   "keywords": [
+    "retro wall art",
+    "boho poster",
+    "botanical print"
+   ],
+   "styles": [
+    "retro",
+    "botanical",
+    "floral",
+    "boho"
+   ],
+   "rooms": [
+    "bedroom",
+    "living-room",
+    "bathroom"
+   ]
+  },
+  {
+   "sku": "FUMA-RETRO-05",
+   "slug": "desert-muse",
+   "name": "Desert Muse",
+   "title": "Desert Muse Woman Portrait — Retro Boho Hibiscus Wall Art",
+   "collection": "Retro Eclectic",
+   "kind": "print",
+   "price": 1,
+   "short": "A warm, desert-inspired retro portrait of a woman with hibiscus flowers and checkerboard shapes.",
+   "description": "A warm, desert-inspired retro portrait of a woman with hibiscus flowers and checkerboard shapes. Part of the Retro Eclectic collection: warm sunset palette, organic curves and botanical shapes with a soft gouache paper texture. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/desert-muse.webp",
+   "gallery": [
+    "/img/scenes/bedroom-retro-c.webp",
+    "/img/scenes/living-retro-b.webp",
+    "/img/scenes/framed-desert-muse.webp"
+   ],
+   "keywords": [
+    "retro wall art",
+    "boho poster",
+    "botanical print"
+   ],
+   "styles": [
+    "retro",
+    "portrait",
+    "boho"
+   ],
+   "rooms": [
+    "bedroom",
+    "living-room"
+   ]
+  },
+  {
+   "sku": "FUMA-RETRO-06",
+   "slug": "retro-portrait",
+   "name": "Retro Portrait",
+   "title": "Retro Woman Portrait with Headscarf — Vintage Boho Wall Art",
+   "collection": "Retro Eclectic",
+   "kind": "print",
+   "price": 1,
+   "short": "A stylized portrait of a woman in a red headscarf with a bold vintage-inspired aesthetic.",
+   "description": "A stylized portrait of a woman in a red headscarf with a bold vintage-inspired aesthetic. Part of the Retro Eclectic collection: warm sunset palette, organic curves and botanical shapes with a soft gouache paper texture. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/retro-portrait.webp",
+   "gallery": [
+    "/img/scenes/console-retro.webp",
+    "/img/scenes/living-retro-a.webp",
+    "/img/scenes/bedroom-retro-d.webp",
+    "/img/scenes/framed-retro-portrait.webp"
+   ],
+   "keywords": [
+    "retro wall art",
+    "boho poster",
+    "botanical print"
+   ],
+   "styles": [
+    "retro",
+    "portrait",
+    "floral",
+    "boho"
+   ],
+   "rooms": [
+    "bedroom",
+    "living-room",
+    "entryway"
+   ]
+  },
+  {
+   "sku": "FUMA-RETRO-07",
+   "slug": "modern-foliage",
+   "name": "Modern Foliage",
+   "title": "Modern Foliage Print — Retro Arch Plant Mid-Century Wall Art",
+   "collection": "Retro Eclectic",
+   "kind": "print",
+   "price": 1,
+   "short": "A contemporary foliage print with arches, steps and a bold retro mood.",
+   "description": "A contemporary foliage print with arches, steps and a bold retro mood. Part of the Retro Eclectic collection: warm sunset palette, organic curves and botanical shapes with a soft gouache paper texture. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/modern-foliage.webp",
+   "gallery": [
+    "/img/scenes/living-retro-c.webp",
+    "/img/scenes/living-retro-e.webp",
+    "/img/scenes/framed-modern-foliage.webp"
+   ],
+   "keywords": [
+    "retro wall art",
+    "boho poster",
+    "botanical print"
+   ],
+   "styles": [
+    "retro",
+    "botanical",
+    "abstract"
+   ],
+   "rooms": [
+    "living-room",
+    "home-office",
+    "bathroom"
+   ]
+  },
+  {
+   "sku": "FUMA-RETRO-08",
+   "slug": "citrus-picnic",
+   "name": "Citrus Picnic",
+   "title": "Citrus Picnic Still Life — Retro Vase & Oranges Kitchen Wall Art",
+   "collection": "Retro Eclectic",
+   "kind": "print",
+   "price": 1,
+   "short": "A playful, colorful still life with a blue vase, flowers and a bowl of oranges.",
+   "description": "A playful, colorful still life with a blue vase, flowers and a bowl of oranges. Part of the Retro Eclectic collection: warm sunset palette, organic curves and botanical shapes with a soft gouache paper texture. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/citrus-picnic.webp",
+   "gallery": [
+    "/img/scenes/bedroom-retro-b.webp",
+    "/img/scenes/living-retro-c.webp",
+    "/img/scenes/framed-citrus-picnic.webp"
+   ],
+   "keywords": [
+    "retro wall art",
+    "boho poster",
+    "botanical print"
+   ],
+   "styles": [
+    "retro",
+    "floral",
+    "botanical"
+   ],
+   "rooms": [
+    "dining-room",
+    "kitchen",
+    "living-room"
+   ]
+  },
+  {
+   "sku": "FUMA-RETRO-09",
+   "slug": "bold-plant-shapes",
+   "name": "Bold Plant Shapes",
+   "title": "Bold Plant Shapes Print — Retro Botanical Rainbow Wall Art",
+   "collection": "Retro Eclectic",
+   "kind": "print",
+   "price": 1,
+   "short": "A graphic botanical print built around bold, sculptural plant forms and rainbow arches.",
+   "description": "A graphic botanical print built around bold, sculptural plant forms and rainbow arches. Part of the Retro Eclectic collection: warm sunset palette, organic curves and botanical shapes with a soft gouache paper texture. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/bold-plant-shapes.webp",
+   "gallery": [
+    "/img/scenes/bedroom-retro-d.webp",
+    "/img/scenes/living-retro-c.webp",
+    "/img/scenes/framed-bold-plant-shapes.webp"
+   ],
+   "keywords": [
+    "retro wall art",
+    "boho poster",
+    "botanical print"
+   ],
+   "styles": [
+    "retro",
+    "botanical",
+    "abstract"
+   ],
+   "rooms": [
+    "home-office",
+    "living-room",
+    "bathroom"
+   ]
+  },
+  {
+   "sku": "FUMA-RETRO-10",
+   "slug": "sculptural-vase",
+   "name": "Sculptural Vase",
+   "title": "Sculptural Vase Still Life — Retro Sun Boho Wall Art",
+   "collection": "Retro Eclectic",
+   "kind": "print",
+   "price": 1,
+   "short": "A modern still life featuring a striped sculptural vase under a retro sun.",
+   "description": "A modern still life featuring a striped sculptural vase under a retro sun. Part of the Retro Eclectic collection: warm sunset palette, organic curves and botanical shapes with a soft gouache paper texture. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/sculptural-vase.webp",
+   "gallery": [
+    "/img/scenes/bedroom-retro-b.webp",
+    "/img/scenes/living-retro-d.webp",
+    "/img/scenes/framed-sculptural-vase.webp"
+   ],
+   "keywords": [
+    "retro wall art",
+    "boho poster",
+    "botanical print"
+   ],
+   "styles": [
+    "retro",
+    "botanical",
+    "abstract"
+   ],
+   "rooms": [
+    "living-room",
+    "dining-room",
+    "entryway"
+   ]
+  },
+  {
+   "sku": "FUMA-RETRO-11",
+   "slug": "coral-bloom",
+   "name": "Coral Bloom",
+   "title": "Coral Bloom Floral Print — Retro Sun & Leaves Boho Wall Art",
+   "collection": "Retro Eclectic",
+   "kind": "print",
+   "price": 1,
+   "short": "A vibrant floral print with a bold coral color story and a sunburst.",
+   "description": "A vibrant floral print with a bold coral color story and a sunburst. Part of the Retro Eclectic collection: warm sunset palette, organic curves and botanical shapes with a soft gouache paper texture. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/coral-bloom.webp",
+   "gallery": [
+    "/img/scenes/bedroom-retro-a.webp",
+    "/img/scenes/living-retro-d.webp",
+    "/img/scenes/framed-coral-bloom.webp"
+   ],
+   "keywords": [
+    "retro wall art",
+    "boho poster",
+    "botanical print"
+   ],
+   "styles": [
+    "retro",
+    "floral",
+    "botanical"
+   ],
+   "rooms": [
+    "bedroom",
+    "bathroom",
+    "living-room"
+   ]
+  },
+  {
+   "sku": "FUMA-RETRO-12",
+   "slug": "sun-garden",
+   "name": "Sun Garden",
+   "title": "Sun Garden Hibiscus Print — Retro Sunburst Botanical Wall Art",
+   "collection": "Retro Eclectic",
+   "kind": "print",
+   "price": 1,
+   "short": "A cheerful retro botanical print with hibiscus flowers and a sunny, colorful mood.",
+   "description": "A cheerful retro botanical print with hibiscus flowers and a sunny, colorful mood. Part of the Retro Eclectic collection: warm sunset palette, organic curves and botanical shapes with a soft gouache paper texture. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/sun-garden.webp",
+   "gallery": [
+    "/img/scenes/living-retro-d.webp",
+    "/img/scenes/living-retro-e.webp",
+    "/img/scenes/bedroom-retro-e.webp",
+    "/img/scenes/framed-sun-garden.webp"
+   ],
+   "keywords": [
+    "retro wall art",
+    "boho poster",
+    "botanical print"
+   ],
+   "styles": [
+    "retro",
+    "floral",
+    "botanical",
+    "boho"
+   ],
+   "rooms": [
+    "bedroom",
+    "living-room",
+    "bathroom"
+   ]
+  },
+  {
+   "sku": "FUMA-KIDS-01",
+   "slug": "pink-daisy-confetti",
+   "name": "Pink Daisy Confetti",
+   "title": "Pink Daisy Confetti Print — Retro Groovy Flower Wall Art",
+   "collection": "Retro Kids",
+   "kind": "print",
+   "price": 1,
+   "short": "A joyful pattern of pink daisies, confetti and little rainbows.",
+   "description": "A joyful pattern of pink daisies, confetti and little rainbows. Bright retro colors with a hand-painted gouache look — a cheerful accent for bedrooms and living rooms. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/pink-daisy-confetti.webp",
+   "gallery": [
+    "/img/scenes/bedroom-kids-c.webp",
+    "/img/scenes/kidsroom-kids.webp",
+    "/img/scenes/framed-pink-daisy-confetti.webp"
+   ],
+   "keywords": [
+    "retro wall art",
+    "retro animal print"
+   ],
+   "styles": [
+    "retro",
+    "floral"
+   ],
+   "rooms": [
+    "bedroom",
+    "living-room"
+   ]
+  },
+  {
+   "sku": "FUMA-KIDS-06",
+   "slug": "floral-cat",
+   "name": "Floral Cat",
+   "title": "Black Cat with Daisies — Retro Floral Cat Wall Art Print",
+   "collection": "Retro Kids",
+   "kind": "print",
+   "price": 1,
+   "short": "A black cat covered in daisies, sitting in a checkerboard flower garden.",
+   "description": "A black cat covered in daisies, sitting in a checkerboard flower garden. Bright retro colors with a hand-painted gouache look — a cheerful accent for bedrooms and living rooms. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/floral-cat.webp",
+   "gallery": [
+    "/img/scenes/bedroom-kids-b.webp",
+    "/img/scenes/nursery-kids.webp",
+    "/img/scenes/framed-floral-cat.webp"
+   ],
+   "keywords": [
+    "retro wall art",
+    "retro animal print"
+   ],
+   "styles": [
+    "retro",
+    "animal",
+    "floral",
+    "cat"
+   ],
+   "rooms": [
+    "bedroom",
+    "living-room"
+   ]
+  },
+  {
+   "sku": "FUMA-KIDS-07",
+   "slug": "rainbow-garden",
+   "name": "Rainbow Garden",
+   "title": "Retro Rainbow Garden Print — Groovy Flower Checkerboard Wall Art",
+   "collection": "Retro Kids",
+   "kind": "print",
+   "price": 1,
+   "short": "A bright rainbow rising over flowers and a checkerboard ground.",
+   "description": "A bright rainbow rising over flowers and a checkerboard ground. Bright retro colors with a hand-painted gouache look — a cheerful accent for bedrooms and living rooms. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/rainbow-garden.webp",
+   "gallery": [
+    "/img/scenes/bedroom-kids-a.webp",
+    "/img/scenes/nursery-kids.webp",
+    "/img/scenes/framed-rainbow-garden.webp"
+   ],
+   "keywords": [
+    "retro wall art",
+    "retro animal print"
+   ],
+   "styles": [
+    "retro",
+    "floral"
+   ],
+   "rooms": [
+    "bedroom",
+    "living-room"
+   ]
+  },
+  {
+   "sku": "FUMA-KIDS-08",
+   "slug": "smiling-sun",
+   "name": "Smiling Sun",
+   "title": "Smiling Sun Print — Retro Groovy Sunshine Wall Art",
+   "collection": "Retro Kids",
+   "kind": "print",
+   "price": 1,
+   "short": "A happy smiling sun with groovy pink and orange rays.",
+   "description": "A happy smiling sun with groovy pink and orange rays. Bright retro colors with a hand-painted gouache look — a cheerful accent for bedrooms and living rooms. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/smiling-sun.webp",
+   "gallery": [
+    "/img/scenes/bedroom-kids-a.webp",
+    "/img/scenes/nursery-kids.webp",
+    "/img/scenes/framed-smiling-sun.webp"
+   ],
+   "keywords": [
+    "retro wall art",
+    "retro animal print"
+   ],
+   "styles": [
+    "retro",
+    "boho"
+   ],
+   "rooms": [
+    "bedroom",
+    "living-room"
+   ]
+  },
+  {
+   "sku": "FUMA-KIDS-09",
+   "slug": "floral-zebra",
+   "name": "Floral Zebra",
+   "title": "Floral Zebra Print — Retro Safari Animal Wall Art",
+   "collection": "Retro Kids",
+   "kind": "print",
+   "price": 1,
+   "short": "A striped zebra peeking through oversized retro flowers.",
+   "description": "A striped zebra peeking through oversized retro flowers. Bright retro colors with a hand-painted gouache look — a cheerful accent for bedrooms and living rooms. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/floral-zebra.webp",
+   "gallery": [
+    "/img/scenes/bedroom-kids-c.webp",
+    "/img/scenes/kidsroom-kids.webp",
+    "/img/scenes/framed-floral-zebra.webp"
+   ],
+   "keywords": [
+    "retro wall art",
+    "retro animal print"
+   ],
+   "styles": [
+    "retro",
+    "animal",
+    "floral"
+   ],
+   "rooms": [
+    "bedroom",
+    "living-room"
+   ]
+  },
+  {
+   "sku": "FUMA-KIDS-10",
+   "slug": "giraffe-among-flowers",
+   "name": "Giraffe Among Flowers",
+   "title": "Giraffe Among Flowers — Retro Safari Animal Wall Art Print",
+   "collection": "Retro Kids",
+   "kind": "print",
+   "price": 1,
+   "short": "A sweet giraffe among big orange and pink blooms.",
+   "description": "A sweet giraffe among big orange and pink blooms. Bright retro colors with a hand-painted gouache look — a cheerful accent for bedrooms and living rooms. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/giraffe-among-flowers.webp",
+   "gallery": [
+    "/img/scenes/shelf-kids.webp",
+    "/img/scenes/bedroom-kids-b.webp",
+    "/img/scenes/kidsroom-kids.webp",
+    "/img/scenes/framed-giraffe-among-flowers.webp"
+   ],
+   "keywords": [
+    "retro wall art",
+    "retro animal print"
+   ],
+   "styles": [
+    "retro",
+    "animal",
+    "floral"
+   ],
+   "rooms": [
+    "bedroom",
+    "living-room"
+   ]
+  },
+  {
+   "sku": "FUMA-COOL-01",
+   "slug": "cool-panda",
+   "name": "Cool Panda",
+   "title": "Cool Panda in Sunglasses — Kids Room Animal Wall Art Print",
+   "collection": "Cool Animals",
+   "kind": "print",
+   "price": 1,
+   "short": "A smiling panda in black sunglasses and a red star bandana on a sky-blue background.",
+   "description": "A smiling panda in black sunglasses and a red star bandana on a sky-blue background. Bold, flat colors and clean shapes with a fun attitude — perfect for kids’ rooms, playrooms and nurseries. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/cool-panda.webp",
+   "gallery": [
+    "/img/scenes/pompom-cool-panda.webp",
+    "/img/scenes/kidsroom-cool.webp",
+    "/img/scenes/bedroom-cool-a.webp",
+    "/img/scenes/gallery-kids.webp",
+    "/img/scenes/carry-cool-panda.webp",
+    "/img/scenes/framed-cool-panda.webp"
+   ],
+   "keywords": [],
+   "styles": [
+    "kids",
+    "animal"
+   ],
+   "rooms": [
+    "kids-room",
+    "nursery"
+   ]
+  },
+  {
+   "sku": "FUMA-COOL-02",
+   "slug": "cool-giraffe",
+   "name": "Cool Giraffe",
+   "title": "Cool Giraffe in Sunglasses — Kids Room Animal Wall Art Print",
+   "collection": "Cool Animals",
+   "kind": "print",
+   "price": 1,
+   "short": "A laid-back giraffe in sunglasses with a red star bandana on a bright blue sky.",
+   "description": "A laid-back giraffe in sunglasses with a red star bandana on a bright blue sky. Bold, flat colors and clean shapes with a fun attitude — perfect for kids’ rooms, playrooms and nurseries. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/cool-giraffe.webp",
+   "gallery": [
+    "/img/scenes/pompom-cool-giraffe.webp",
+    "/img/scenes/kidsroom-cool.webp",
+    "/img/scenes/bedroom-cool-a.webp",
+    "/img/scenes/gallery-kids.webp",
+    "/img/scenes/carry-cool-giraffe.webp",
+    "/img/scenes/framed-cool-giraffe.webp"
+   ],
+   "keywords": [],
+   "styles": [
+    "kids",
+    "animal"
+   ],
+   "rooms": [
+    "kids-room",
+    "nursery"
+   ]
+  },
+  {
+   "sku": "FUMA-COOL-03",
+   "slug": "scooter-ducks",
+   "name": "Scooter Ducks",
+   "title": "Ducks Riding a Scooter — Funny Kids Room Wall Art Print",
+   "collection": "Cool Animals",
+   "kind": "print",
+   "price": 1,
+   "short": "Two happy ducks in baseball caps riding a blue kick scooter together.",
+   "description": "Two happy ducks in baseball caps riding a blue kick scooter together. Bold, flat colors and clean shapes with a fun attitude — perfect for kids’ rooms, playrooms and nurseries. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/scooter-ducks.webp",
+   "gallery": [
+    "/img/scenes/pompom-scooter-ducks.webp",
+    "/img/scenes/kidsroom-cool.webp",
+    "/img/scenes/gallery-kids.webp",
+    "/img/scenes/carry-scooter-ducks.webp",
+    "/img/scenes/framed-scooter-ducks.webp"
+   ],
+   "keywords": [],
+   "styles": [
+    "kids",
+    "animal"
+   ],
+   "rooms": [
+    "kids-room",
+    "bathroom",
+    "nursery"
+   ]
+  },
+  {
+   "sku": "FUMA-COOL-04",
+   "slug": "vintage-convertibles",
+   "name": "Vintage Convertibles",
+   "title": "Vintage Convertible Cars Print — Boys Room Wall Art",
+   "collection": "Cool Animals",
+   "kind": "print",
+   "price": 1,
+   "short": "Three vintage convertible cars stacked in red, blue and green on a cream background.",
+   "description": "Three vintage convertible cars stacked in red, blue and green on a cream background. Bold, flat colors and clean shapes with a fun attitude — perfect for kids’ rooms, playrooms and nurseries. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/vintage-convertibles.webp",
+   "gallery": [
+    "/img/scenes/pompom-vintage-convertibles.webp",
+    "/img/scenes/kidsroom-cool.webp",
+    "/img/scenes/gallery-kids.webp",
+    "/img/scenes/carry-vintage-convertibles.webp",
+    "/img/scenes/framed-vintage-convertibles.webp"
+   ],
+   "keywords": [],
+   "styles": [
+    "kids"
+   ],
+   "rooms": [
+    "kids-room"
+   ]
+  },
+  {
+   "sku": "FUMA-COOL-05",
+   "slug": "brothers-best-friends",
+   "name": "Brothers Make the Best Friends",
+   "title": "Brothers Make the Best Friends — Boys Room Quote Wall Art Print",
+   "collection": "Cool Animals",
+   "kind": "print",
+   "price": 1,
+   "short": "Colorful hand-lettered quote “Brothers make the best friends” with stars and blue stripes.",
+   "description": "Colorful hand-lettered quote “Brothers make the best friends” with stars and blue stripes. Bold, flat colors and clean shapes with a fun attitude — perfect for kids’ rooms, playrooms and nurseries. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/brothers-best-friends.webp",
+   "gallery": [
+    "/img/scenes/pompom-brothers-best-friends.webp",
+    "/img/scenes/nursery-cool.webp",
+    "/img/scenes/gallery-kids.webp",
+    "/img/scenes/carry-brothers-best-friends.webp",
+    "/img/scenes/framed-brothers-best-friends.webp"
+   ],
+   "keywords": [],
+   "styles": [
+    "kids"
+   ],
+   "rooms": [
+    "kids-room"
+   ]
+  },
+  {
+   "sku": "FUMA-COOL-06",
+   "slug": "scooter-cats",
+   "name": "Scooter Cats",
+   "title": "Cool Cats on a Vintage Scooter — Funny Cat Wall Art Print",
+   "collection": "Cool Animals",
+   "kind": "print",
+   "price": 1,
+   "short": "Two cool cats in sunglasses and scarves riding a cream vintage scooter on blue wavy stripes.",
+   "description": "Two cool cats in sunglasses and scarves riding a cream vintage scooter on blue wavy stripes. Bold, flat colors and clean shapes with a fun attitude — perfect for kids’ rooms, playrooms and nurseries. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/scooter-cats.webp",
+   "gallery": [
+    "/img/scenes/pompom-scooter-cats.webp",
+    "/img/scenes/nursery-cool.webp",
+    "/img/scenes/bedroom-cool-b.webp",
+    "/img/scenes/gallery-kids.webp",
+    "/img/scenes/carry-scooter-cats.webp",
+    "/img/scenes/framed-scooter-cats.webp"
+   ],
+   "keywords": [],
+   "styles": [
+    "animal",
+    "cat",
+    "kids"
+   ],
+   "rooms": [
+    "kids-room",
+    "living-room",
+    "entryway"
+   ]
+  },
+  {
+   "sku": "FUMA-COOL-07",
+   "slug": "scooter-dachshunds",
+   "name": "Scooter Dachshunds",
+   "title": "Dachshunds on a Vintage Scooter — Funny Dog Wall Art Print",
+   "collection": "Cool Animals",
+   "kind": "print",
+   "price": 1,
+   "short": "Two dachshunds in sunglasses and red scarves cruising on a vintage scooter over blue wavy stripes.",
+   "description": "Two dachshunds in sunglasses and red scarves cruising on a vintage scooter over blue wavy stripes. Bold, flat colors and clean shapes with a fun attitude — perfect for kids’ rooms, playrooms and nurseries. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/scooter-dachshunds.webp",
+   "gallery": [
+    "/img/scenes/pompom-scooter-dachshunds.webp",
+    "/img/scenes/nursery-cool.webp",
+    "/img/scenes/bedroom-cool-b.webp",
+    "/img/scenes/gallery-kids.webp",
+    "/img/scenes/carry-scooter-dachshunds.webp",
+    "/img/scenes/framed-scooter-dachshunds.webp"
+   ],
+   "keywords": [],
+   "styles": [
+    "animal",
+    "dog",
+    "kids"
+   ],
+   "rooms": [
+    "kids-room",
+    "living-room",
+    "entryway"
+   ]
+  },
+  {
+   "sku": "FUMA-DOG-01",
+   "slug": "lavender-frenchie",
+   "name": "Lavender Frenchie",
+   "title": "Lavender French Bulldog in Sunglasses — Funny Dog Portrait Wall Art",
+   "collection": "Dog Portraits",
+   "kind": "print",
+   "price": 1,
+   "short": "A lavender French bulldog in round pink sunglasses, pearls and a polka-dot top.",
+   "description": "A lavender French bulldog in round pink sunglasses, pearls and a polka-dot top. A whimsical painted dog portrait with lots of personality — a happy gift for dog lovers and a fun piece for living rooms, entryways and kids’ rooms. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/lavender-frenchie.webp",
+   "gallery": [
+    "/img/scenes/living-dogs-a.webp",
+    "/img/scenes/framed-lavender-frenchie.webp",
+    "/img/scenes/gallery-pets.webp",
+    "/img/scenes/carry-lavender-frenchie.webp"
+   ],
+   "keywords": [],
+   "styles": [
+    "dog",
+    "animal",
+    "portrait"
+   ],
+   "rooms": [
+    "living-room",
+    "bedroom",
+    "entryway"
+   ]
+  },
+  {
+   "sku": "FUMA-DOG-02",
+   "slug": "corgi-in-beret",
+   "name": "Corgi in a Beret",
+   "title": "Corgi in a Beret Painting — Whimsical Dog Portrait Wall Art Print",
+   "collection": "Dog Portraits",
+   "kind": "print",
+   "price": 1,
+   "short": "A smiling corgi in a teal beret and striped scarf, with a thick painted texture.",
+   "description": "A smiling corgi in a teal beret and striped scarf, with a thick painted texture. A whimsical painted dog portrait with lots of personality — a happy gift for dog lovers and a fun piece for living rooms, entryways and kids’ rooms. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/corgi-in-beret.webp",
+   "gallery": [
+    "/img/scenes/living-dogs-b.webp",
+    "/img/scenes/framed-corgi-in-beret.webp",
+    "/img/scenes/pompom-corgi-in-beret.webp",
+    "/img/scenes/gallery-pets.webp",
+    "/img/scenes/carry-corgi-in-beret.webp"
+   ],
+   "keywords": [],
+   "styles": [
+    "dog",
+    "animal",
+    "portrait"
+   ],
+   "rooms": [
+    "living-room",
+    "kids-room",
+    "entryway"
+   ]
+  },
+  {
+   "sku": "FUMA-DOG-03",
+   "slug": "teal-dachshund",
+   "name": "Teal Dachshund",
+   "title": "Teal Dachshund in Sunglasses — Quirky Dog Portrait Wall Art Print",
+   "collection": "Dog Portraits",
+   "kind": "print",
+   "price": 1,
+   "short": "A teal dachshund in yellow round sunglasses and a pink polka-dot sweater, in profile.",
+   "description": "A teal dachshund in yellow round sunglasses and a pink polka-dot sweater, in profile. A whimsical painted dog portrait with lots of personality — a happy gift for dog lovers and a fun piece for living rooms, entryways and kids’ rooms. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/teal-dachshund.webp",
+   "gallery": [
+    "/img/scenes/living-dogs-b.webp",
+    "/img/scenes/framed-teal-dachshund.webp",
+    "/img/scenes/gallery-pets.webp",
+    "/img/scenes/carry-teal-dachshund.webp"
+   ],
+   "keywords": [],
+   "styles": [
+    "dog",
+    "animal",
+    "portrait"
+   ],
+   "rooms": [
+    "living-room",
+    "home-office",
+    "entryway"
+   ]
+  },
+  {
+   "sku": "FUMA-DOG-04",
+   "slug": "curly-poodle",
+   "name": "Curly Poodle",
+   "title": "Curly Poodle in Flower Glasses — Funny Dog Portrait Wall Art Print",
+   "collection": "Dog Portraits",
+   "kind": "print",
+   "price": 1,
+   "short": "A curly red poodle with yellow flower-print glasses and a playful pink tongue.",
+   "description": "A curly red poodle with yellow flower-print glasses and a playful pink tongue. A whimsical painted dog portrait with lots of personality — a happy gift for dog lovers and a fun piece for living rooms, entryways and kids’ rooms. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/curly-poodle.webp",
+   "gallery": [
+    "/img/scenes/living-dogs-a.webp",
+    "/img/scenes/framed-curly-poodle.webp",
+    "/img/scenes/gallery-pets.webp",
+    "/img/scenes/carry-curly-poodle.webp"
+   ],
+   "keywords": [],
+   "styles": [
+    "dog",
+    "animal",
+    "portrait"
+   ],
+   "rooms": [
+    "living-room",
+    "bedroom",
+    "bathroom"
+   ]
+  },
+  {
+   "sku": "FUMA-DOG-05",
+   "slug": "dachshund-with-bow",
+   "name": "Dachshund with a Bow",
+   "title": "Dachshund with Red Bow & Floral Sunglasses — Preppy Dog Portrait Wall Art",
+   "collection": "Dog Portraits",
+   "kind": "print",
+   "price": 1,
+   "short": "An elegant dachshund in floral sunglasses, a ruffled polka-dot sweater and a red bow.",
+   "description": "An elegant dachshund in floral sunglasses, a ruffled polka-dot sweater and a red bow. A whimsical painted dog portrait with lots of personality — a happy gift for dog lovers and a fun piece for living rooms, entryways and kids’ rooms. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/dachshund-with-bow.webp",
+   "gallery": [
+    "/img/scenes/living-dogs-a.webp",
+    "/img/scenes/framed-dachshund-with-bow.webp",
+    "/img/scenes/gallery-pets.webp",
+    "/img/scenes/carry-dachshund-with-bow.webp"
+   ],
+   "keywords": [],
+   "styles": [
+    "dog",
+    "animal",
+    "portrait"
+   ],
+   "rooms": [
+    "bedroom",
+    "living-room",
+    "entryway"
+   ]
+  },
+  {
+   "sku": "FUMA-DOG-06",
+   "slug": "flower-dalmatian",
+   "name": "Flower Dalmatian",
+   "title": "Dalmatian with Daisy Bandana — Floral Dog Portrait Wall Art Print",
+   "collection": "Dog Portraits",
+   "kind": "print",
+   "price": 1,
+   "short": "A sweet dalmatian with a daisy bandana and painted tulips, in a thick textured style.",
+   "description": "A sweet dalmatian with a daisy bandana and painted tulips, in a thick textured style. A whimsical painted dog portrait with lots of personality — a happy gift for dog lovers and a fun piece for living rooms, entryways and kids’ rooms. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/flower-dalmatian.webp",
+   "gallery": [
+    "/img/scenes/living-dogs-b.webp",
+    "/img/scenes/framed-flower-dalmatian.webp",
+    "/img/scenes/pompom-flower-dalmatian.webp",
+    "/img/scenes/gallery-pets.webp",
+    "/img/scenes/carry-flower-dalmatian.webp"
+   ],
+   "keywords": [],
+   "styles": [
+    "dog",
+    "animal",
+    "floral"
+   ],
+   "rooms": [
+    "kids-room",
+    "living-room",
+    "nursery"
+   ]
+  },
+  {
+   "sku": "FUMA-CAT-01",
+   "slug": "cat-in-mustard-scarf",
+   "name": "Cat in a Mustard Scarf",
+   "title": "Grey Cat in a Mustard Scarf — Cozy Cat Portrait Wall Art Print",
+   "collection": "Cat Portraits",
+   "kind": "print",
+   "price": 1,
+   "short": "A fluffy grey cat with teal ears, dreaming in a cozy mustard scarf.",
+   "description": "A fluffy grey cat with teal ears, dreaming in a cozy mustard scarf. A cozy, hand-painted cat portrait with soft colors — lovely for cat lovers, bedrooms, nurseries and reading corners. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/cat-in-mustard-scarf.webp",
+   "gallery": [
+    "/img/scenes/bedroom-cats-a.webp",
+    "/img/scenes/framed-cat-in-mustard-scarf.webp",
+    "/img/scenes/gallery-pets.webp",
+    "/img/scenes/carry-cat-in-mustard-scarf.webp"
+   ],
+   "keywords": [],
+   "styles": [
+    "cat",
+    "animal",
+    "portrait"
+   ],
+   "rooms": [
+    "bedroom",
+    "nursery",
+    "living-room"
+   ]
+  },
+  {
+   "sku": "FUMA-CAT-02",
+   "slug": "cat-in-pink-beret",
+   "name": "Cat in a Pink Beret",
+   "title": "Ginger Cat in a Pink Beret — Cute Cat Portrait Wall Art Print",
+   "collection": "Cat Portraits",
+   "kind": "print",
+   "price": 1,
+   "short": "A ginger tabby in a pink beret and a striped teal scarf, eyes softly closed.",
+   "description": "A ginger tabby in a pink beret and a striped teal scarf, eyes softly closed. A cozy, hand-painted cat portrait with soft colors — lovely for cat lovers, bedrooms, nurseries and reading corners. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/cat-in-pink-beret.webp",
+   "gallery": [
+    "/img/scenes/bedroom-cats-a.webp",
+    "/img/scenes/framed-cat-in-pink-beret.webp",
+    "/img/scenes/gallery-pets.webp",
+    "/img/scenes/carry-cat-in-pink-beret.webp"
+   ],
+   "keywords": [],
+   "styles": [
+    "cat",
+    "animal",
+    "portrait"
+   ],
+   "rooms": [
+    "bedroom",
+    "nursery",
+    "living-room"
+   ]
+  },
+  {
+   "sku": "FUMA-CAT-03",
+   "slug": "cat-with-polka-bow",
+   "name": "Cat with a Polka Bow",
+   "title": "Kitten with Pink Polka Dot Bow — Cute Nursery Cat Wall Art Print",
+   "collection": "Cat Portraits",
+   "kind": "print",
+   "price": 1,
+   "short": "A cream kitten with a pink polka-dot bow, a dotted scarf and a heart sweater.",
+   "description": "A cream kitten with a pink polka-dot bow, a dotted scarf and a heart sweater. A cozy, hand-painted cat portrait with soft colors — lovely for cat lovers, bedrooms, nurseries and reading corners. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/cat-with-polka-bow.webp",
+   "gallery": [
+    "/img/scenes/bedroom-cats-b.webp",
+    "/img/scenes/framed-cat-with-polka-bow.webp",
+    "/img/scenes/pompom-cat-with-polka-bow.webp",
+    "/img/scenes/gallery-kids.webp",
+    "/img/scenes/carry-cat-with-polka-bow.webp"
+   ],
+   "keywords": [],
+   "styles": [
+    "cat",
+    "animal",
+    "kids"
+   ],
+   "rooms": [
+    "nursery",
+    "kids-room",
+    "bedroom"
+   ]
+  },
+  {
+   "sku": "FUMA-CAT-04",
+   "slug": "cat-in-daisy-glasses",
+   "name": "Cat in Daisy Glasses",
+   "title": "Grey Cat in Daisy Glasses — Funny Cat Portrait Wall Art Print",
+   "collection": "Cat Portraits",
+   "kind": "print",
+   "price": 1,
+   "short": "A grey cat in yellow daisy glasses, a heart scarf and a flowery green sweater.",
+   "description": "A grey cat in yellow daisy glasses, a heart scarf and a flowery green sweater. A cozy, hand-painted cat portrait with soft colors — lovely for cat lovers, bedrooms, nurseries and reading corners. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/cat-in-daisy-glasses.webp",
+   "gallery": [
+    "/img/scenes/bedroom-cats-b.webp",
+    "/img/scenes/framed-cat-in-daisy-glasses.webp",
+    "/img/scenes/pompom-cat-in-daisy-glasses.webp",
+    "/img/scenes/gallery-pets.webp",
+    "/img/scenes/carry-cat-in-daisy-glasses.webp"
+   ],
+   "keywords": [],
+   "styles": [
+    "cat",
+    "animal",
+    "kids"
+   ],
+   "rooms": [
+    "nursery",
+    "kids-room",
+    "bedroom"
+   ]
+  },
+  {
+   "sku": "FUMA-KITCHEN-01",
+   "slug": "strawberry-jam-jar",
+   "name": "Strawberry Jam Jar",
+   "title": "Strawberry Jam Jar on Checkerboard — Retro Kitchen Wall Art Print",
+   "collection": "Kitchen Art",
+   "kind": "print",
+   "price": 1,
+   "short": "A glossy jar of red strawberry jam with a golden lid, painted in thick strokes on a black and cream checkerboard.",
+   "description": "A glossy jar of red strawberry jam with a golden lid, painted in thick strokes on a black and cream checkerboard. Glossy, thick-paint food art on a black and cream checkerboard — a fun, trendy pop of color for the kitchen, breakfast nook, café corner or dining room. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/strawberry-jam-jar.webp",
+   "gallery": [
+    "/img/scenes/kitchen-breakfast-a.webp",
+    "/img/scenes/framed-strawberry-jam-jar.webp",
+    "/img/scenes/kitchen-breakfast-b.webp",
+    "/img/scenes/carry-strawberry-jam-jar.webp"
+   ],
+   "keywords": [
+    "kitchen wall art",
+    "checkered print"
+   ],
+   "styles": [
+    "food",
+    "retro"
+   ],
+   "rooms": [
+    "kitchen",
+    "dining-room"
+   ]
+  },
+  {
+   "sku": "FUMA-KITCHEN-02",
+   "slug": "toast-triangles",
+   "name": "Toast Triangles",
+   "title": "Golden Toast Triangles on Checkerboard — Retro Kitchen Wall Art Print",
+   "collection": "Kitchen Art",
+   "kind": "print",
+   "price": 1,
+   "short": "Two golden toast triangles with a crisp crust, painted in a glossy impasto style on a checkerboard.",
+   "description": "Two golden toast triangles with a crisp crust, painted in a glossy impasto style on a checkerboard. Glossy, thick-paint food art on a black and cream checkerboard — a fun, trendy pop of color for the kitchen, breakfast nook, café corner or dining room. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/toast-triangles.webp",
+   "gallery": [
+    "/img/scenes/kitchen-breakfast-a.webp",
+    "/img/scenes/framed-toast-triangles.webp",
+    "/img/scenes/carry-toast-triangles.webp"
+   ],
+   "keywords": [
+    "kitchen wall art",
+    "food print"
+   ],
+   "styles": [
+    "food",
+    "retro"
+   ],
+   "rooms": [
+    "kitchen",
+    "dining-room"
+   ]
+  },
+  {
+   "sku": "FUMA-KITCHEN-03",
+   "slug": "toast-on-scalloped-plate",
+   "name": "Toast on a Scalloped Plate",
+   "title": "Toast on a Scalloped Plate — Retro Breakfast Kitchen Wall Art Print",
+   "collection": "Kitchen Art",
+   "kind": "print",
+   "price": 1,
+   "short": "Two slices of golden toast on a red-rimmed scalloped plate with a striped napkin, on a checkerboard.",
+   "description": "Two slices of golden toast on a red-rimmed scalloped plate with a striped napkin, on a checkerboard. Glossy, thick-paint food art on a black and cream checkerboard — a fun, trendy pop of color for the kitchen, breakfast nook, café corner or dining room. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/toast-on-scalloped-plate.webp",
+   "gallery": [
+    "/img/scenes/kitchen-breakfast-b.webp",
+    "/img/scenes/framed-toast-on-scalloped-plate.webp",
+    "/img/scenes/carry-toast-on-scalloped-plate.webp"
+   ],
+   "keywords": [
+    "breakfast print",
+    "kitchen wall art"
+   ],
+   "styles": [
+    "food",
+    "retro"
+   ],
+   "rooms": [
+    "kitchen",
+    "dining-room"
+   ]
+  },
+  {
+   "sku": "FUMA-KITCHEN-04",
+   "slug": "glossy-croissant",
+   "name": "Glossy Croissant",
+   "title": "Glossy Croissant on Checkerboard — French Bakery Kitchen Wall Art Print",
+   "collection": "Kitchen Art",
+   "kind": "print",
+   "price": 1,
+   "short": "A buttery, glossy croissant painted in thick strokes on a black and cream checkerboard.",
+   "description": "A buttery, glossy croissant painted in thick strokes on a black and cream checkerboard. Glossy, thick-paint food art on a black and cream checkerboard — a fun, trendy pop of color for the kitchen, breakfast nook, café corner or dining room. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/glossy-croissant.webp",
+   "gallery": [
+    "/img/scenes/kitchen-breakfast-a.webp",
+    "/img/scenes/framed-glossy-croissant.webp",
+    "/img/scenes/kitchen-breakfast-b.webp",
+    "/img/scenes/carry-glossy-croissant.webp"
+   ],
+   "keywords": [
+    "croissant print",
+    "bakery wall art"
+   ],
+   "styles": [
+    "food",
+    "retro"
+   ],
+   "rooms": [
+    "kitchen",
+    "dining-room"
+   ]
+  },
+  {
+   "sku": "FUMA-POLKA-01",
+   "slug": "red-polka-dot-bow",
+   "name": "Red Polka Dot Bow",
+   "title": "Red Polka Dot Bow Print — Textured Coquette Wall Art",
+   "collection": "Red Polka Dot",
+   "kind": "print",
+   "price": 1,
+   "short": "A big textured red bow and ribbon under a pattern of red polka dots, with little green leaf sprigs.",
+   "description": "A big textured red bow and ribbon under a pattern of red polka dots, with little green leaf sprigs. Textured red and cream polka dots with a hand-piped, embroidered look — sweet coquette decor for kitchens, nurseries, girls’ rooms and dog lovers’ homes. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/red-polka-dot-bow.webp",
+   "gallery": [
+    "/img/scenes/nursery-red-polka.webp",
+    "/img/scenes/living-polka.webp",
+    "/img/scenes/pompom-red-polka-dot-bow.webp",
+    "/img/scenes/kidsroom-polka.webp",
+    "/img/scenes/framed-red-polka-dot-bow.webp",
+    "/img/scenes/carry-red-polka-dot-bow.webp"
+   ],
+   "keywords": [
+    "coquette bow print"
+   ],
+   "styles": [
+    "coquette"
+   ],
+   "rooms": [
+    "bedroom",
+    "nursery",
+    "kitchen"
+   ]
+  },
+  {
+   "sku": "FUMA-POLKA-02",
+   "slug": "polka-dot-heart-bow",
+   "name": "Polka Dot Heart with Bow",
+   "title": "Red Polka Dot Heart with Bow — Coquette Valentine Wall Art Print",
+   "collection": "Red Polka Dot",
+   "kind": "print",
+   "price": 1,
+   "short": "A red heart with cream polka dots and a big red bow, on a cream background with red dots and leaves.",
+   "description": "A red heart with cream polka dots and a big red bow, on a cream background with red dots and leaves. Textured red and cream polka dots with a hand-piped, embroidered look — sweet coquette decor for kitchens, nurseries, girls’ rooms and dog lovers’ homes. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/polka-dot-heart-bow.webp",
+   "gallery": [
+    "/img/scenes/nursery-red-polka.webp",
+    "/img/scenes/living-polka.webp",
+    "/img/scenes/pompom-polka-dot-heart-bow.webp",
+    "/img/scenes/nursery-sweet.webp",
+    "/img/scenes/kidsroom-polka.webp",
+    "/img/scenes/framed-polka-dot-heart-bow.webp",
+    "/img/scenes/carry-polka-dot-heart-bow.webp"
+   ],
+   "keywords": [
+    "valentine print",
+    "coquette wall art"
+   ],
+   "styles": [
+    "coquette"
+   ],
+   "rooms": [
+    "nursery",
+    "bedroom",
+    "kids-room"
+   ]
+  },
+  {
+   "sku": "FUMA-POLKA-03",
+   "slug": "polka-dot-teacup-daisies",
+   "name": "Polka Dot Teacup with Daisies",
+   "title": "Polka Dot Teacup with Daisies — Cottagecore Kitchen Wall Art Print",
+   "collection": "Red Polka Dot",
+   "kind": "print",
+   "price": 1,
+   "short": "A red polka-dot teacup with a bow, filled with red flowers and cream daisies.",
+   "description": "A red polka-dot teacup with a bow, filled with red flowers and cream daisies. Textured red and cream polka dots with a hand-piped, embroidered look — sweet coquette decor for kitchens, nurseries, girls’ rooms and dog lovers’ homes. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/polka-dot-teacup-daisies.webp",
+   "gallery": [
+    "/img/scenes/kitchen-polka.webp",
+    "/img/scenes/pompom-polka-dot-teacup-daisies.webp",
+    "/img/scenes/living-polka.webp",
+    "/img/scenes/kidsroom-polka.webp",
+    "/img/scenes/framed-polka-dot-teacup-daisies.webp",
+    "/img/scenes/carry-polka-dot-teacup-daisies.webp"
+   ],
+   "keywords": [
+    "cottagecore print",
+    "kitchen wall art"
+   ],
+   "styles": [
+    "coquette",
+    "floral"
+   ],
+   "rooms": [
+    "kitchen",
+    "dining-room",
+    "bedroom"
+   ]
+  },
+  {
+   "sku": "FUMA-POLKA-04",
+   "slug": "storytime-teddy-bear",
+   "name": "Storytime Teddy Bear",
+   "title": "Teddy Bear Reading a Book — Cute Nursery & Kids Room Wall Art Print",
+   "collection": "Red Polka Dot",
+   "kind": "print",
+   "price": 1,
+   "short": "A smiling teddy bear in flower glasses, a red bow and a polka-dot dress, reading next to a stack of books and an apple.",
+   "description": "A smiling teddy bear in flower glasses, a red bow and a polka-dot dress, reading next to a stack of books and an apple. Textured red and cream polka dots with a hand-piped, embroidered look — sweet coquette decor for kitchens, nurseries, girls’ rooms and dog lovers’ homes. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/storytime-teddy-bear.webp",
+   "gallery": [
+    "/img/scenes/nursery-red-polka.webp",
+    "/img/scenes/nursery-sweet.webp",
+    "/img/scenes/pompom-storytime-teddy-bear.webp",
+    "/img/scenes/kidsroom-polka.webp",
+    "/img/scenes/framed-storytime-teddy-bear.webp",
+    "/img/scenes/carry-storytime-teddy-bear.webp"
+   ],
+   "keywords": [
+    "teddy bear print",
+    "nursery wall art"
+   ],
+   "styles": [
+    "kids",
+    "coquette",
+    "animal"
+   ],
+   "rooms": [
+    "nursery",
+    "kids-room"
+   ]
+  },
+  {
+   "sku": "FUMA-POLKA-05",
+   "slug": "red-dog-bowl-bone",
+   "name": "Red Dog Bowl & Bone",
+   "title": "Red Polka Dot Dog Bowl & Bone — Cute Dog Lover Wall Art Print",
+   "collection": "Red Polka Dot",
+   "kind": "print",
+   "price": 1,
+   "short": "A red polka-dot dog bowl full of kibble with a chew bone, under textured red dots.",
+   "description": "A red polka-dot dog bowl full of kibble with a chew bone, under textured red dots. Textured red and cream polka dots with a hand-piped, embroidered look — sweet coquette decor for kitchens, nurseries, girls’ rooms and dog lovers’ homes. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/red-dog-bowl-bone.webp",
+   "gallery": [
+    "/img/scenes/dog-bowls-pair.webp",
+    "/img/scenes/framed-red-dog-bowl-bone.webp",
+    "/img/scenes/kitchen-polka.webp",
+    "/img/scenes/carry-red-dog-bowl-bone.webp"
+   ],
+   "keywords": [
+    "dog lover gift",
+    "dog wall art"
+   ],
+   "styles": [
+    "dog",
+    "coquette"
+   ],
+   "rooms": [
+    "kitchen",
+    "entryway"
+   ]
+  },
+  {
+   "sku": "FUMA-POLKA-06",
+   "slug": "dog-bowl-with-bow",
+   "name": "Dog Bowl with Bow",
+   "title": "Dog Bowl with Red Bow & Paw Print — Cute Dog Lover Wall Art Print",
+   "collection": "Red Polka Dot",
+   "kind": "print",
+   "price": 1,
+   "short": "A red dog bowl with a paw print and a big bow, plus a polka-dot bone, under textured red dots.",
+   "description": "A red dog bowl with a paw print and a big bow, plus a polka-dot bone, under textured red dots. Textured red and cream polka dots with a hand-piped, embroidered look — sweet coquette decor for kitchens, nurseries, girls’ rooms and dog lovers’ homes. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/dog-bowl-with-bow.webp",
+   "gallery": [
+    "/img/scenes/dog-bowls-pair.webp",
+    "/img/scenes/framed-dog-bowl-with-bow.webp",
+    "/img/scenes/kitchen-polka.webp",
+    "/img/scenes/carry-dog-bowl-with-bow.webp"
+   ],
+   "keywords": [
+    "dog lover gift",
+    "dog wall art"
+   ],
+   "styles": [
+    "dog",
+    "coquette"
+   ],
+   "rooms": [
+    "kitchen",
+    "entryway"
+   ]
+  },
+  {
+   "sku": "FUMA-POP-01",
+   "slug": "better-together",
+   "name": "Better Together",
+   "title": "Better Together Script Print — Pink & Orange Love Quote Wall Art",
+   "collection": "Pink & Orange Pop",
+   "kind": "print",
+   "price": 1,
+   "short": "Hot pink hand-lettered “Better Together” with a heart line on a bright orange background.",
+   "description": "Hot pink hand-lettered “Better Together” with a heart line on a bright orange background. Hot pink and orange in bold, simple shapes — a happy, trendy statement for bedrooms, dorms, living rooms and Valentine’s decor. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/better-together.webp",
+   "gallery": [
+    "/img/scenes/bedroom-pink-pop-a.webp",
+    "/img/scenes/living-pop-a.webp",
+    "/img/scenes/pompom-better-together.webp",
+    "/img/scenes/framed-better-together.webp",
+    "/img/scenes/carry-better-together.webp"
+   ],
+   "keywords": [
+    "love quote print",
+    "couple wall art"
+   ],
+   "styles": [
+    "typography",
+    "retro"
+   ],
+   "rooms": [
+    "bedroom",
+    "living-room"
+   ]
+  },
+  {
+   "sku": "FUMA-POP-02",
+   "slug": "pop-art-love",
+   "name": "Pop Art LOVE",
+   "title": "Pop Art LOVE Typography — Pink & Orange Retro Wall Art Print",
+   "collection": "Pink & Orange Pop",
+   "kind": "print",
+   "price": 1,
+   "short": "Giant bubbly pink LOVE letters with a heart-shaped V on an orange background.",
+   "description": "Giant bubbly pink LOVE letters with a heart-shaped V on an orange background. Hot pink and orange in bold, simple shapes — a happy, trendy statement for bedrooms, dorms, living rooms and Valentine’s decor. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/pop-art-love.webp",
+   "gallery": [
+    "/img/scenes/bedroom-pink-pop-a.webp",
+    "/img/scenes/living-pop-a.webp",
+    "/img/scenes/pompom-pop-art-love.webp",
+    "/img/scenes/bedroom-pop-a.webp",
+    "/img/scenes/framed-pop-art-love.webp",
+    "/img/scenes/carry-pop-art-love.webp"
+   ],
+   "keywords": [
+    "love print",
+    "typography poster"
+   ],
+   "styles": [
+    "typography",
+    "retro",
+    "abstract"
+   ],
+   "rooms": [
+    "bedroom",
+    "living-room",
+    "home-office"
+   ]
+  },
+  {
+   "sku": "FUMA-POP-03",
+   "slug": "orange-flowers-pink-hearts",
+   "name": "Orange Flowers & Pink Hearts",
+   "title": "Orange Flowers with Pink Hearts — Groovy Retro Pattern Wall Art Print",
+   "collection": "Pink & Orange Pop",
+   "kind": "print",
+   "price": 1,
+   "short": "Big orange groovy flowers with heart centers on a hot pink background.",
+   "description": "Big orange groovy flowers with heart centers on a hot pink background. Hot pink and orange in bold, simple shapes — a happy, trendy statement for bedrooms, dorms, living rooms and Valentine’s decor. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/orange-flowers-pink-hearts.webp",
+   "gallery": [
+    "/img/scenes/bedroom-pink-pop-b.webp",
+    "/img/scenes/living-pop-a.webp",
+    "/img/scenes/pompom-orange-flowers-pink-hearts.webp",
+    "/img/scenes/framed-orange-flowers-pink-hearts.webp",
+    "/img/scenes/carry-orange-flowers-pink-hearts.webp"
+   ],
+   "keywords": [
+    "groovy flower print",
+    "danish pastel"
+   ],
+   "styles": [
+    "retro",
+    "floral",
+    "abstract"
+   ],
+   "rooms": [
+    "bedroom",
+    "living-room",
+    "bathroom"
+   ]
+  },
+  {
+   "sku": "FUMA-POP-04",
+   "slug": "hot-pink-heart",
+   "name": "Hot Pink Heart",
+   "title": "Hot Pink Heart Print — Minimalist Valentine Wall Art",
+   "collection": "Pink & Orange Pop",
+   "kind": "print",
+   "price": 1,
+   "short": "Two cream hearts on a hot pink background — simple, bold and modern.",
+   "description": "Two cream hearts on a hot pink background — simple, bold and modern. Hot pink and orange in bold, simple shapes — a happy, trendy statement for bedrooms, dorms, living rooms and Valentine’s decor. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/hot-pink-heart.webp",
+   "gallery": [
+    "/img/scenes/bedroom-pink-pop-b.webp",
+    "/img/scenes/bedroom-pop-a.webp",
+    "/img/scenes/pompom-hot-pink-heart.webp",
+    "/img/scenes/framed-hot-pink-heart.webp",
+    "/img/scenes/carry-hot-pink-heart.webp"
+   ],
+   "keywords": [
+    "heart print",
+    "valentine decor"
+   ],
+   "styles": [
+    "abstract",
+    "coquette"
+   ],
+   "rooms": [
+    "bedroom",
+    "bathroom",
+    "home-office"
+   ]
+  },
+  {
+   "sku": "FUMA-POP-05",
+   "slug": "pink-hearts-nursery",
+   "name": "Pink Hearts Nursery",
+   "title": "Pink Hearts Nursery Print — Cute Girls Room Wall Art",
+   "collection": "Pink & Orange Pop",
+   "kind": "print",
+   "price": 1,
+   "short": "Hand-painted pink hearts, some with smiling faces and cream bows, on soft cream paper.",
+   "description": "Hand-painted pink hearts, some with smiling faces and cream bows, on soft cream paper. Hot pink and orange in bold, simple shapes — a happy, trendy statement for bedrooms, dorms, living rooms and Valentine’s decor. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/pink-hearts-nursery.webp",
+   "gallery": [
+    "/img/scenes/bedroom-pink-pop-c.webp",
+    "/img/scenes/nursery-sweet.webp",
+    "/img/scenes/pompom-pink-hearts-nursery.webp",
+    "/img/scenes/bedroom-pink-b.webp",
+    "/img/scenes/framed-pink-hearts-nursery.webp",
+    "/img/scenes/carry-pink-hearts-nursery.webp"
+   ],
+   "keywords": [
+    "nursery print",
+    "girls room decor"
+   ],
+   "styles": [
+    "kids",
+    "coquette"
+   ],
+   "rooms": [
+    "nursery",
+    "kids-room",
+    "bedroom"
+   ]
+  },
+  {
+   "sku": "FUMA-POP-06",
+   "slug": "floral-pink-glasses",
+   "name": "Floral Pink Glasses",
+   "title": "Floral Pink Glasses Print — Preppy Coquette Girly Wall Art",
+   "collection": "Pink & Orange Pop",
+   "kind": "print",
+   "price": 1,
+   "short": "Yellow oval glasses filled with pink flowers and green leaves, painted in a thick textured style.",
+   "description": "Yellow oval glasses filled with pink flowers and green leaves, painted in a thick textured style. Hot pink and orange in bold, simple shapes — a happy, trendy statement for bedrooms, dorms, living rooms and Valentine’s decor. Instant digital download — print at home, at a local print shop or with an online printing service.",
+   "image": "/img/products/floral-pink-glasses.webp",
+   "gallery": [
+    "/img/scenes/bedroom-pink-pop-c.webp",
+    "/img/scenes/bedroom-pink-b.webp",
+    "/img/scenes/pompom-floral-pink-glasses.webp",
+    "/img/scenes/framed-floral-pink-glasses.webp",
+    "/img/scenes/carry-floral-pink-glasses.webp"
+   ],
+   "keywords": [
+    "preppy wall art",
+    "girly print"
+   ],
+   "styles": [
+    "coquette",
+    "floral"
+   ],
+   "rooms": [
+    "bedroom",
+    "bathroom",
+    "home-office"
+   ]
+  },
+  {
+   "sku": "FUMA-SET-XMAS-TRIO-3",
+   "slug": "vintage-christmas-trio-set",
+   "name": "Vintage Santa, Mrs. Claus & Christmas Tree",
+   "title": "Vintage Santa, Mrs. Claus & Christmas Tree — Set of 3 Christmas Wall Art Prints",
+   "collection": "Christmas",
+   "kind": "bundle",
+   "price": 3,
+   "short": "Santa with gifts, a decorated tree and Mrs. Claus with cookies — a matching vintage Christmas trio for the mantel or living room.",
+   "description": "Santa with gifts, a decorated tree and Mrs. Claus with cookies — a matching vintage Christmas trio for the mantel or living room. Includes 3 prints: Vintage Santa with Teddy Bear, Vintage Christmas Tree, Mrs. Claus with Cookies. Each print comes in all the sizes listed below.",
+   "image": "/img/bundles/vintage-christmas-trio-set.webp",
+   "gallery": [
+    "/img/scenes/mantel-christmas-a.webp",
+    "/img/scenes/christmas-trio-a.webp",
+    "/img/scenes/gallery-christmas.webp",
+    "/img/scenes/carry-vintage-santa-teddy-bear.webp"
+   ],
+   "includes": [
+    "FUMA-XMAS-01",
+    "FUMA-XMAS-05",
+    "FUMA-XMAS-04"
+   ],
+   "keywords": [
+    "wall art set",
+    "gallery wall set",
+    "printable wall art bundle"
+   ],
+   "styles": [
+    "christmas",
+    "vintage"
+   ],
+   "rooms": [
+    "living-room",
+    "entryway"
+   ]
+  },
+  {
+   "sku": "FUMA-SET-SANTA-3",
+   "slug": "vintage-santa-claus-set",
+   "name": "Vintage Santa Claus",
+   "title": "Vintage Santa Claus — Set of 3 Victorian Christmas Wall Art Prints",
+   "collection": "Christmas",
+   "kind": "bundle",
+   "price": 3,
+   "short": "Three old-world Santa Claus portraits with gifts, sacks and lanterns — a classic Christmas gallery wall.",
+   "description": "Three old-world Santa Claus portraits with gifts, sacks and lanterns — a classic Christmas gallery wall. Includes 3 prints: Vintage Santa with Toy Sack, Vintage Santa with Lantern, Vintage Santa with Teddy Bear. Each print comes in all the sizes listed below.",
+   "image": "/img/bundles/vintage-santa-claus-set.webp",
+   "gallery": [
+    "/img/scenes/mantel-christmas-c.webp",
+    "/img/scenes/christmas-trio-b.webp",
+    "/img/scenes/gallery-christmas.webp",
+    "/img/scenes/carry-vintage-santa-with-sack.webp"
+   ],
+   "includes": [
+    "FUMA-XMAS-03",
+    "FUMA-XMAS-02",
+    "FUMA-XMAS-01"
+   ],
+   "keywords": [
+    "wall art set",
+    "gallery wall set",
+    "printable wall art bundle"
+   ],
+   "styles": [
+    "christmas",
+    "vintage"
+   ],
+   "rooms": [
+    "living-room",
+    "entryway"
+   ]
+  },
+  {
+   "sku": "FUMA-SET-XMAS-5",
+   "slug": "vintage-christmas-ephemera-set",
+   "name": "Vintage Christmas Wreath, Mistletoe, Bow, Sleigh & Deer",
+   "title": "Vintage Christmas Wreath, Mistletoe, Bow, Sleigh & Deer — Set of 5 Holiday Prints",
+   "collection": "Christmas",
+   "kind": "bundle",
+   "price": 3,
+   "short": "Five matching antique-parchment Christmas prints with ornate red corners — wreath, mistletoe, bow, sleigh and deer.",
+   "description": "Five matching antique-parchment Christmas prints with ornate red corners — wreath, mistletoe, bow, sleigh and deer. Includes 5 prints: Vintage Christmas Wreath, Vintage Mistletoe, Vintage Christmas Bow, Vintage Christmas Sleigh, Christmas Deer with Red Bow. Each print comes in all the sizes listed below.",
+   "image": "/img/bundles/vintage-christmas-ephemera-set.webp",
+   "gallery": [
+    "/img/scenes/mantel-christmas-b.webp",
+    "/img/scenes/christmas-trio-c.webp",
+    "/img/scenes/christmas-deer-pair.webp",
+    "/img/scenes/gallery-christmas.webp",
+    "/img/scenes/carry-vintage-christmas-wreath.webp"
+   ],
+   "includes": [
+    "FUMA-XMAS-07",
+    "FUMA-XMAS-08",
+    "FUMA-XMAS-09",
+    "FUMA-XMAS-10",
+    "FUMA-XMAS-11"
+   ],
+   "keywords": [
+    "wall art set",
+    "gallery wall set",
+    "printable wall art bundle"
+   ],
+   "styles": [
+    "christmas",
+    "vintage"
+   ],
+   "rooms": [
+    "living-room",
+    "entryway"
+   ]
+  },
+  {
+   "sku": "FUMA-SET-XMAS-COZY-3",
+   "slug": "cozy-christmas-tree-set",
+   "name": "Candlelit Tree, Christmas Deer & Sleigh",
+   "title": "Candlelit Tree, Christmas Deer & Sleigh — Set of 3 Vintage Christmas Prints",
+   "collection": "Christmas",
+   "kind": "bundle",
+   "price": 3,
+   "short": "A candlelit Victorian tree, a deer with a red bow and a gift-filled sleigh — a cozy matching Christmas trio.",
+   "description": "A candlelit Victorian tree, a deer with a red bow and a gift-filled sleigh — a cozy matching Christmas trio. Includes 3 prints: Candlelit Christmas Tree, Christmas Deer with Red Bow, Vintage Christmas Sleigh. Each print comes in all the sizes listed below.",
+   "image": "/img/bundles/cozy-christmas-tree-set.webp",
+   "gallery": [
+    "/img/scenes/christmas-trio-d.webp",
+    "/img/scenes/christmas-deer-pair.webp",
+    "/img/scenes/carry-candlelit-christmas-tree.webp"
+   ],
+   "includes": [
+    "FUMA-XMAS-06",
+    "FUMA-XMAS-11",
+    "FUMA-XMAS-10"
+   ],
+   "keywords": [
+    "wall art set",
+    "gallery wall set",
+    "printable wall art bundle"
+   ],
+   "styles": [
+    "christmas",
+    "vintage"
+   ],
+   "rooms": [
+    "living-room",
+    "bedroom"
+   ]
+  },
+  {
+   "sku": "FUMA-SET-KITCHEN-4",
+   "slug": "checkerboard-kitchen-set",
+   "name": "Checkerboard Breakfast Kitchen Prints",
+   "title": "Checkerboard Breakfast Kitchen Prints — Set of 4: Croissant, Toast & Jam",
+   "collection": "Kitchen Art",
+   "kind": "bundle",
+   "price": 3,
+   "short": "Croissant, toast triangles, toast on a plate and strawberry jam on a black and cream checkerboard — a trendy kitchen gallery wall.",
+   "description": "Croissant, toast triangles, toast on a plate and strawberry jam on a black and cream checkerboard — a trendy kitchen gallery wall. Includes 4 prints: Glossy Croissant, Toast Triangles, Toast on a Scalloped Plate, Strawberry Jam Jar. Each print comes in all the sizes listed below.",
+   "image": "/img/bundles/checkerboard-kitchen-set.webp",
+   "gallery": [
+    "/img/scenes/kitchen-breakfast-a.webp",
+    "/img/scenes/kitchen-breakfast-b.webp",
+    "/img/scenes/carry-glossy-croissant.webp"
+   ],
+   "includes": [
+    "FUMA-KITCHEN-04",
+    "FUMA-KITCHEN-02",
+    "FUMA-KITCHEN-03",
+    "FUMA-KITCHEN-01"
+   ],
+   "keywords": [
+    "wall art set",
+    "gallery wall set",
+    "printable wall art bundle"
+   ],
+   "styles": [
+    "food",
+    "retro"
+   ],
+   "rooms": [
+    "kitchen",
+    "dining-room"
+   ]
+  },
+  {
+   "sku": "FUMA-SET-POLKA-4",
+   "slug": "red-polka-dot-coquette-set",
+   "name": "Red Polka Dot Coquette Prints",
+   "title": "Red Polka Dot Coquette Prints — Set of 4: Bow, Heart, Teacup & Teddy",
+   "collection": "Red Polka Dot",
+   "kind": "bundle",
+   "price": 3,
+   "short": "Four textured red and cream polka-dot prints — bow, heart, teacup with daisies and a reading teddy bear.",
+   "description": "Four textured red and cream polka-dot prints — bow, heart, teacup with daisies and a reading teddy bear. Includes 4 prints: Red Polka Dot Bow, Polka Dot Heart with Bow, Polka Dot Teacup with Daisies, Storytime Teddy Bear. Each print comes in all the sizes listed below.",
+   "image": "/img/bundles/red-polka-dot-coquette-set.webp",
+   "gallery": [
+    "/img/scenes/nursery-red-polka.webp",
+    "/img/scenes/kidsroom-polka.webp",
+    "/img/scenes/living-polka.webp",
+    "/img/scenes/carry-red-polka-dot-bow.webp"
+   ],
+   "includes": [
+    "FUMA-POLKA-01",
+    "FUMA-POLKA-02",
+    "FUMA-POLKA-03",
+    "FUMA-POLKA-04"
+   ],
+   "keywords": [
+    "wall art set",
+    "gallery wall set",
+    "printable wall art bundle"
+   ],
+   "styles": [
+    "coquette"
+   ],
+   "rooms": [
+    "nursery",
+    "kids-room",
+    "bedroom"
+   ]
+  },
+  {
+   "sku": "FUMA-SET-DOGBOWL-3",
+   "slug": "dog-lover-polka-dot-set",
+   "name": "Dog Bowl & Bone Red Polka Dot Prints",
+   "title": "Dog Bowl & Bone Red Polka Dot Prints — Set of 3 Dog Lover Wall Art",
+   "collection": "Red Polka Dot",
+   "kind": "bundle",
+   "price": 3,
+   "short": "Two red polka-dot dog bowls with bones and a matching red bow — a sweet set for dog lovers, kitchens and pet corners.",
+   "description": "Two red polka-dot dog bowls with bones and a matching red bow — a sweet set for dog lovers, kitchens and pet corners. Includes 3 prints: Red Dog Bowl & Bone, Dog Bowl with Bow, Red Polka Dot Bow. Each print comes in all the sizes listed below.",
+   "image": "/img/bundles/dog-lover-polka-dot-set.webp",
+   "gallery": [
+    "/img/scenes/dog-bowls-pair.webp",
+    "/img/scenes/kitchen-polka.webp",
+    "/img/scenes/carry-red-dog-bowl-bone.webp"
+   ],
+   "includes": [
+    "FUMA-POLKA-05",
+    "FUMA-POLKA-06",
+    "FUMA-POLKA-01"
+   ],
+   "keywords": [
+    "wall art set",
+    "gallery wall set",
+    "printable wall art bundle"
+   ],
+   "styles": [
+    "dog",
+    "coquette"
+   ],
+   "rooms": [
+    "kitchen",
+    "entryway"
+   ]
+  },
+  {
+   "sku": "FUMA-SET-POP-4",
+   "slug": "pink-orange-love-set",
+   "name": "Pink & Orange Love Prints",
+   "title": "Pink & Orange Love Prints — Set of 4: Better Together, LOVE & Hearts",
+   "collection": "Pink & Orange Pop",
+   "kind": "bundle",
+   "price": 3,
+   "short": "Better Together, pop-art LOVE, groovy flowers with hearts and a hot pink heart — a bold matching set.",
+   "description": "Better Together, pop-art LOVE, groovy flowers with hearts and a hot pink heart — a bold matching set. Includes 4 prints: Better Together, Pop Art LOVE, Orange Flowers & Pink Hearts, Hot Pink Heart. Each print comes in all the sizes listed below.",
+   "image": "/img/bundles/pink-orange-love-set.webp",
+   "gallery": [
+    "/img/scenes/bedroom-pink-pop-a.webp",
+    "/img/scenes/living-pop-a.webp",
+    "/img/scenes/bedroom-pop-a.webp",
+    "/img/scenes/carry-better-together.webp"
+   ],
+   "includes": [
+    "FUMA-POP-01",
+    "FUMA-POP-02",
+    "FUMA-POP-03",
+    "FUMA-POP-04"
+   ],
+   "keywords": [
+    "wall art set",
+    "gallery wall set",
+    "printable wall art bundle"
+   ],
+   "styles": [
+    "typography",
+    "retro"
+   ],
+   "rooms": [
+    "bedroom",
+    "living-room"
+   ]
+  },
+  {
+   "sku": "FUMA-SET-RETRO-ARCH-5",
+   "slug": "retro-arch-botanical-set",
+   "name": "Retro Arch & Botanical Prints",
+   "title": "Retro Arch & Botanical Prints — Set of 5 Mid-Century Boho Wall Art",
+   "collection": "Retro Eclectic",
+   "kind": "bundle",
+   "price": 3,
+   "short": "Five matching retro prints with arches, checkerboards, vases and plants in warm sunset colors.",
+   "description": "Five matching retro prints with arches, checkerboards, vases and plants in warm sunset colors. Includes 5 prints: Groovy Botanicals, Organic Curves, Modern Foliage, Citrus Picnic, Bold Plant Shapes. Each print comes in all the sizes listed below.",
+   "image": "/img/bundles/retro-arch-botanical-set.webp",
+   "gallery": [
+    "/img/scenes/living-retro-c.webp",
+    "/img/scenes/living-retro-e.webp",
+    "/img/scenes/living-retro-a.webp",
+    "/img/scenes/carry-groovy-botanicals.webp"
+   ],
+   "includes": [
+    "FUMA-RETRO-02",
+    "FUMA-RETRO-03",
+    "FUMA-RETRO-07",
+    "FUMA-RETRO-08",
+    "FUMA-RETRO-09"
+   ],
+   "keywords": [
+    "wall art set",
+    "gallery wall set",
+    "printable wall art bundle"
+   ],
+   "styles": [
+    "retro",
+    "botanical",
+    "abstract",
+    "boho"
+   ],
+   "rooms": [
+    "living-room",
+    "home-office"
+   ]
+  },
+  {
+   "sku": "FUMA-SET-RETRO-SUN-4",
+   "slug": "retro-sunshine-botanical-set",
+   "name": "Retro Sunshine Botanical Prints",
+   "title": "Retro Sunshine Botanical Prints — Set of 4 Boho Sun & Flower Wall Art",
+   "collection": "Retro Eclectic",
+   "kind": "bundle",
+   "price": 3,
+   "short": "Four sunburst prints with hibiscus, monstera and striped vases — a warm, sunny boho set.",
+   "description": "Four sunburst prints with hibiscus, monstera and striped vases — a warm, sunny boho set. Includes 4 prints: Sunlit Botanicals, Sun Garden, Coral Bloom, Sculptural Vase. Each print comes in all the sizes listed below.",
+   "image": "/img/bundles/retro-sunshine-botanical-set.webp",
+   "gallery": [
+    "/img/scenes/living-retro-d.webp",
+    "/img/scenes/bedroom-retro-a.webp",
+    "/img/scenes/bedroom-retro-b.webp",
+    "/img/scenes/carry-sunlit-botanicals.webp"
+   ],
+   "includes": [
+    "FUMA-RETRO-04",
+    "FUMA-RETRO-12",
+    "FUMA-RETRO-11",
+    "FUMA-RETRO-10"
+   ],
+   "keywords": [
+    "wall art set",
+    "gallery wall set",
+    "printable wall art bundle"
+   ],
+   "styles": [
+    "retro",
+    "botanical",
+    "floral",
+    "boho"
+   ],
+   "rooms": [
+    "living-room",
+    "bedroom",
+    "bathroom"
+   ]
+  },
+  {
+   "sku": "FUMA-SET-RETRO-MUSE-3",
+   "slug": "retro-boho-portrait-set",
+   "name": "Retro Boho Woman Portrait Prints",
+   "title": "Retro Boho Woman Portrait Prints — Set of 3 Hibiscus Wall Art",
+   "collection": "Retro Eclectic",
+   "kind": "bundle",
+   "price": 3,
+   "short": "Two retro woman portraits and a matching hibiscus garden print — a bold boho trio.",
+   "description": "Two retro woman portraits and a matching hibiscus garden print — a bold boho trio. Includes 3 prints: Desert Muse, Retro Portrait, Sunset Garden. Each print comes in all the sizes listed below.",
+   "image": "/img/bundles/retro-boho-portrait-set.webp",
+   "gallery": [
+    "/img/scenes/bedroom-retro-c.webp",
+    "/img/scenes/living-retro-b.webp",
+    "/img/scenes/console-retro.webp",
+    "/img/scenes/carry-desert-muse.webp"
+   ],
+   "includes": [
+    "FUMA-RETRO-05",
+    "FUMA-RETRO-06",
+    "FUMA-RETRO-01"
+   ],
+   "keywords": [
+    "wall art set",
+    "gallery wall set",
+    "printable wall art bundle"
+   ],
+   "styles": [
+    "retro",
+    "portrait",
+    "boho"
+   ],
+   "rooms": [
+    "bedroom",
+    "living-room"
+   ]
+  },
+  {
+   "sku": "FUMA-SET-SAFARI-3",
+   "slug": "retro-safari-animals-set",
+   "name": "Retro Safari Animal Prints",
+   "title": "Retro Safari Animal Prints — Set of 3: Zebra, Giraffe & Floral Cat",
+   "collection": "Retro Kids",
+   "kind": "bundle",
+   "price": 3,
+   "short": "A floral zebra, a giraffe among flowers and a black cat with daisies — a cheerful matching animal trio.",
+   "description": "A floral zebra, a giraffe among flowers and a black cat with daisies — a cheerful matching animal trio. Includes 3 prints: Floral Zebra, Giraffe Among Flowers, Floral Cat. Each print comes in all the sizes listed below.",
+   "image": "/img/bundles/retro-safari-animals-set.webp",
+   "gallery": [
+    "/img/scenes/kidsroom-kids.webp",
+    "/img/scenes/bedroom-kids-b.webp",
+    "/img/scenes/carry-floral-zebra.webp"
+   ],
+   "includes": [
+    "FUMA-KIDS-09",
+    "FUMA-KIDS-10",
+    "FUMA-KIDS-06"
+   ],
+   "keywords": [
+    "wall art set",
+    "gallery wall set",
+    "printable wall art bundle"
+   ],
+   "styles": [
+    "retro",
+    "animal"
+   ],
+   "rooms": [
+    "bedroom",
+    "living-room"
+   ]
+  },
+  {
+   "sku": "FUMA-SET-SUNSHINE-3",
+   "slug": "groovy-sunshine-set",
+   "name": "Groovy Sunshine Prints",
+   "title": "Groovy Sunshine Prints — Set of 3: Smiling Sun, Rainbow & Daisies",
+   "collection": "Retro Kids",
+   "kind": "bundle",
+   "price": 3,
+   "short": "A smiling sun, a rainbow garden and pink daisy confetti — a happy, groovy matching trio.",
+   "description": "A smiling sun, a rainbow garden and pink daisy confetti — a happy, groovy matching trio. Includes 3 prints: Smiling Sun, Rainbow Garden, Pink Daisy Confetti. Each print comes in all the sizes listed below.",
+   "image": "/img/bundles/groovy-sunshine-set.webp",
+   "gallery": [
+    "/img/scenes/bedroom-kids-a.webp",
+    "/img/scenes/nursery-kids.webp",
+    "/img/scenes/carry-smiling-sun.webp"
+   ],
+   "includes": [
+    "FUMA-KIDS-08",
+    "FUMA-KIDS-07",
+    "FUMA-KIDS-01"
+   ],
+   "keywords": [
+    "wall art set",
+    "gallery wall set",
+    "printable wall art bundle"
+   ],
+   "styles": [
+    "retro",
+    "floral"
+   ],
+   "rooms": [
+    "bedroom",
+    "living-room"
+   ]
+  },
+  {
+   "sku": "FUMA-SET-COOL-SHADES-4",
+   "slug": "cool-animals-sunglasses-set",
+   "name": "Cool Animals in Sunglasses",
+   "title": "Cool Animals in Sunglasses — Set of 4 Kids Room Wall Art Prints",
+   "collection": "Cool Animals",
+   "kind": "bundle",
+   "price": 3,
+   "short": "A panda, a giraffe, scooter cats and scooter dachshunds, all in sunglasses — a cool kids’ room set.",
+   "description": "A panda, a giraffe, scooter cats and scooter dachshunds, all in sunglasses — a cool kids’ room set. Includes 4 prints: Cool Panda, Cool Giraffe, Scooter Cats, Scooter Dachshunds. Each print comes in all the sizes listed below.",
+   "image": "/img/bundles/cool-animals-sunglasses-set.webp",
+   "gallery": [
+    "/img/scenes/kidsroom-cool.webp",
+    "/img/scenes/bedroom-cool-a.webp",
+    "/img/scenes/bedroom-cool-b.webp",
+    "/img/scenes/carry-cool-panda.webp"
+   ],
+   "includes": [
+    "FUMA-COOL-01",
+    "FUMA-COOL-02",
+    "FUMA-COOL-06",
+    "FUMA-COOL-07"
+   ],
+   "keywords": [
+    "wall art set",
+    "gallery wall set",
+    "printable wall art bundle"
+   ],
+   "styles": [
+    "kids",
+    "animal"
+   ],
+   "rooms": [
+    "kids-room",
+    "nursery"
+   ]
+  },
+  {
+   "sku": "FUMA-SET-BOYS-3",
+   "slug": "boys-room-set",
+   "name": "Boys Room Prints",
+   "title": "Boys Room Prints — Set of 3: Brothers Quote, Vintage Cars & Scooter Ducks",
+   "collection": "Cool Animals",
+   "kind": "bundle",
+   "price": 3,
+   "short": "“Brothers make the best friends”, vintage convertibles and scooter ducks — a fun matching boys’ room trio.",
+   "description": "“Brothers make the best friends”, vintage convertibles and scooter ducks — a fun matching boys’ room trio. Includes 3 prints: Brothers Make the Best Friends, Vintage Convertibles, Scooter Ducks. Each print comes in all the sizes listed below.",
+   "image": "/img/bundles/boys-room-set.webp",
+   "gallery": [
+    "/img/scenes/nursery-cool.webp",
+    "/img/scenes/gallery-kids.webp",
+    "/img/scenes/carry-brothers-best-friends.webp"
+   ],
+   "includes": [
+    "FUMA-COOL-05",
+    "FUMA-COOL-04",
+    "FUMA-COOL-03"
+   ],
+   "keywords": [
+    "wall art set",
+    "gallery wall set",
+    "printable wall art bundle"
+   ],
+   "styles": [
+    "kids"
+   ],
+   "rooms": [
+    "kids-room"
+   ]
+  },
+  {
+   "sku": "FUMA-SET-DOG-GLASSES-4",
+   "slug": "dogs-in-glasses-set",
+   "name": "Dogs in Sunglasses Portrait Prints",
+   "title": "Dogs in Sunglasses Portrait Prints — Set of 4 Funny Dog Wall Art",
+   "collection": "Dog Portraits",
+   "kind": "bundle",
+   "price": 3,
+   "short": "A frenchie, a teal dachshund, a curly poodle and a dachshund with a bow — all in fun glasses.",
+   "description": "A frenchie, a teal dachshund, a curly poodle and a dachshund with a bow — all in fun glasses. Includes 4 prints: Lavender Frenchie, Teal Dachshund, Curly Poodle, Dachshund with a Bow. Each print comes in all the sizes listed below.",
+   "image": "/img/bundles/dogs-in-glasses-set.webp",
+   "gallery": [
+    "/img/scenes/living-dogs-a.webp",
+    "/img/scenes/gallery-pets.webp",
+    "/img/scenes/carry-lavender-frenchie.webp"
+   ],
+   "includes": [
+    "FUMA-DOG-01",
+    "FUMA-DOG-03",
+    "FUMA-DOG-04",
+    "FUMA-DOG-05"
+   ],
+   "keywords": [
+    "wall art set",
+    "gallery wall set",
+    "printable wall art bundle"
+   ],
+   "styles": [
+    "dog",
+    "animal"
+   ],
+   "rooms": [
+    "living-room",
+    "entryway"
+   ]
+  },
+  {
+   "sku": "FUMA-SET-DOG-PAINT-3",
+   "slug": "painted-dog-portraits-set",
+   "name": "Whimsical Painted Dog Portraits",
+   "title": "Whimsical Painted Dog Portraits — Set of 3: Corgi, Dalmatian & Frenchie",
+   "collection": "Dog Portraits",
+   "kind": "bundle",
+   "price": 3,
+   "short": "A corgi in a beret, a flower dalmatian and a lavender frenchie — three textured painted dog portraits.",
+   "description": "A corgi in a beret, a flower dalmatian and a lavender frenchie — three textured painted dog portraits. Includes 3 prints: Corgi in a Beret, Flower Dalmatian, Lavender Frenchie. Each print comes in all the sizes listed below.",
+   "image": "/img/bundles/painted-dog-portraits-set.webp",
+   "gallery": [
+    "/img/scenes/living-dogs-b.webp",
+    "/img/scenes/gallery-pets.webp",
+    "/img/scenes/carry-corgi-in-beret.webp"
+   ],
+   "includes": [
+    "FUMA-DOG-02",
+    "FUMA-DOG-06",
+    "FUMA-DOG-01"
+   ],
+   "keywords": [
+    "wall art set",
+    "gallery wall set",
+    "printable wall art bundle"
+   ],
+   "styles": [
+    "dog",
+    "animal"
+   ],
+   "rooms": [
+    "living-room",
+    "entryway"
+   ]
+  },
+  {
+   "sku": "FUMA-SET-CAT-4",
+   "slug": "cat-portraits-set",
+   "name": "Cozy Cat Portrait Prints",
+   "title": "Cozy Cat Portrait Prints — Set of 4 Cute Cat Wall Art",
+   "collection": "Cat Portraits",
+   "kind": "bundle",
+   "price": 3,
+   "short": "Four cozy painted cat portraits in scarves, berets, bows and daisy glasses — a sweet gallery wall for cat lovers.",
+   "description": "Four cozy painted cat portraits in scarves, berets, bows and daisy glasses — a sweet gallery wall for cat lovers. Includes 4 prints: Cat in a Mustard Scarf, Cat in a Pink Beret, Cat with a Polka Bow, Cat in Daisy Glasses. Each print comes in all the sizes listed below.",
+   "image": "/img/bundles/cat-portraits-set.webp",
+   "gallery": [
+    "/img/scenes/bedroom-cats-a.webp",
+    "/img/scenes/bedroom-cats-b.webp",
+    "/img/scenes/gallery-pets.webp",
+    "/img/scenes/carry-cat-in-mustard-scarf.webp"
+   ],
+   "includes": [
+    "FUMA-CAT-01",
+    "FUMA-CAT-02",
+    "FUMA-CAT-03",
+    "FUMA-CAT-04"
+   ],
+   "keywords": [
+    "wall art set",
+    "gallery wall set",
+    "printable wall art bundle"
+   ],
+   "styles": [
+    "cat",
+    "animal"
+   ],
+   "rooms": [
+    "bedroom",
+    "nursery"
+   ]
+  }
+ ]
+}
