@@ -2,6 +2,8 @@ import React, { useEffect, useRef, useState } from 'react';
 import { X, Trash2, Lock } from 'lucide-react';
 import { cart, money, useCart } from '../lib/cart';
 import { linkProps, navigate } from '../lib/router';
+import { track } from '../lib/analytics';
+import { Product, bySku } from '../data/catalog';
 
 const CLIENT_ID = import.meta.env.VITE_PAYPAL_CLIENT_ID as string | undefined;
 
@@ -44,6 +46,7 @@ function PayPalButtons({ skus }: { skus: string[] }) {
           style: { layout: 'vertical', shape: 'pill', label: 'pay' },
           createOrder: async () => {
             setError(null);
+            track.beginCheckout(skus.map(bySku).filter((p): p is Product => !!p));
             const r = await fetch('/api/create-order', {
               method: 'POST',
               headers: { 'content-type': 'application/json' },
@@ -64,6 +67,7 @@ function PayPalButtons({ skus }: { skus: string[] }) {
               setError(`${d.error || 'Payment could not be confirmed'} (order ${data.orderID})`);
               return;
             }
+            track.purchase(data.orderID, skus.map(bySku).filter((p): p is Product => !!p));
             cart.clear();
             navigate(`/download?t=${encodeURIComponent(d.token)}`);
           },

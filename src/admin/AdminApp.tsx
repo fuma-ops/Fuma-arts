@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { BarChart3, FolderTree, Frame, Home as HomeIcon, ImagePlus, Layers, LogOut, Package, Rocket, Tags } from 'lucide-react';
+import { BarChart3, FolderTree, Frame, Home as HomeIcon, ImagePlus, Layers, LogOut, Package, Rocket, Settings as SettingsIcon, Tags } from 'lucide-react';
 import type { Store } from '../data/catalog';
 import { api, publishAll } from './api';
 import { Dashboard } from './Dashboard';
@@ -9,6 +9,7 @@ import { Collections } from './Collections';
 import { ImportPage } from './Import';
 import { Studio } from './Studio';
 import { HomeEditor } from './HomeEditor';
+import { Settings } from './Settings';
 
 const TABS = [
   { id: 'dash', label: 'Ventes', icon: BarChart3 },
@@ -19,6 +20,7 @@ const TABS = [
   { id: 'import', label: 'Importer', icon: ImagePlus },
   { id: 'studio', label: 'Studio mockups', icon: Frame },
   { id: 'home', label: 'Accueil', icon: HomeIcon },
+  { id: 'settings', label: 'Réglages', icon: SettingsIcon },
 ] as const;
 type Tab = (typeof TABS)[number]['id'];
 
@@ -126,6 +128,8 @@ export function AdminApp() {
             <Collections store={store} update={update} />
           ) : tab === 'studio' ? (
             <Studio store={store} update={update} />
+          ) : tab === 'settings' ? (
+            <Settings store={store} update={update} />
           ) : tab === 'home' ? (
             <HomeEditor store={store} update={update} />
           ) : (

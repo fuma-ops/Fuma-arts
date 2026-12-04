@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { Download, Printer, Ruler, ShieldCheck, Check } from 'lucide-react';
 import { ALL_PRODUCTS, BUNDLES, COLLECTIONS, FILE_FORMATS, PRINTS, Product, SITE_URL, STORE, bySku, bySlug, extraImage, setsWith } from '../data/catalog';
 import { ProductCard } from '../components/ProductCard';
@@ -8,6 +8,7 @@ import { CATEGORIES, categoriesOf, categoryPath, primaryCategory, productHeadlin
 import { linkProps } from '../lib/router';
 import { cart, money, useCart } from '../lib/cart';
 import { pinImages, pinUrl } from '../lib/pinterest';
+import { track } from '../lib/analytics';
 import { useSeo } from '../lib/seo';
 
 const PERKS = [
@@ -214,6 +215,9 @@ export function ProductPage({ slug, onAdded }: { slug: string; onAdded: () => vo
   const p = bySlug(slug);
   const { skus } = useCart();
   useSeo(p ? productHeadline(p) : 'Not found', p ? `${p.short} Instant digital download, 5 print ratios. $${p.price.toFixed(2)}.` : '', `/p/${slug}`);
+  useEffect(() => {
+    if (p) track.viewItem(p);
+  }, [p?.sku]); // eslint-disable-line react-hooks/exhaustive-deps
   if (!p) return <NotFound />;
   const inCart = skus.includes(p.sku);
   const included = p.includes?.map(bySku).filter(Boolean) as Product[] | undefined;
@@ -273,6 +277,7 @@ export function ProductPage({ slug, onAdded }: { slug: string; onAdded: () => vo
             href={pinUrl(p, (pinImages(p)[1] || pinImages(p)[0]).src, { styles: categoriesOf(p).filter(c => c.type === 'style').map(c => c.name), rooms: categoriesOf(p).filter(c => c.type === 'room').map(c => c.name) })}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={() => track.share(p)}
             className="mt-3 ml-0 md:ml-3 inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#E60023] text-white text-sm font-semibold hover:bg-[#c8001e]"
           >
             Save on Pinterest

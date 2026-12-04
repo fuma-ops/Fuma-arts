@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Header, Footer } from './components/Layout';
 import { CartDrawer } from './components/CartDrawer';
 import { useLocation } from './lib/router';
@@ -7,11 +7,23 @@ import { DownloadPage } from './pages/Download';
 import { Faq, Terms, Refunds, Privacy } from './pages/Info';
 import { CategoryPage } from './pages/Category';
 import { findCategory } from './data/taxonomy';
+import { initAnalytics, pageView } from './lib/analytics';
+import { ConsentBanner } from './components/ConsentBanner';
 
 export default function App() {
   const { path, search } = useLocation();
   const [cartOpen, setCartOpen] = useState(false);
   const onAdded = () => setCartOpen(true);
+  useEffect(() => initAnalytics(), []);
+  const first = React.useRef(true);
+  useEffect(() => {
+    if (first.current) {
+      first.current = false;
+      return;
+    }
+    const t = setTimeout(pageView, 50); // after the page title is updated
+    return () => clearTimeout(t);
+  }, [path, search]);
 
   let page: React.ReactNode;
   const product = path.match(/^\/p\/([a-z0-9-]+)\/?$/);
@@ -35,6 +47,7 @@ export default function App() {
       <main id="main" className="flex-grow">{page}</main>
       <Footer />
       <CartDrawer open={cartOpen} onClose={() => setCartOpen(false)} />
+      <ConsentBanner />
     </div>
   );
 }

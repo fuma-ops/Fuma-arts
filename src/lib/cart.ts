@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react';
 import { bySku, Product } from '../data/catalog';
+import { track } from './analytics';
 
 const KEY = 'fuma-cart-v1';
 const EMPTY: string[] = [];
@@ -29,6 +30,8 @@ export const cart = {
     if (!skus.includes(sku)) {
       skus = [...skus, sku];
       save();
+      const p = bySku(sku);
+      if (p) track.addToCart(p);
     }
   },
   remove(sku: string) {

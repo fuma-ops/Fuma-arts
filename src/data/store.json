@@ -1,6 +1,6 @@
 {
- "version": 10,
- "updatedAt": "2026-12-04T11:29:19.175Z",
+ "version": 12,
+ "updatedAt": "2026-12-04T11:46:53.829Z",
  "collections": [
   "Christmas",
   "Retro Eclectic",
@@ -593,11 +593,9 @@
    "description": "A jolly old-world Santa Claus carrying a stack of wrapped presents, a teddy bear and a toy sack with a glowing lantern. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
    "image": "/img/products/vintage-santa-teddy-bear.webp",
    "gallery": [
-    "/img/scenes/gallery-christmas.webp",
-    "/img/scenes/mantel-christmas-a.webp",
+    "/media/scenes/carry-mx8x2e86.webp",
     "/img/scenes/christmas-trio-a.webp",
-    "/img/scenes/framed-vintage-santa-teddy-bear.webp",
-    "/img/scenes/carry-vintage-santa-teddy-bear.webp"
+    "/img/scenes/framed-vintage-santa-teddy-bear.webp"
    ],
    "keywords": [
     "vintage santa print",
@@ -625,11 +623,14 @@
    "description": "A smiling Santa in a gold-embroidered red coat, holding presents with a teddy bear, a burlap sack and a warm lantern. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
    "image": "/img/products/vintage-santa-lantern-gifts.webp",
    "gallery": [
+    "/media/scenes/carry-mx8x2uqv.webp",
+    "/media/scenes/carry-mx8x2skc.webp",
+    "/media/scenes/carry-mx8x2ruo.webp",
+    "/media/scenes/rustic-pair-mx8x1iov.webp",
     "/media/scenes/gallery-9-mx8vcgh5.webp",
     "/img/scenes/mantel-christmas-c.webp",
     "/img/scenes/christmas-trio-b.webp",
-    "/img/scenes/framed-vintage-santa-lantern-gifts.webp",
-    "/img/scenes/carry-vintage-santa-lantern-gifts.webp"
+    "/img/scenes/framed-vintage-santa-lantern-gifts.webp"
    ],
    "keywords": [
     "vintage santa print",
@@ -688,6 +689,8 @@
    "description": "A smiling Mrs. Claus in a red velvet cape and lace apron, holding a tray of gingerbread and sugar cookies. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
    "image": "/img/products/mrs-claus-cookies.webp",
    "gallery": [
+    "/media/scenes/carry-mx8x3mr7.webp",
+    "/media/scenes/rustic-pair-mx8x1iov.webp",
     "/media/scenes/gallery-9-mx8vcgh5.webp",
     "/img/scenes/mantel-christmas-a.webp",
     "/img/scenes/christmas-trio-a.webp",
@@ -950,6 +953,7 @@
    "description": "Colorful snowy townhouses around a giant Christmas tree, with skaters, carolers and Santa’s sleigh in the sky. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
    "image": "/img/products/christmas-village-square.webp",
    "gallery": [
+    "/media/scenes/mantel-christmas-mx8wng69.webp",
     "/img/scenes/mantel-christmas-d.webp",
     "/img/scenes/christmas-village-pair.webp",
     "/img/scenes/framed-christmas-village-square.webp",
@@ -979,6 +983,8 @@
    "description": "A red steam train with a wreath, a snowman, a deer and a glowing toy shop in a snowy mountain village. A warm, nostalgic Christmas print with rich red, gold and evergreen tones — easy holiday decor for the living room, entryway, kitchen or mantel, and a lovely last-minute Christmas gift. Instant digital download — print at home, at a local print shop or with an online printing service.",
    "image": "/img/products/christmas-train-snowman.webp",
    "gallery": [
+    "/media/scenes/carry-mx8x4udh.webp",
+    "/media/scenes/mantel-christmas-mx8wng69.webp",
     "/img/scenes/mantel-christmas-d.webp",
     "/img/scenes/christmas-village-pair.webp",
     "/img/scenes/framed-christmas-train-snowman.webp",
@@ -6488,5 +6494,8 @@
  ],
  "home": {
   "hero": "/media/scenes/rustic-pair-mx8ttytj.webp"
+ },
+ "settings": {
+  "gaId": "GTM-P9WSXVMQ"
  }
 }

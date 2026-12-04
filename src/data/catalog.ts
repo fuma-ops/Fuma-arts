@@ -64,6 +64,7 @@ export interface Store {
   rooms: Category[];
   products: Product[];
   home?: HomeSettings;
+  settings?: { gaId?: string };
   mockups?: MockupTemplate[];
 }
 

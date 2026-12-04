@@ -146,6 +146,11 @@ export function Privacy() {
           the site securely.
         </li>
       </ul>
+      <p>
+        <strong>Analytics (only if you click “Accept”):</strong> Google Analytics measures visits, pages viewed and purchases so we can improve the shop.
+        It sets cookies and is processed by Google. If you decline, no analytics script is loaded. To change your choice, clear this site’s data in your
+        browser.
+      </p>
       <p>We do not use advertising cookies, and we do not sell your data.</p>
       <h2>Why</h2>
       <p>To deliver your purchase, answer support requests, prevent fraud and meet accounting obligations.</p>
