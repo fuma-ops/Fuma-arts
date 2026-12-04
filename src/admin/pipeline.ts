@@ -548,3 +548,176 @@ export function feedJpg(c: HTMLCanvasElement) {
   const k = Math.min(1, 1200 / c.width, 1800 / c.height);
   return toBlob(k < 1 ? resize(c, Math.round(c.width * k), Math.round(c.height * k)) : c, 'image/jpeg', 0.85);
 }
+
+// ---------------- mockup library: any green-screen mockup with N openings ----------------
+const isGreen = (r: number, g: number, b: number) => g > 150 && r < 150 && b < 150 && g - Math.max(r, b) > 60;
+
+/** Find the pure-green openings of a mockup (reading order: rows top→bottom, then left→right). */
+export function detectOpenings(img: Img, coloredFrames = false) {
+  const W = img.width;
+  const H = img.height;
+  const c = canvas(W, H);
+  const x = ctx2d(c);
+  x.drawImage(img, 0, 0);
+  const d = x.getImageData(0, 0, W, H).data;
+  const mask = new Uint8Array(W * H);
+  for (let i = 0; i < W * H; i++) mask[i] = isGreen(d[i * 4], d[i * 4 + 1], d[i * 4 + 2]) ? 1 : 0;
+  const label = new Int32Array(W * H);
+  const regions: { n: number; tl: number[]; tr: number[]; br: number[]; bl: number[]; minY: number; minX: number }[] = [];
+  const stack: number[] = [];
+  for (let s = 0; s < W * H; s++) {
+    if (!mask[s] || label[s]) continue;
+    const id = regions.length + 1;
+    const r = { n: 0, tl: [0, 0], tr: [0, 0], br: [0, 0], bl: [0, 0], minY: H, minX: W };
+    let smin = Infinity;
+    let smax = -Infinity;
+    let dmin = Infinity;
+    let dmax = -Infinity;
+    label[s] = id;
+    stack.push(s);
+    while (stack.length) {
+      const i = stack.pop()!;
+      const px = i % W;
+      const py = (i / W) | 0;
+      r.n++;
+      if (py < r.minY) r.minY = py;
+      if (px < r.minX) r.minX = px;
+      const sum = px + py;
+      const dif = px - py;
+      if (sum < smin) (smin = sum), (r.tl = [px, py]);
+      if (sum > smax) (smax = sum), (r.br = [px + 1, py + 1]);
+      if (dif > dmax) (dmax = dif), (r.tr = [px + 1, py]);
+      if (dif < dmin) (dmin = dif), (r.bl = [px, py + 1]);
+      const nb = [i - 1, i + 1, i - W, i + W];
+      for (const j of nb) {
+        if (j < 0 || j >= W * H || label[j] || !mask[j]) continue;
+        if ((j === i - 1 && px === 0) || (j === i + 1 && px === W - 1)) continue;
+        label[j] = id;
+        stack.push(j);
+      }
+    }
+    regions.push(r);
+  }
+  const big = regions.filter(r => r.n > 0.004 * W * H);
+  big.sort((a, b) => Math.round(a.minY / (0.08 * H)) - Math.round(b.minY / (0.08 * H)) || a.minX - b.minX);
+  return big.map(r => {
+    const quad = [r.tl, r.tr, r.br, r.bl];
+    // light: median of the mat/frame just around the opening (keeps colours true; neutral for coloured frames)
+    const xs = quad.map(p => p[0]);
+    const ys = quad.map(p => p[1]);
+    const x0 = Math.max(0, Math.min(...xs) - 10);
+    const x1 = Math.min(W - 1, Math.max(...xs) + 10);
+    const y0 = Math.max(0, Math.min(...ys) - 10);
+    const y1 = Math.min(H - 1, Math.max(...ys) + 10);
+    const vals: number[][] = [[], [], []];
+    const sample = (px: number, py: number) => {
+      const i = (py * W + px) * 4;
+      if (isGreen(d[i], d[i + 1], d[i + 2])) return;
+      for (let k = 0; k < 3; k++) vals[k].push(d[i + k]);
+    };
+    for (let px = x0; px <= x1; px += 2) {
+      sample(px, y0);
+      sample(px, y1);
+    }
+    for (let py = y0; py <= y1; py += 2) {
+      sample(x0, py);
+      sample(x1, py);
+    }
+    const med = vals.map(v => (v.length ? v.sort((a, b) => a - b)[v.length >> 1] : 245));
+    let gain = med.map(v => Math.max(0.75, Math.min(1.08, v / 245)));
+    const gm = gain.reduce((a, b) => a + b, 0) / 3;
+    gain = coloredFrames ? [0, 0, 0].map(() => Math.max(0.92, Math.min(1, gm + 0.08))) : gain.map(g => gm + Math.max(-0.03, Math.min(0.03, g - gm)));
+    return { quad, gain: gain.map(g => Math.round(g * 1000) / 1000) };
+  });
+}
+
+/** Put one artwork per opening (null = leave empty). Rotates the art when the opening's orientation differs. */
+export async function compose(tpl: { url: string; w: number; h: number; openings: { quad: number[][]; gain: number[] }[] }, arts: (Img | null)[]) {
+  const base = await loadImage(tpl.url);
+  const out = canvas(tpl.w, tpl.h);
+  const x = ctx2d(out);
+  x.drawImage(base, 0, 0, tpl.w, tpl.h);
+  for (let k = 0; k < tpl.openings.length; k++) {
+    const art = arts[k];
+    if (!art) continue;
+    const { quad: q, gain } = tpl.openings[k];
+    const dist = (a: number[], b2: number[]) => Math.hypot(a[0] - b2[0], a[1] - b2[1]);
+    const qw = (dist(q[0], q[1]) + dist(q[3], q[2])) / 2;
+    const qh = (dist(q[0], q[3]) + dist(q[1], q[2])) / 2;
+    let a: Img = art;
+    if (qw > qh * 1.1 !== art.width > art.height * 1.1) {
+      // portrait art in a landscape opening (or the reverse): turn it, like the approved "carry" mockups
+      const r = canvas(art.height, art.width);
+      const rx = ctx2d(r);
+      rx.translate(0, r.height);
+      rx.rotate(-Math.PI / 2);
+      rx.drawImage(art, 0, 0);
+      a = r;
+    }
+    const tr = qw / qh;
+    let cx = 0;
+    let cy = 0;
+    let cw = a.width;
+    let ch = a.height;
+    if (cw / ch > tr) {
+      cw = Math.round(ch * tr);
+      cx = Math.round((a.width - cw) / 2);
+    } else {
+      ch = Math.round(cw / tr);
+      cy = Math.round((a.height - ch) / 2);
+    }
+    const AW = Math.max(8, Math.round(qw * 1.2));
+    const AH = Math.max(8, Math.round(qh * 1.2));
+    const ac = canvas(AW, AH);
+    const acx = ctx2d(ac);
+    const sc = AW / cw;
+    acx.drawImage(resize(a, Math.max(1, Math.round(a.width * sc)), Math.max(1, Math.round(a.height * sc))), -cx * sc, -cy * sc);
+    const ad = acx.getImageData(0, 0, AW, AH).data;
+    const grow = 1 + 4 / Math.min(qw, qh);
+    const cxq = q.reduce((s, p) => s + p[0], 0) / 4;
+    const cyq = q.reduce((s, p) => s + p[1], 0) / 4;
+    const qg = q.map(p => [cxq + (p[0] - cxq) * grow, cyq + (p[1] - cyq) * grow]);
+    const Hm = homography(qg, [
+      [0, 0],
+      [AW, 0],
+      [AW, AH],
+      [0, AH],
+    ]);
+    const minX = Math.max(0, Math.floor(Math.min(...qg.map(p => p[0]))) - 3);
+    const maxX = Math.min(tpl.w, Math.ceil(Math.max(...qg.map(p => p[0]))) + 3);
+    const minY = Math.max(0, Math.floor(Math.min(...qg.map(p => p[1]))) - 3);
+    const maxY = Math.min(tpl.h, Math.ceil(Math.max(...qg.map(p => p[1]))) + 3);
+    const img = x.getImageData(minX, minY, maxX - minX, maxY - minY);
+    const d = img.data;
+    const bw = maxX - minX;
+    const edgeSoft = Math.max(2, qw / 120);
+    for (let yy = 0; yy < maxY - minY; yy++) {
+      for (let xx = 0; xx < bw; xx++) {
+        const i = (yy * bw + xx) * 4;
+        const r = d[i];
+        const g = d[i + 1];
+        const b2 = d[i + 2];
+        if (!isGreen(r, g, b2)) {
+          if (g > Math.max(r, b2) + 25 && g > 120) d[i + 1] = Math.max(r, b2);
+          continue;
+        }
+        const X = xx + minX;
+        const Y = yy + minY;
+        const z = Hm[6] * X + Hm[7] * Y + 1;
+        const u = (Hm[0] * X + Hm[1] * Y + Hm[2]) / z;
+        const v = (Hm[3] * X + Hm[4] * Y + Hm[5]) / z;
+        if (u < -2 || v < -2 || u > AW + 2 || v > AH + 2) continue; // green of another opening
+        const ui = Math.max(0, Math.min(AW - 1, u | 0));
+        const vi = Math.max(0, Math.min(AH - 1, v | 0));
+        const si = (vi * AW + ui) * 4;
+        const e = Math.min(u, AW - u, v, AH - v) / (edgeSoft * (AW / qw));
+        const shade = 0.8 + 0.2 * Math.max(0, Math.min(1, (e - 0.3) * 1.4));
+        d[i] = Math.min(255, ad[si] * gain[0] * shade);
+        d[i + 1] = Math.min(255, ad[si + 1] * gain[1] * shade);
+        d[i + 2] = Math.min(255, ad[si + 2] * gain[2] * shade);
+      }
+    }
+    x.putImageData(img, minX, minY);
+  }
+  return out;
+}

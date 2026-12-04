@@ -50,7 +50,7 @@ export function publishSite(store: Store, shell: string, render: (path: string) 
     urls.push(path);
   };
 
-  const home = CATEGORIES.find(c => c.image)?.image;
+  const home = STORE.home?.hero || CATEGORIES.find(c => c.image)?.image;
   page('/', 'Wall Arts by Fuma — Colorful Printable Wall Art', 'Christmas, retro, kitchen, pet portrait and kids printable wall art. Shop by style or by room. Instant digital download in 5 print ratios. Prints from $1, sets $3.', { image: home });
   page('/shop', 'Shop Printable Wall Art', 'Browse Christmas, retro, kitchen, pet portrait and kids printable wall art. Instant digital download, 5 print ratios included.');
   for (const c of CATEGORIES) page(categoryPath(c), c.title, c.description, { image: c.image || undefined });

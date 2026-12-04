@@ -1,6 +1,6 @@
 import React from 'react';
 import { Download, Printer, Ruler, ShieldCheck, Check } from 'lucide-react';
-import { ALL_PRODUCTS, BUNDLES, COLLECTIONS, FILE_FORMATS, PRINTS, Product, SITE_URL, bySku, bySlug, extraImage, setsWith } from '../data/catalog';
+import { ALL_PRODUCTS, BUNDLES, COLLECTIONS, FILE_FORMATS, PRINTS, Product, SITE_URL, STORE, bySku, bySlug, extraImage, setsWith } from '../data/catalog';
 import { ProductCard } from '../components/ProductCard';
 import { Gallery, Slide } from '../components/Gallery';
 import { Breadcrumbs, JsonLd } from '../components/Seo';
@@ -43,8 +43,8 @@ export function Home({ onAdded }: { onAdded: () => void }) {
           </div>
         </div>
         <img
-          src="/img/scenes/mantel-christmas-a.webp"
-          alt="Vintage Santa, Christmas tree and Mrs. Claus prints framed above a Christmas fireplace"
+          src={STORE.home?.hero || '/img/scenes/mantel-christmas-a.webp'}
+          alt={STORE.home?.heroAlt || 'Printable wall art prints framed in a decorated room'}
           className="rounded-3xl shadow-lg w-full aspect-[3/2] object-cover"
           width={1400}
           height={933}
@@ -61,6 +61,19 @@ export function Home({ onAdded }: { onAdded: () => void }) {
           </div>
         ))}
       </section>
+
+      {(STORE.home?.featured || []).length > 0 && (
+        <section className="max-w-6xl mx-auto px-4 mt-14">
+          <h2 className="font-serif-display text-2xl md:text-3xl font-bold mb-5">{STORE.home?.featuredTitle || 'Our favorites'}</h2>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+            {STORE.home!.featured!.map(bySku)
+              .filter((p): p is Product => !!p)
+              .map(p => (
+                <ProductCard key={p.sku} p={p} onAdded={onAdded} />
+              ))}
+          </div>
+        </section>
+      )}
 
       <section className="max-w-6xl mx-auto px-4 mt-14">
         <h2 className="font-serif-display text-2xl md:text-3xl font-bold mb-5">Shop by room</h2>

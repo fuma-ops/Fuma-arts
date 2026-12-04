@@ -39,6 +39,23 @@ export interface Category {
   faq: { q: string; a: string }[];
 }
 
+/** A green-screen room mockup from the library: each opening is a quad (tl, tr, br, bl) in image pixels. */
+export interface MockupTemplate {
+  id: string;
+  name: string;
+  url: string; // /img/... or /media/mockups/...
+  w: number;
+  h: number;
+  openings: { quad: number[][]; gain: number[] }[];
+}
+
+export interface HomeSettings {
+  hero?: string; // big photo at the top of the home page
+  heroAlt?: string;
+  featured?: string[]; // SKUs shown first ("Our picks")
+  featuredTitle?: string;
+}
+
 export interface Store {
   version: number;
   updatedAt: string;
@@ -46,6 +63,8 @@ export interface Store {
   styles: Category[];
   rooms: Category[];
   products: Product[];
+  home?: HomeSettings;
+  mockups?: MockupTemplate[];
 }
 
 export const CURRENCY = 'USD';
