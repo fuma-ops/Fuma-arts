@@ -159,6 +159,7 @@ function drawOverlay(img: HTMLImageElement, openings: MockupTemplate['openings']
 
 function Compose({ tpl, store, update, onBack }: { tpl: MockupTemplate; store: Store; update: Update; onBack: () => void }) {
   const [slots, setSlots] = useState<(string | null)[]>(() => tpl.openings.map(() => null));
+  const [fits, setFits] = useState<('fit' | 'fill')[]>(() => tpl.openings.map(() => 'fit'));
   const [active, setActive] = useState(0);
   const [q, setQ] = useState('');
   const [col, setCol] = useState('');
@@ -187,7 +188,7 @@ function Compose({ tpl, store, update, onBack }: { tpl: MockupTemplate; store: S
       setRendering(true);
       try {
         const arts = await Promise.all(slots.map(s => (bySku(s) ? loadImage(artUrl(bySku(s)!)) : Promise.resolve(null))));
-        const c = await compose(tpl, arts);
+        const c = await compose(tpl, arts, fits);
         if (stop) return;
         const k = Math.min(1, 1100 / c.width);
         setPreview(resize(c, Math.round(c.width * k), Math.round(c.height * k)).toDataURL('image/jpeg', 0.88));
@@ -200,13 +201,13 @@ function Compose({ tpl, store, update, onBack }: { tpl: MockupTemplate; store: S
     return () => {
       stop = true;
     };
-  }, [slots.join('|')]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [slots.join('|'), fits.join('|')]); // eslint-disable-line react-hooks/exhaustive-deps
 
   async function saveScene() {
     setMsg('Création de la scène en pleine qualité…');
     try {
       const arts = await Promise.all(slots.map(s => (bySku(s) ? loadImage(artUrl(bySku(s)!)) : Promise.resolve(null))));
-      const c = await compose(tpl, arts);
+      const c = await compose(tpl, arts, fits);
       const name = `${tpl.id}-${Date.now().toString(36)}`;
       await api.putMedia(`media/scenes/${name}.jpg`, await feedJpg(c));
       const { url } = await api.putMedia(`media/scenes/${name}.webp`, await toBlob(c, 'image/webp', 0.86));
@@ -267,6 +268,17 @@ function Compose({ tpl, store, update, onBack }: { tpl: MockupTemplate; store: S
         <Card className="space-y-2">
           <p className="font-semibold">
             Cadre {active + 1} : choisis l’œuvre {slots[active] && <button onClick={() => setSlots(s => s.map((x, k) => (k === active ? null : x)))} className="text-xs text-red-600 ml-2">vider</button>}
+          </p>
+          <p className="flex gap-1 text-xs">
+            {(['fit', 'fill'] as const).map(f => (
+              <button
+                key={f}
+                onClick={() => setFits(a => a.map((x, k) => (k === active ? f : x)))}
+                className={`px-2.5 py-1 rounded-full border ${fits[active] === f ? 'bg-[#ED1C80] border-[#ED1C80] text-white' : 'bg-white border-stone-300'}`}
+              >
+                {f === 'fit' ? 'Œuvre entière (ajuster)' : 'Remplir le cadre (recadrer)'}
+              </button>
+            ))}
           </p>
           <div className="flex gap-2">
             <input className={inputCls} placeholder="Rechercher…" value={q} onChange={e => setQ(e.target.value)} />

@@ -53,8 +53,8 @@ export function resize(src: Img, w: number, h: number) {
 const ratioOf = (o: Orientation) => (o === 'portrait' ? 2 / 3 : 3 / 2);
 
 /** Bring any artwork to exact 2:3 (or 3:2): crop the center, pad with its own edge color, or stretch. */
-export function normalize(img: Img, mode: FitMode, o: Orientation) {
-  const r = ratioOf(o);
+export function normalize(img: Img, mode: FitMode, o: Orientation | number) {
+  const r = typeof o === 'number' ? o : ratioOf(o);
   const W = img.width;
   const H = img.height;
   if (mode === 'stretch' || Math.abs(W / H - r) < 0.003) {
@@ -632,7 +632,12 @@ export function detectOpenings(img: Img, coloredFrames = false) {
 }
 
 /** Put one artwork per opening (null = leave empty). Rotates the art when the opening's orientation differs. */
-export async function compose(tpl: { url: string; w: number; h: number; openings: { quad: number[][]; gain: number[] }[] }, arts: (Img | null)[]) {
+/** fits[k]: 'fit' = whole artwork visible (padded with its own background), 'fill' = cover the opening (crops edges). */
+export async function compose(
+  tpl: { url: string; w: number; h: number; openings: { quad: number[][]; gain: number[] }[] },
+  arts: (Img | null)[],
+  fits: ('fit' | 'fill')[] = [],
+) {
   const base = await loadImage(tpl.url);
   const out = canvas(tpl.w, tpl.h);
   const x = ctx2d(out);
@@ -655,6 +660,7 @@ export async function compose(tpl: { url: string; w: number; h: number; openings
       a = r;
     }
     const tr = qw / qh;
+    if ((fits[k] || 'fit') === 'fit' && Math.abs(a.width / a.height - tr) / tr > 0.01) a = normalize(a, 'pad', tr);
     let cx = 0;
     let cy = 0;
     let cw = a.width;

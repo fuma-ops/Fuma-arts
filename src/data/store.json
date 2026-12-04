@@ -1,6 +1,6 @@
 {
- "version": 3,
- "updatedAt": "2026-12-04T10:14:28.639Z",
+ "version": 4,
+ "updatedAt": "2026-12-04T10:30:25.852Z",
  "collections": [
   "Christmas",
   "Retro Eclectic",
@@ -97,7 +97,7 @@
     "Bows, hearts, polka dots, teacups and pink flowers — sweet coquette decor with a textured, hand-piped look.",
     "Lovely in a girl’s room, a nursery, a vanity corner or a kitchen with a vintage touch."
    ],
-   "image": "/img/scenes/living-polka.webp",
+   "image": "/img/scenes/nursery-red-polka.webp",
    "faq": [
     {
      "q": "How do printable wall art downloads work?",
@@ -858,8 +858,7 @@
    ],
    "styles": [
     "christmas",
-    "vintage",
-    "coquette"
+    "vintage"
    ],
    "rooms": [
     "entryway",
@@ -2348,8 +2347,8 @@
     "kitchen wall art"
    ],
    "styles": [
-    "coquette",
-    "floral"
+    "floral",
+    "coquette"
    ],
    "rooms": [
     "kitchen",
@@ -2571,8 +2570,7 @@
     "valentine decor"
    ],
    "styles": [
-    "abstract",
-    "coquette"
+    "abstract"
    ],
    "rooms": [
     "bedroom",
@@ -2604,8 +2602,7 @@
     "girls room decor"
    ],
    "styles": [
-    "kids",
-    "coquette"
+    "kids"
    ],
    "rooms": [
     "nursery",
