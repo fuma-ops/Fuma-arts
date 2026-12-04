@@ -563,12 +563,12 @@ export function detectOpenings(img: Img, coloredFrames = false) {
   const mask = new Uint8Array(W * H);
   for (let i = 0; i < W * H; i++) mask[i] = isGreen(d[i * 4], d[i * 4 + 1], d[i * 4 + 2]) ? 1 : 0;
   const label = new Int32Array(W * H);
-  const regions: { n: number; tl: number[]; tr: number[]; br: number[]; bl: number[]; minY: number; minX: number }[] = [];
+  const regions: { n: number; tl: number[]; tr: number[]; br: number[]; bl: number[]; minY: number; minX: number; maxX: number; maxY: number }[] = [];
   const stack: number[] = [];
   for (let s = 0; s < W * H; s++) {
     if (!mask[s] || label[s]) continue;
     const id = regions.length + 1;
-    const r = { n: 0, tl: [0, 0], tr: [0, 0], br: [0, 0], bl: [0, 0], minY: H, minX: W };
+    const r = { n: 0, tl: [0, 0], tr: [0, 0], br: [0, 0], bl: [0, 0], minY: H, minX: W, maxX: 0, maxY: 0 };
     let smin = Infinity;
     let smax = -Infinity;
     let dmin = Infinity;
@@ -582,6 +582,8 @@ export function detectOpenings(img: Img, coloredFrames = false) {
       r.n++;
       if (py < r.minY) r.minY = py;
       if (px < r.minX) r.minX = px;
+      if (px > r.maxX) r.maxX = px;
+      if (py > r.maxY) r.maxY = py;
       const sum = px + py;
       const dif = px - py;
       if (sum < smin) (smin = sum), (r.tl = [px, py]);
@@ -601,7 +603,12 @@ export function detectOpenings(img: Img, coloredFrames = false) {
   const big = regions.filter(r => r.n > 0.004 * W * H);
   big.sort((a, b) => Math.round(a.minY / (0.08 * H)) - Math.round(b.minY / (0.08 * H)) || a.minX - b.minX);
   return big.map(r => {
-    const quad = [r.tl, r.tr, r.br, r.bl];
+    let quad = [r.tl, r.tr, r.br, r.bl];
+    // partly hidden behind another frame: the visible green is not a full quad -> use its bounding box
+    const area = Math.abs(quad.reduce((s2, p, i) => s2 + p[0] * quad[(i + 1) % 4][1] - quad[(i + 1) % 4][0] * p[1], 0)) / 2;
+    const straight = Math.abs(r.tl[1] - r.tr[1]) < 0.04 * (r.maxY - r.minY) && Math.abs(r.tl[0] - r.bl[0]) < 0.04 * (r.maxX - r.minX);
+    if (r.n / Math.max(1, area) < 0.97 || (straight && r.n / ((r.maxX - r.minX + 1) * (r.maxY - r.minY + 1)) < 0.9))
+      quad = [[r.minX, r.minY], [r.maxX + 1, r.minY], [r.maxX + 1, r.maxY + 1], [r.minX, r.maxY + 1]];
     // light: median of the mat/frame just around the opening (keeps colours true; neutral for coloured frames)
     const xs = quad.map(p => p[0]);
     const ys = quad.map(p => p[1]);
@@ -642,6 +649,53 @@ export async function compose(
   const out = canvas(tpl.w, tpl.h);
   const x = ctx2d(out);
   x.drawImage(base, 0, 0, tpl.w, tpl.h);
+  // green components: a frame partly hidden behind another must only paint ITS visible green,
+  // never the green opening of the frame standing in front of it
+  const W0 = tpl.w;
+  const H0 = tpl.h;
+  const gd = x.getImageData(0, 0, W0, H0).data;
+  const lab = new Int32Array(W0 * H0);
+  let nlab = 0;
+  const stack: number[] = [];
+  for (let s0 = 0; s0 < W0 * H0; s0++) {
+    if (lab[s0] || !isGreen(gd[s0 * 4], gd[s0 * 4 + 1], gd[s0 * 4 + 2])) continue;
+    nlab++;
+    lab[s0] = nlab;
+    stack.push(s0);
+    while (stack.length) {
+      const i = stack.pop()!;
+      const px = i % W0;
+      for (const j of [px > 0 ? i - 1 : -1, px < W0 - 1 ? i + 1 : -1, i - W0, i + W0]) {
+        if (j < 0 || j >= W0 * H0 || lab[j] || !isGreen(gd[j * 4], gd[j * 4 + 1], gd[j * 4 + 2])) continue;
+        lab[j] = nlab;
+        stack.push(j);
+      }
+    }
+  }
+  const inQuad = (q: number[][], px: number, py: number) => {
+    let sign = 0;
+    for (let i = 0; i < 4; i++) {
+      const [ax, ay] = q[i];
+      const [bx, by] = q[(i + 1) % 4];
+      const c = (bx - ax) * (py - ay) - (by - ay) * (px - ax);
+      if (c !== 0) {
+        if (sign && Math.sign(c) !== sign) return false;
+        sign = Math.sign(c);
+      }
+    }
+    return true;
+  };
+  const owner = tpl.openings.map(o => {
+    const cnt = new Map<number, number>();
+    const xs = o.quad.map(p => p[0]);
+    const ys = o.quad.map(p => p[1]);
+    for (let py = Math.max(0, Math.floor(Math.min(...ys))); py < Math.min(H0, Math.ceil(Math.max(...ys))); py += 2)
+      for (let px = Math.max(0, Math.floor(Math.min(...xs))); px < Math.min(W0, Math.ceil(Math.max(...xs))); px += 2) {
+        const l = lab[py * W0 + px];
+        if (l && inQuad(o.quad, px, py)) cnt.set(l, (cnt.get(l) || 0) + 1);
+      }
+    return [...cnt.entries()].sort((p, q) => q[1] - p[1])[0]?.[0] || 0;
+  });
   for (let k = 0; k < tpl.openings.length; k++) {
     const art = arts[k];
     if (!art) continue;
@@ -660,7 +714,7 @@ export async function compose(
       a = r;
     }
     const tr = qw / qh;
-    if ((fits[k] || 'fit') === 'fit' && Math.abs(a.width / a.height - tr) / tr > 0.01) a = normalize(a, 'pad', tr);
+    if ((fits[k] || 'fit') === 'fit') a = withMargin(Math.abs(a.width / a.height - tr) / tr > 0.01 ? normalize(a, 'pad', tr) : a, 0.035);
     let cx = 0;
     let cy = 0;
     let cw = a.width;
@@ -703,6 +757,10 @@ export async function compose(
         const r = d[i];
         const g = d[i + 1];
         const b2 = d[i + 2];
+        if (owner[k] && lab[(yy + minY) * W0 + xx + minX] !== owner[k]) {
+          if (!isGreen(r, g, b2) && g > Math.max(r, b2) + 25 && g > 120) d[i + 1] = Math.max(r, b2);
+          continue;
+        }
         if (!isGreen(r, g, b2)) {
           if (g > Math.max(r, b2) + 25 && g > 120) d[i + 1] = Math.max(r, b2);
           continue;
@@ -726,4 +784,27 @@ export async function compose(
     x.putImageData(img, minX, minY);
   }
   return out;
+}
+
+/** Add a uniform border (fraction of the short side) filled with the image's own edge colour. */
+function withMargin(img: Img, frac: number) {
+  const m = Math.round(Math.min(img.width, img.height) * frac);
+  const src = canvas(img.width, img.height);
+  const sx = ctx2d(src);
+  sx.drawImage(img, 0, 0);
+  const d = sx.getImageData(0, 0, img.width, img.height).data;
+  const ch: number[][] = [[], [], []];
+  const take = (px: number, py: number) => {
+    const i = (py * img.width + px) * 4;
+    for (let k = 0; k < 3; k++) ch[k].push(d[i + k]);
+  };
+  for (let px = 0; px < img.width; px += 3) (take(px, 1), take(px, img.height - 2));
+  for (let py = 0; py < img.height; py += 3) (take(1, py), take(img.width - 2, py));
+  const col = ch.map(v => v.sort((a, b) => a - b)[v.length >> 1]);
+  const c = canvas(img.width + 2 * m, img.height + 2 * m);
+  const x = ctx2d(c);
+  x.fillStyle = `rgb(${col.join(',')})`;
+  x.fillRect(0, 0, c.width, c.height);
+  x.drawImage(src, m, m);
+  return c;
 }
