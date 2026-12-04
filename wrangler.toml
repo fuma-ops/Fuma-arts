@@ -1,6 +1,8 @@
 name = "wallarts-by-fuma"
 main = "worker/index.ts"
 compatibility_date = "2026-11-01"
+# keep variables added in the Cloudflare dashboard when deploying from GitHub
+keep_vars = true
 
 # Built storefront. /api/* runs the Worker first; everything else is a static file,
 # with SPA fallback to index.html. /p/slug serves dist/p/slug.html.
