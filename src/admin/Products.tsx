@@ -14,6 +14,8 @@ export function Products({ store, update, kind }: { store: Store; update: Update
   const [showHidden, setShowHidden] = useState(true);
   const [edit, setEdit] = useState<string | null>(null);
   const [bulk, setBulk] = useState('');
+  const [pin, setPin] = useState<string | null>(null);
+  const pinning = store.products.find(p => p.sku === pin) || null;
 
   const list = useMemo(
     () =>
@@ -126,7 +128,7 @@ export function Products({ store, update, kind }: { store: Store; update: Update
                 <span className="font-bold">${p.price.toFixed(2)}</span>
                 {!p.hidden && (
                   <button
-                    onClick={() => openPin(pinUrl(p, pinImages(p)[0], p.styles.map(k => store.styles.find(c => c.key === k)?.name || k)))}
+                    onClick={() => setPin(p.sku)}
                     className="ml-auto text-[11px] font-semibold text-white bg-[#E60023] px-2 py-0.5 rounded-full"
                     title="Enregistrer sur Pinterest"
                   >
@@ -151,6 +153,20 @@ export function Products({ store, update, kind }: { store: Store; update: Update
           </div>
         ))}
       </div>
+
+      {pinning && (
+        <div className="fixed inset-0 z-40 grid place-items-center bg-black/40 p-4" onClick={() => setPin(null)}>
+          <div className="w-full max-w-3xl max-h-[90vh] overflow-y-auto bg-[#FFF7FB] rounded-2xl p-4" onClick={e => e.stopPropagation()}>
+            <div className="flex items-center mb-2">
+              <p className="font-bold flex-1 truncate">{pinning.name}</p>
+              <button onClick={() => setPin(null)} className="p-1" aria-label="Fermer">
+                <X />
+              </button>
+            </div>
+            <PinShare p={pinning} store={store} />
+          </div>
+        </div>
+      )}
 
       {editing && <Editor key={editing.sku} p={editing} store={store} update={update} onClose={() => setEdit(null)} />}
     </div>
@@ -390,25 +406,47 @@ function Editor({ p, store, update, onClose }: { p: Product; store: Store; updat
 
 function PinShare({ p, store }: { p: Product; store: Store }) {
   const imgs = pinImages(p);
-  const [img, setImg] = useState(imgs[0]);
-  const names = p.styles.map(k => store.styles.find(c => c.key === k)?.name || k);
+  const tags = {
+    styles: p.styles.map(k => store.styles.find(c => c.key === k)?.name || k),
+    rooms: p.rooms.map(k => store.rooms.find(c => c.key === k)?.name || k),
+  };
+  const [done, setDone] = useState<string[]>([]);
+  const [copied, setCopied] = useState(false);
+  const pinIt = (src: string) => {
+    // the share window has no title field: copy the SEO title so it can be pasted if Pinterest shows one
+    navigator.clipboard?.writeText(p.title).then(() => setCopied(true), () => {});
+    openPin(pinUrl(p, src, tags));
+    setDone(d => [...d, src]);
+  };
   return (
-    <Card className="space-y-2">
+    <Card className="space-y-3">
       <p className="font-semibold">Partager sur Pinterest</p>
       <p className="text-xs text-stone-500">
-        Choisis l’image puis clique : la fenêtre Pinterest s’ouvre avec le lien, l’image et la description remplis. Tu choisis le tableau et tu valides.
+        Clique « Épingler » sous l’image voulue (l’œuvre seule ou un mockup). Pinterest s’ouvre avec l’image, le lien et la description. Tu choisis le tableau et tu
+        valides. Tu peux épingler plusieurs images du même produit.
       </p>
-      <div className="flex gap-2 overflow-x-auto pb-1">
+      <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
         {imgs.map(g => (
-          <button key={g} onClick={() => setImg(g)} className={`shrink-0 rounded-lg overflow-hidden border-2 ${img === g ? 'border-[#E60023]' : 'border-transparent'}`}>
-            <img src={g} alt="" loading="lazy" className="h-24 w-auto object-cover" />
-          </button>
+          <div key={g.src} className="bg-white rounded-xl border border-[#FFD5EA] p-2 space-y-1.5">
+            <img src={g.src} alt="" loading="lazy" className="w-full aspect-[4/5] object-cover rounded-lg" />
+            <p className="text-xs font-semibold">{g.label}</p>
+            <button
+              onClick={() => pinIt(g.src)}
+              className={`w-full py-1.5 rounded-lg text-sm font-semibold text-white ${done.includes(g.src) ? 'bg-stone-400' : 'bg-[#E60023]'}`}
+            >
+              {done.includes(g.src) ? 'Épinglé ✓ (refaire)' : 'Épingler'}
+            </button>
+          </div>
         ))}
       </div>
-      <p className="text-xs bg-stone-50 border rounded p-2 text-stone-700">{pinDescription(p, names)}</p>
-      <button onClick={() => openPin(pinUrl(p, img, names))} className="inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-semibold bg-[#E60023] text-white">
-        Enregistrer sur Pinterest
-      </button>
+      <div className="text-xs bg-stone-50 border rounded p-2 text-stone-700 whitespace-pre-line">
+        <span className="font-semibold">Titre :</span> {p.title}
+        {'\n'}
+        <span className="font-semibold">Description envoyée :</span>
+        {'\n'}
+        {pinDescription(p, tags)}
+      </div>
+      {copied && <p className="text-xs text-green-700">Titre copié — s’il y a un champ « Titre » dans Pinterest, colle-le (Ctrl+V).</p>}
     </Card>
   );
 }

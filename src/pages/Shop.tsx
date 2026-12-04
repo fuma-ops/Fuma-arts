@@ -270,7 +270,7 @@ export function ProductPage({ slug, onAdded }: { slug: string; onAdded: () => vo
             {inCart ? 'In cart — view cart' : 'Add to cart'}
           </button>
           <a
-            href={pinUrl(p, pinImages(p)[1] || pinImages(p)[0], categoriesOf(p).filter(c => c.type === 'style').map(c => c.name))}
+            href={pinUrl(p, (pinImages(p)[1] || pinImages(p)[0]).src, { styles: categoriesOf(p).filter(c => c.type === 'style').map(c => c.name), rooms: categoriesOf(p).filter(c => c.type === 'room').map(c => c.name) })}
             target="_blank"
             rel="noopener noreferrer"
             className="mt-3 ml-0 md:ml-3 inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#E60023] text-white text-sm font-semibold hover:bg-[#c8001e]"
